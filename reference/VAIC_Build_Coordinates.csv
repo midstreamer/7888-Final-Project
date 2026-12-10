@@ -1,0 +1,95 @@
+object_id,room,object_type,center_x_m,center_y_m,center_z_m,size_x_m,size_y_m,size_z_m,notes
+F01,Lecture,floor,5,8,-0.1,10,16,0.2,
+F02,Lab,floor,17,8,-0.1,14,16,0.2,
+R01,Both,roof,12,8,4.6,24,16,0.2,
+WEST,Both,wall,0.125,8,2.25,0.25,16,4.5,Partition centered at X=10; exterior walls inside footprint.
+EAST,Both,wall,23.875,8,2.25,0.25,16,4.5,Partition centered at X=10; exterior walls inside footprint.
+S01,Both,wall,2,0.125,2.25,4,0.25,4.5,Partition centered at X=10; exterior walls inside footprint.
+S02,Both,wall,13,0.125,2.25,14,0.25,4.5,Partition centered at X=10; exterior walls inside footprint.
+S03,Both,wall,23,0.125,2.25,2,0.25,4.5,Partition centered at X=10; exterior walls inside footprint.
+P01,Both,wall,10,3.5,2.25,0.25,7,4.5,Partition centered at X=10; exterior walls inside footprint.
+P02,Both,wall,10,12.5,2.25,0.25,7,4.5,Partition centered at X=10; exterior walls inside footprint.
+D01,Both,sliding door panel,5,0.125,1.5,2,0.15,3,Slide +2.2 X
+D01-H,Both,header,5,0.125,3.75,2,0.25,1.5,
+D02,Both,sliding door panel,10,8,1.5,0.15,2,3,Slide +2.2 Y
+D02-H,Both,header,10,8,3.75,0.25,2,1.5,
+D03,Both,sliding door panel,21,0.125,1.5,2,0.15,3,Slide -2.2 X
+D03-H,Both,header,21,0.125,3.75,2,0.25,1.5,
+N01,Both,north wall full segment,0.65,15.875,2.25,1.3,0.25,4.5,
+N02,Both,north wall full segment,5.0,15.875,2.25,2.6,0.25,4.5,
+N03,Both,north wall full segment,10.65,15.875,2.25,3.9,0.25,4.5,
+N04,Both,north wall full segment,17.0,15.875,2.25,5.2,0.25,4.5,
+N05,Both,north wall full segment,22.7,15.875,2.25,2.6,0.25,4.5,
+W01,Both,rectangular glazing,2.5,15.875,2.8,2.4,0.08,1.6,Circular glazing requires shaped mesh / prim.
+W01-LOW,Both,wall below opening,2.5,15.875,1.0,2.4,0.25,2.0,
+W01-HIGH,Both,wall above opening,2.5,15.875,4.05,2.4,0.25,0.9,
+W02,Both,rectangular glazing,7.5,15.875,2.8,2.4,0.08,1.6,Circular glazing requires shaped mesh / prim.
+W02-LOW,Both,wall below opening,7.5,15.875,1.0,2.4,0.25,2.0,
+W02-HIGH,Both,wall above opening,7.5,15.875,4.05,2.4,0.25,0.9,
+W03,Both,circular glazing,13.5,15.875,2.8,1.8,0.08,1.8,Circular glazing requires shaped mesh / prim.
+W03-LOW,Both,wall below opening,13.5,15.875,0.95,1.8,0.25,1.9,
+W03-HIGH,Both,wall above opening,13.5,15.875,4.1,1.8,0.25,0.8,
+W03-INFILL,Both,circular cutout corner infill,13.5,15.875,2.8,1.8,0.25,1.8,Mesh: square bounding box minus circle; not a solid box.
+W04,Both,circular glazing,20.5,15.875,2.8,1.8,0.08,1.8,Circular glazing requires shaped mesh / prim.
+W04-LOW,Both,wall below opening,20.5,15.875,0.95,1.8,0.25,1.9,
+W04-HIGH,Both,wall above opening,20.5,15.875,4.1,1.8,0.25,0.8,
+W04-INFILL,Both,circular cutout corner infill,20.5,15.875,2.8,1.8,0.25,1.8,Mesh: square bounding box minus circle; not a solid box.
+L01,Lecture,media board,5,14.25,2.35,4.8,0.18,2.7,MEDIA
+L02,Lecture,podium,5,12.25,0.575,0.85,0.65,1.15,P
+L03,Lecture,instructor desk,8,13.45,0.375,2,0.85,0.75,ID
+L04,Lecture,chair,8,12.65,0.5,0.6,0.6,1,
+L11,Lecture,student desk,2.5,3.6,0.375,2,0.75,0.75,1
+LC11,Lecture,chair,2.02,2.74,0.5,0.6,0.6,1,
+LC12,Lecture,chair,2.98,2.74,0.5,0.6,0.6,1,
+L12,Lecture,student desk,7.5,3.6,0.375,2,0.75,0.75,2
+LC21,Lecture,chair,7.02,2.74,0.5,0.6,0.6,1,
+LC22,Lecture,chair,7.98,2.74,0.5,0.6,0.6,1,
+L13,Lecture,student desk,2.5,6.2,0.375,2,0.75,0.75,3
+LC31,Lecture,chair,2.02,5.34,0.5,0.6,0.6,1,
+LC32,Lecture,chair,2.98,5.34,0.5,0.6,0.6,1,
+L14,Lecture,student desk,7.5,6.2,0.375,2,0.75,0.75,4
+LC41,Lecture,chair,7.02,5.34,0.5,0.6,0.6,1,
+LC42,Lecture,chair,7.98,5.34,0.5,0.6,0.6,1,
+L15,Lecture,student desk,2.5,10.4,0.375,2,0.75,0.75,5
+LC51,Lecture,chair,2.02,9.54,0.5,0.6,0.6,1,
+LC52,Lecture,chair,2.98,9.54,0.5,0.6,0.6,1,
+L16,Lecture,student desk,7.5,10.4,0.375,2,0.75,0.75,6
+LC61,Lecture,chair,7.02,9.54,0.5,0.6,0.6,1,
+LC62,Lecture,chair,7.98,9.54,0.5,0.6,0.6,1,
+L21,Lecture,mannequin,1.15,13.5,0.95,0.9,0.9,1.9,A
+L22,Lecture,mannequin,1.15,1.55,0.95,0.9,0.9,1.9,B
+L23,Lecture,bookshelf,0.58,11.2,0.9,0.55,1.6,1.8,
+L24,Lecture,bookshelf,9.42,2.1,0.9,0.55,1.6,1.8,
+L25,Lecture,plant,0.8,15,0.55,0.55,0.55,1.1,
+L26,Lecture,plant,9.15,15,0.55,0.55,0.55,1.1,
+L27,Lecture,wall display,2.4,0.38,1.65,2.4,0.15,1.5,WELCOME
+L28,Lecture,wall display,7.6,0.38,1.65,2.4,0.15,1.5,OBJECTIVES
+L29,Lecture,wall display,0.38,8,1.65,0.15,1.8,1.2,CHECK
+LP1,Lecture,poster,0.32,3.2,1.65,0.1,1.05,1.3,
+LP2,Lecture,poster,0.32,5.5,1.65,0.1,1.05,1.3,
+LP3,Lecture,poster,0.32,9.65,1.65,0.1,1.05,1.3,
+LP4,Lecture,poster,0.32,13.0,1.65,0.1,1.05,1.3,
+S1A,Lab,mannequin,12.4,13.6,0.95,1,1,1.9,A
+S1B,Lab,mannequin,14.45,13.6,0.95,1,1,1.9,B
+S1P,Lab,workstation,13.45,15.05,0.475,3.1,0.65,0.95,FIT
+S2A,Lab,workstation,20,13.7,0.475,3.1,1.15,0.95,MATERIALS
+S2P,Lab,wall display,20,15.55,1.65,3.2,0.15,1.45,
+S3A,Lab,workstation,13.6,3.55,0.475,3.0,1.0,0.95,CONSTRUCTION
+S3B,Lab,mannequin,13.6,1.65,0.95,1,1,1.9,C
+S3P,Lab,wall display,12.6,0.38,1.65,2.5,0.15,1.4,
+S4A,Lab,workstation,18.65,3.8,0.475,2.6,1.0,0.95,REVIEW
+S4B,Lab,mannequin,20.65,4.0,0.95,1,1,1.9,D
+S4P,Lab,wall display,18,0.38,1.65,2.7,0.15,1.4,
+B01,Lab,collaboration table,17,8,0.38,3.2,1.4,0.76,TEAM REVIEW
+BC11,Lab,chair,15.95,6.85,0.5,0.65,0.65,1,
+BC12,Lab,chair,15.95,9.15,0.5,0.65,0.65,1,
+BC21,Lab,chair,17,6.85,0.5,0.65,0.65,1,
+BC22,Lab,chair,17,9.15,0.5,0.65,0.65,1,
+BC31,Lab,chair,18.05,6.85,0.5,0.65,0.65,1,
+BC32,Lab,chair,18.05,9.15,0.5,0.65,0.65,1,
+B02,Lab,wall display,23.62,8,1.65,0.15,2.9,1.4,WHITEBOARD
+B03,Lab,wall display,23.62,4.8,1.65,0.15,1.8,1.4,SUBMIT
+B04,Lab,cabinet,10.48,12.2,0.9,0.65,1.55,1.8,
+B05,Lab,cabinet,17,0.6,0.8,1.3,0.6,1.6,
+B06,Lab,plant,23.15,15,0.55,0.55,0.55,1.1,
+B07,Lab,plant,10.8,1,0.55,0.55,0.55,1.1,
