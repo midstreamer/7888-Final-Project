@@ -1,0 +1,83 @@
+{
+  "engine": "BLENDER_EEVEE_NEXT",
+  "samples": 48,
+  "blender": "4.5.17 LTS",
+  "views": [
+    {
+      "file": "renders/01_Exterior_Front.png",
+      "title": "Exterior \u2013 South (front) elevation perspective",
+      "camera": "CAM_01_Exterior_Front",
+      "projection": "PERSP",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "hidden_collections": [],
+      "doors": "closed",
+      "section_cut_height": null,
+      "seconds": 68.2
+    },
+    {
+      "file": "renders/02_Exterior_Aerial.png",
+      "title": "Exterior \u2013 Southwest aerial",
+      "camera": "CAM_02_Exterior_Aerial",
+      "projection": "PERSP",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "hidden_collections": [],
+      "doors": "closed",
+      "section_cut_height": null,
+      "seconds": 77.1
+    },
+    {
+      "file": "renders/03_Exterior_North.png",
+      "title": "Exterior \u2013 North elevation perspective (window wall)",
+      "camera": "CAM_03_Exterior_North",
+      "projection": "PERSP",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "hidden_collections": [],
+      "doors": "closed",
+      "section_cut_height": null,
+      "seconds": 61.9
+    },
+    {
+      "file": "renders/04_Floor_Plan.png",
+      "title": "Orthographic floor plan \u2013 roof and ceiling hidden, section cut at 2.4 m, doors open",
+      "camera": "CAM_04_Floor_Plan",
+      "projection": "ORTHO",
+      "resolution": [
+        2048,
+        1536
+      ],
+      "hidden_collections": [
+        "VAIC_10_Roof",
+        "VAIC_09_Ceiling"
+      ],
+      "doors": "open",
+      "section_cut_height": 2.4,
+      "seconds": 114.9
+    },
+    {
+      "file": "renders/05_Architectural_Cutaway.png",
+      "title": "Architectural cutaway \u2013 roof and ceiling hidden, doors open",
+      "camera": "CAM_05_Architectural_Cutaway",
+      "projection": "PERSP",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "hidden_collections": [
+        "VAIC_10_Roof",
+        "VAIC_09_Ceiling"
+      ],
+      "doors": "open",
+      "section_cut_height": null,
+      "seconds": 81.5
+    }
+  ]
+}

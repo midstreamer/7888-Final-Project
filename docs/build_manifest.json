@@ -1,0 +1,2180 @@
+{
+  "project": {
+    "name": "Virtual Apparel Innovation Center",
+    "code": "VAIC",
+    "phase": "Development Phase 1 - Architectural Shell",
+    "course": "University of Missouri ISLT 7888 Virtual Reality Instructional Design",
+    "team": [
+      "Chad Alessi",
+      "Cheyenne Staib, MS"
+    ],
+    "target_platforms": [
+      "FrameVR",
+      "OpenSim"
+    ]
+  },
+  "blender_version": "4.5.17 LTS",
+  "blend_file": "models/VAIC_Shell.blend",
+  "build_seconds": 0.11,
+  "geometry_fingerprint_sha256": "050e9f9beeebde954b22bbf8ae7440a99403ba3ab650c2dcbf2399b4186ef658",
+  "schedule": {
+    "path": "reference/VAIC_Build_Coordinates.csv",
+    "rows": 94,
+    "architectural_rows": 35,
+    "deferred_rows": 59,
+    "deferred_by_type": {
+      "media board": [
+        "L01"
+      ],
+      "podium": [
+        "L02"
+      ],
+      "instructor desk": [
+        "L03"
+      ],
+      "chair": [
+        "L04",
+        "LC11",
+        "LC12",
+        "LC21",
+        "LC22",
+        "LC31",
+        "LC32",
+        "LC41",
+        "LC42",
+        "LC51",
+        "LC52",
+        "LC61",
+        "LC62",
+        "BC11",
+        "BC12",
+        "BC21",
+        "BC22",
+        "BC31",
+        "BC32"
+      ],
+      "student desk": [
+        "L11",
+        "L12",
+        "L13",
+        "L14",
+        "L15",
+        "L16"
+      ],
+      "mannequin": [
+        "L21",
+        "L22",
+        "S1A",
+        "S1B",
+        "S3B",
+        "S4B"
+      ],
+      "bookshelf": [
+        "L23",
+        "L24"
+      ],
+      "plant": [
+        "L25",
+        "L26",
+        "B06",
+        "B07"
+      ],
+      "wall display": [
+        "L27",
+        "L28",
+        "L29",
+        "S2P",
+        "S3P",
+        "S4P",
+        "B02",
+        "B03"
+      ],
+      "poster": [
+        "LP1",
+        "LP2",
+        "LP3",
+        "LP4"
+      ],
+      "workstation": [
+        "S1P",
+        "S2A",
+        "S3A",
+        "S4A"
+      ],
+      "collaboration table": [
+        "B01"
+      ],
+      "cabinet": [
+        "B04",
+        "B05"
+      ]
+    },
+    "raw_overlap_audit": [
+      {
+        "a": "WEST",
+        "b": "S01",
+        "volume_m3": 0.28125
+      },
+      {
+        "a": "WEST",
+        "b": "N01",
+        "volume_m3": 0.28125
+      },
+      {
+        "a": "EAST",
+        "b": "S03",
+        "volume_m3": 0.28125
+      },
+      {
+        "a": "EAST",
+        "b": "N05",
+        "volume_m3": 0.28125
+      },
+      {
+        "a": "S02",
+        "b": "P01",
+        "volume_m3": 0.28125
+      },
+      {
+        "a": "P02",
+        "b": "N03",
+        "volume_m3": 0.28125
+      }
+    ],
+    "corrected_overlap_audit": []
+  },
+  "corrections_applied": [
+    "WEST",
+    "EAST",
+    "P01",
+    "P02"
+  ],
+  "change_count": 18,
+  "documented_inconsistencies": [
+    {
+      "id": "INC-01",
+      "topic": "Exterior wall corners",
+      "finding": "WEST/EAST and S01/S03/N01/N05 all claim the four 0.25 m corner columns (double-counted volume).",
+      "resolution": "Corrected via TRIM_CORNER_OVERLAP on WEST and EAST."
+    },
+    {
+      "id": "INC-02",
+      "topic": "Partition ends",
+      "finding": "P01 and P02 extend to the exterior faces (Y=0 and Y=16) and intersect S02 and N03.",
+      "resolution": "Corrected via TRIM_PARTITION_OVERLAP on P01 and P02."
+    },
+    {
+      "id": "INC-03",
+      "topic": "Sliding door travel",
+      "finding": "Scheduled travel (D01 +2.2 X, D02 +2.2 Y, D03 -2.2 X) moves each 0.15 m panel into solid wall segments S02 and P02.",
+      "resolution": "Blueprint A02 directs 'model a pocket'. Concealed pocket cavities (0.17 m wide, 0.04 m skins each side) are cut into S02 (two pockets) and P02. Panel coordinates are unchanged."
+    },
+    {
+      "id": "INC-04",
+      "topic": "Door leaf count",
+      "finding": "Blueprint A02 elevation draws D01/D03 as two-leaf doors with a center mullion; the CSV schedules one 2.0 m sliding panel per door.",
+      "resolution": "CSV governs: one independent 2.0 m panel per door."
+    },
+    {
+      "id": "INC-05",
+      "topic": "Ceiling",
+      "finding": "No ceiling row in the CSV; blueprint datum 'ceiling underside Z=4.50' coincides with the R01 roof slab underside (Z 4.50-4.70).",
+      "resolution": "Ceiling generated as downward-facing finish planes at Z=4.50 over each room's clear interior. The roof underside uses the same ceiling material so the coincident surfaces cannot show visible z-fighting."
+    },
+    {
+      "id": "INC-06",
+      "topic": "Site circulation",
+      "finding": "Entrance walkway and emergency landing appear on the floor plan preview but are not scheduled in the CSV.",
+      "resolution": "Generated from config/environment.json site_elements (WALK-01 3.5 x 3.0 m, LAND-01 3.0 x 2.0 m), tops flush with Z=0."
+    },
+    {
+      "id": "INC-07",
+      "topic": "Glazing rows",
+      "finding": "Glazing rows give the full opening size (2.4 x 1.6 m; 1.8 m dia) but frames are also required inside the opening.",
+      "resolution": "Glazing rows define the opening. Panes are inset inside a 0.06 m black frame (rectangular windows also receive a 0.05 m center mullion, matching the A02 elevation). Opening sizes are unchanged."
+    },
+    {
+      "id": "INC-08",
+      "topic": "Room dimensions",
+      "finding": "Lecture 10 x 16 m and Lab 14 x 16 m are gross zone dimensions (exterior face to partition centerline).",
+      "resolution": "Gross dimensions retained. Clear interior dimensions are 9.625 x 15.50 m (Lecture) and 13.625 x 15.50 m (Lab); both are reported by validation."
+    },
+    {
+      "id": "INC-09",
+      "topic": "Schedule formatting",
+      "finding": "CSV uses CRLF line endings; object_type naming varies ('wall', 'north wall full segment'); the wall notes column repeats a generic build note.",
+      "resolution": "Parser normalizes line endings and maps object types through schedule_type_roles. No data change."
+    },
+    {
+      "id": "INC-10",
+      "topic": "Future furnishing interfaces",
+      "finding": "Deferred wall-mounted items L28 (X 6.40-8.80) and S4P (X 16.65-19.35) sit on the south wall over the D01 and D03 pocket zones (X 6.00-8.25 and X 17.75-20.00).",
+      "resolution": "No conflict for the shell (pockets are concealed inside the wall). Phase 2 must keep these items surface-mounted with no wall penetration."
+    },
+    {
+      "id": "INC-12",
+      "topic": "Circular infill topology",
+      "finding": "W03-INFILL / W04-INFILL are 1.8 m squares and the circular openings are 1.8 m in diameter, so the circle is tangent to the square edges and the 'square minus circle' has zero width at four points.",
+      "resolution": "Each infill is modeled as four closed corner pieces meeting only at the tangent points (no zero-length edges or non-manifold vertices). Validation reports these point contacts explicitly."
+    },
+    {
+      "id": "INC-11",
+      "topic": "Facade signage",
+      "finding": "Blueprint A02 shows a 'VAIC / APPAREL INNOVATION' sign band on the south elevation.",
+      "resolution": "Deferred to the graphics phase (signage is instructional/brand graphics)."
+    }
+  ],
+  "collections": {
+    "VAIC_01_Floors": [
+      "F01",
+      "F02"
+    ],
+    "VAIC_02_Exterior_Walls": [
+      "EAST",
+      "N01",
+      "N02",
+      "N03",
+      "N04",
+      "N05",
+      "S01",
+      "S02",
+      "S03",
+      "W01-HIGH",
+      "W01-LOW",
+      "W02-HIGH",
+      "W02-LOW",
+      "W03-HIGH",
+      "W03-INFILL",
+      "W03-LOW",
+      "W04-HIGH",
+      "W04-INFILL",
+      "W04-LOW",
+      "WEST"
+    ],
+    "VAIC_03_Interior_Partition": [
+      "P01",
+      "P02"
+    ],
+    "VAIC_04_Door_Headers": [
+      "D01-H",
+      "D02-H",
+      "D03-H"
+    ],
+    "VAIC_05_Door_Panels": [
+      "D01",
+      "D02",
+      "D03"
+    ],
+    "VAIC_06_Door_Frames": [
+      "D01-FRAME",
+      "D02-FRAME",
+      "D03-FRAME"
+    ],
+    "VAIC_07_Window_Frames": [
+      "W01-FRAME",
+      "W02-FRAME",
+      "W03-FRAME",
+      "W04-FRAME"
+    ],
+    "VAIC_08_Window_Glazing": [
+      "W01",
+      "W02",
+      "W03",
+      "W04"
+    ],
+    "VAIC_09_Ceiling": [
+      "CEIL-LAB",
+      "CEIL-LEC"
+    ],
+    "VAIC_10_Roof": [
+      "R01"
+    ],
+    "VAIC_11_Site_Circulation": [
+      "LAND-01",
+      "WALK-01"
+    ],
+    "VAIC_12_Accents": [
+      "ACC-GOLD-E",
+      "ACC-GOLD-N",
+      "ACC-GOLD-S",
+      "ACC-GOLD-W"
+    ],
+    "VAIC_Context": [
+      "SITE-GROUND"
+    ]
+  },
+  "doors": [
+    {
+      "id": "D01",
+      "label": "Main entrance",
+      "closed_location": [
+        5.0,
+        0.125,
+        1.5
+      ],
+      "open_location": [
+        7.2,
+        0.125,
+        1.5
+      ],
+      "slide": "+2.20 m X",
+      "pocket_host": "S02",
+      "pocket_min": [
+        5.99,
+        0.04,
+        -0.01
+      ],
+      "pocket_max": [
+        8.25,
+        0.21,
+        3.02
+      ]
+    },
+    {
+      "id": "D02",
+      "label": "Interior connector",
+      "closed_location": [
+        10.0,
+        8.0,
+        1.5
+      ],
+      "open_location": [
+        10.0,
+        10.2,
+        1.5
+      ],
+      "slide": "+2.20 m Y",
+      "pocket_host": "P02",
+      "pocket_min": [
+        9.915,
+        8.99,
+        -0.01
+      ],
+      "pocket_max": [
+        10.085,
+        11.25,
+        3.02
+      ]
+    },
+    {
+      "id": "D03",
+      "label": "Emergency exit",
+      "closed_location": [
+        21.0,
+        0.125,
+        1.5
+      ],
+      "open_location": [
+        18.8,
+        0.125,
+        1.5
+      ],
+      "slide": "-2.20 m X",
+      "pocket_host": "S02",
+      "pocket_min": [
+        17.75,
+        0.04,
+        -0.01
+      ],
+      "pocket_max": [
+        20.01,
+        0.21,
+        3.02
+      ]
+    }
+  ],
+  "windows": [
+    {
+      "id": "W01",
+      "shape": "rectangular",
+      "opening_width": 2.4,
+      "opening_height": 1.6,
+      "center_along": 2.5,
+      "center_z": 2.8
+    },
+    {
+      "id": "W02",
+      "shape": "rectangular",
+      "opening_width": 2.4,
+      "opening_height": 1.6,
+      "center_along": 7.5,
+      "center_z": 2.8
+    },
+    {
+      "id": "W03",
+      "shape": "circular",
+      "opening_width": 1.8,
+      "opening_height": 1.8,
+      "center_along": 13.5,
+      "center_z": 2.8
+    },
+    {
+      "id": "W04",
+      "shape": "circular",
+      "opening_width": 1.8,
+      "opening_height": 1.8,
+      "center_along": 20.5,
+      "center_z": 2.8
+    }
+  ],
+  "materials": [
+    "VAIC_Ceiling_White",
+    "VAIC_Charcoal_Accent",
+    "VAIC_Concrete_Paving",
+    "VAIC_Floor_Lab_Gray",
+    "VAIC_Floor_Wood_Light",
+    "VAIC_Glass_Door",
+    "VAIC_Glass_Window",
+    "VAIC_Gold_Accent",
+    "VAIC_Metal_Black",
+    "VAIC_Roof_Membrane",
+    "VAIC_Site_Ground",
+    "VAIC_Wall_WarmWhite"
+  ],
+  "objects": [
+    {
+      "id": "ACC-GOLD-E",
+      "role": "accent",
+      "room": "Exterior",
+      "collection": "VAIC_12_Accents",
+      "source": "Supplemental (material palette)",
+      "label": "Gold facade reveal band",
+      "location": [
+        24.01,
+        8.0,
+        4.1
+      ],
+      "bbox_min": [
+        24.0,
+        0.0,
+        4.05
+      ],
+      "bbox_max": [
+        24.02,
+        16.0,
+        4.15
+      ],
+      "size": [
+        0.02,
+        16.0,
+        0.1
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Gold_Accent"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "ACC-GOLD-N",
+      "role": "accent",
+      "room": "Exterior",
+      "collection": "VAIC_12_Accents",
+      "source": "Supplemental (material palette)",
+      "label": "Gold facade reveal band",
+      "location": [
+        12.0,
+        16.01,
+        4.1
+      ],
+      "bbox_min": [
+        -0.02,
+        16.0,
+        4.05
+      ],
+      "bbox_max": [
+        24.02,
+        16.02,
+        4.15
+      ],
+      "size": [
+        24.04,
+        0.02,
+        0.1
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Gold_Accent"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "ACC-GOLD-S",
+      "role": "accent",
+      "room": "Exterior",
+      "collection": "VAIC_12_Accents",
+      "source": "Supplemental (material palette)",
+      "label": "Gold facade reveal band",
+      "location": [
+        12.0,
+        -0.01,
+        4.1
+      ],
+      "bbox_min": [
+        -0.02,
+        -0.02,
+        4.05
+      ],
+      "bbox_max": [
+        24.02,
+        0.0,
+        4.15
+      ],
+      "size": [
+        24.04,
+        0.02,
+        0.1
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Gold_Accent"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "ACC-GOLD-W",
+      "role": "accent",
+      "room": "Exterior",
+      "collection": "VAIC_12_Accents",
+      "source": "Supplemental (material palette)",
+      "label": "Gold facade reveal band",
+      "location": [
+        -0.01,
+        8.0,
+        4.1
+      ],
+      "bbox_min": [
+        -0.02,
+        0.0,
+        4.05
+      ],
+      "bbox_max": [
+        0.0,
+        16.0,
+        4.15
+      ],
+      "size": [
+        0.02,
+        16.0,
+        0.1
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Gold_Accent"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "CEIL-LAB",
+      "role": "ceiling",
+      "room": "Lab",
+      "collection": "VAIC_09_Ceiling",
+      "source": "Supplemental (blueprint datum)",
+      "label": "02 Garment Evaluation Laboratory ceiling finish plane",
+      "location": [
+        16.9375,
+        8.0,
+        4.5
+      ],
+      "bbox_min": [
+        10.125,
+        0.25,
+        4.5
+      ],
+      "bbox_max": [
+        23.75,
+        15.75,
+        4.5
+      ],
+      "size": [
+        13.625,
+        15.5,
+        0.0
+      ],
+      "vertices": 4,
+      "faces": 1,
+      "materials": [
+        "VAIC_Ceiling_White"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "CEIL-LEC",
+      "role": "ceiling",
+      "room": "Lecture",
+      "collection": "VAIC_09_Ceiling",
+      "source": "Supplemental (blueprint datum)",
+      "label": "01 Lecture Studio ceiling finish plane",
+      "location": [
+        5.0625,
+        8.0,
+        4.5
+      ],
+      "bbox_min": [
+        0.25,
+        0.25,
+        4.5
+      ],
+      "bbox_max": [
+        9.875,
+        15.75,
+        4.5
+      ],
+      "size": [
+        9.625,
+        15.5,
+        0.0
+      ],
+      "vertices": 4,
+      "faces": 1,
+      "materials": [
+        "VAIC_Ceiling_White"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "D01",
+      "role": "door_panel",
+      "room": "Both",
+      "collection": "VAIC_05_Door_Panels",
+      "source": "CSV",
+      "label": "Main entrance",
+      "location": [
+        5.0,
+        0.125,
+        1.5
+      ],
+      "bbox_min": [
+        4.0,
+        0.05,
+        0.0
+      ],
+      "bbox_max": [
+        6.0,
+        0.2,
+        3.0
+      ],
+      "size": [
+        2.0,
+        0.15,
+        3.0
+      ],
+      "vertices": 16,
+      "faces": 14,
+      "materials": [
+        "VAIC_Glass_Door",
+        "VAIC_Metal_Black"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "D01-FRAME",
+      "role": "door_frame",
+      "room": "Both",
+      "collection": "VAIC_06_Door_Frames",
+      "source": "Derived from CSV opening",
+      "label": "Door casing for D01 (Main entrance)",
+      "location": [
+        5.0,
+        0.125,
+        1.54
+      ],
+      "bbox_min": [
+        3.92,
+        -0.03,
+        0.0
+      ],
+      "bbox_max": [
+        6.08,
+        0.28,
+        3.08
+      ],
+      "size": [
+        2.16,
+        0.31,
+        3.08
+      ],
+      "vertices": 32,
+      "faces": 20,
+      "materials": [
+        "VAIC_Gold_Accent",
+        "VAIC_Metal_Black"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "D01-H",
+      "role": "door_header",
+      "room": "Both",
+      "collection": "VAIC_04_Door_Headers",
+      "source": "CSV",
+      "label": "header",
+      "location": [
+        5.0,
+        0.125,
+        3.75
+      ],
+      "bbox_min": [
+        4.0,
+        0.0,
+        3.0
+      ],
+      "bbox_max": [
+        6.0,
+        0.25,
+        4.5
+      ],
+      "size": [
+        2.0,
+        0.25,
+        1.5
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "D02",
+      "role": "door_panel",
+      "room": "Both",
+      "collection": "VAIC_05_Door_Panels",
+      "source": "CSV",
+      "label": "Interior connector",
+      "location": [
+        10.0,
+        8.0,
+        1.5
+      ],
+      "bbox_min": [
+        9.925,
+        7.0,
+        0.0
+      ],
+      "bbox_max": [
+        10.075,
+        9.0,
+        3.0
+      ],
+      "size": [
+        0.15,
+        2.0,
+        3.0
+      ],
+      "vertices": 16,
+      "faces": 14,
+      "materials": [
+        "VAIC_Glass_Door",
+        "VAIC_Metal_Black"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "D02-FRAME",
+      "role": "door_frame",
+      "room": "Both",
+      "collection": "VAIC_06_Door_Frames",
+      "source": "Derived from CSV opening",
+      "label": "Door casing for D02 (Interior connector)",
+      "location": [
+        10.0,
+        8.0,
+        1.54
+      ],
+      "bbox_min": [
+        9.845,
+        6.92,
+        0.0
+      ],
+      "bbox_max": [
+        10.155,
+        9.08,
+        3.08
+      ],
+      "size": [
+        0.31,
+        2.16,
+        3.08
+      ],
+      "vertices": 32,
+      "faces": 20,
+      "materials": [
+        "VAIC_Metal_Black"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "D02-H",
+      "role": "door_header",
+      "room": "Both",
+      "collection": "VAIC_04_Door_Headers",
+      "source": "CSV",
+      "label": "header",
+      "location": [
+        10.0,
+        8.0,
+        3.75
+      ],
+      "bbox_min": [
+        9.875,
+        7.0,
+        3.0
+      ],
+      "bbox_max": [
+        10.125,
+        9.0,
+        4.5
+      ],
+      "size": [
+        0.25,
+        2.0,
+        1.5
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "D03",
+      "role": "door_panel",
+      "room": "Both",
+      "collection": "VAIC_05_Door_Panels",
+      "source": "CSV",
+      "label": "Emergency exit",
+      "location": [
+        21.0,
+        0.125,
+        1.5
+      ],
+      "bbox_min": [
+        20.0,
+        0.05,
+        0.0
+      ],
+      "bbox_max": [
+        22.0,
+        0.2,
+        3.0
+      ],
+      "size": [
+        2.0,
+        0.15,
+        3.0
+      ],
+      "vertices": 16,
+      "faces": 14,
+      "materials": [
+        "VAIC_Glass_Door",
+        "VAIC_Metal_Black"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "D03-FRAME",
+      "role": "door_frame",
+      "room": "Both",
+      "collection": "VAIC_06_Door_Frames",
+      "source": "Derived from CSV opening",
+      "label": "Door casing for D03 (Emergency exit)",
+      "location": [
+        21.0,
+        0.125,
+        1.54
+      ],
+      "bbox_min": [
+        19.92,
+        -0.03,
+        0.0
+      ],
+      "bbox_max": [
+        22.08,
+        0.28,
+        3.08
+      ],
+      "size": [
+        2.16,
+        0.31,
+        3.08
+      ],
+      "vertices": 32,
+      "faces": 20,
+      "materials": [
+        "VAIC_Metal_Black"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "D03-H",
+      "role": "door_header",
+      "room": "Both",
+      "collection": "VAIC_04_Door_Headers",
+      "source": "CSV",
+      "label": "header",
+      "location": [
+        21.0,
+        0.125,
+        3.75
+      ],
+      "bbox_min": [
+        20.0,
+        0.0,
+        3.0
+      ],
+      "bbox_max": [
+        22.0,
+        0.25,
+        4.5
+      ],
+      "size": [
+        2.0,
+        0.25,
+        1.5
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "EAST",
+      "role": "wall_exterior",
+      "room": "Both",
+      "collection": "VAIC_02_Exterior_Walls",
+      "source": "CSV (corrected)",
+      "label": "wall",
+      "location": [
+        23.875,
+        8.0,
+        2.25
+      ],
+      "bbox_min": [
+        23.75,
+        0.25,
+        0.0
+      ],
+      "bbox_max": [
+        24.0,
+        15.75,
+        4.5
+      ],
+      "size": [
+        0.25,
+        15.5,
+        4.5
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": true
+    },
+    {
+      "id": "F01",
+      "role": "floor",
+      "room": "Lecture",
+      "collection": "VAIC_01_Floors",
+      "source": "CSV",
+      "label": "floor",
+      "location": [
+        5.0,
+        8.0,
+        -0.1
+      ],
+      "bbox_min": [
+        0.0,
+        0.0,
+        -0.2
+      ],
+      "bbox_max": [
+        10.0,
+        16.0,
+        0.0
+      ],
+      "size": [
+        10.0,
+        16.0,
+        0.2
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Charcoal_Accent",
+        "VAIC_Floor_Wood_Light"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "F02",
+      "role": "floor",
+      "room": "Lab",
+      "collection": "VAIC_01_Floors",
+      "source": "CSV",
+      "label": "floor",
+      "location": [
+        17.0,
+        8.0,
+        -0.1
+      ],
+      "bbox_min": [
+        10.0,
+        0.0,
+        -0.2
+      ],
+      "bbox_max": [
+        24.0,
+        16.0,
+        0.0
+      ],
+      "size": [
+        14.0,
+        16.0,
+        0.2
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Charcoal_Accent",
+        "VAIC_Floor_Lab_Gray"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "LAND-01",
+      "role": "site",
+      "room": "Exterior",
+      "collection": "VAIC_11_Site_Circulation",
+      "source": "Supplemental (floor plan preview)",
+      "label": "Emergency exit landing",
+      "location": [
+        21.0,
+        -1.0,
+        -0.1
+      ],
+      "bbox_min": [
+        19.5,
+        -2.0,
+        -0.2
+      ],
+      "bbox_max": [
+        22.5,
+        0.0,
+        0.0
+      ],
+      "size": [
+        3.0,
+        2.0,
+        0.2
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Charcoal_Accent",
+        "VAIC_Concrete_Paving"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "N01",
+      "role": "wall_exterior",
+      "room": "Both",
+      "collection": "VAIC_02_Exterior_Walls",
+      "source": "CSV",
+      "label": "north wall full segment",
+      "location": [
+        0.65,
+        15.875,
+        2.25
+      ],
+      "bbox_min": [
+        0.0,
+        15.75,
+        0.0
+      ],
+      "bbox_max": [
+        1.3,
+        16.0,
+        4.5
+      ],
+      "size": [
+        1.3,
+        0.25,
+        4.5
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "N02",
+      "role": "wall_exterior",
+      "room": "Both",
+      "collection": "VAIC_02_Exterior_Walls",
+      "source": "CSV",
+      "label": "north wall full segment",
+      "location": [
+        5.0,
+        15.875,
+        2.25
+      ],
+      "bbox_min": [
+        3.7,
+        15.75,
+        0.0
+      ],
+      "bbox_max": [
+        6.3,
+        16.0,
+        4.5
+      ],
+      "size": [
+        2.6,
+        0.25,
+        4.5
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "N03",
+      "role": "wall_exterior",
+      "room": "Both",
+      "collection": "VAIC_02_Exterior_Walls",
+      "source": "CSV",
+      "label": "north wall full segment",
+      "location": [
+        10.65,
+        15.875,
+        2.25
+      ],
+      "bbox_min": [
+        8.7,
+        15.75,
+        0.0
+      ],
+      "bbox_max": [
+        12.6,
+        16.0,
+        4.5
+      ],
+      "size": [
+        3.9,
+        0.25,
+        4.5
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "N04",
+      "role": "wall_exterior",
+      "room": "Both",
+      "collection": "VAIC_02_Exterior_Walls",
+      "source": "CSV",
+      "label": "north wall full segment",
+      "location": [
+        17.0,
+        15.875,
+        2.25
+      ],
+      "bbox_min": [
+        14.4,
+        15.75,
+        0.0
+      ],
+      "bbox_max": [
+        19.6,
+        16.0,
+        4.5
+      ],
+      "size": [
+        5.2,
+        0.25,
+        4.5
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "N05",
+      "role": "wall_exterior",
+      "room": "Both",
+      "collection": "VAIC_02_Exterior_Walls",
+      "source": "CSV",
+      "label": "north wall full segment",
+      "location": [
+        22.7,
+        15.875,
+        2.25
+      ],
+      "bbox_min": [
+        21.4,
+        15.75,
+        0.0
+      ],
+      "bbox_max": [
+        24.0,
+        16.0,
+        4.5
+      ],
+      "size": [
+        2.6,
+        0.25,
+        4.5
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "P01",
+      "role": "wall_interior",
+      "room": "Both",
+      "collection": "VAIC_03_Interior_Partition",
+      "source": "CSV (corrected)",
+      "label": "wall",
+      "location": [
+        10.0,
+        3.625,
+        2.25
+      ],
+      "bbox_min": [
+        9.875,
+        0.25,
+        0.0
+      ],
+      "bbox_max": [
+        10.125,
+        7.0,
+        4.5
+      ],
+      "size": [
+        0.25,
+        6.75,
+        4.5
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": true
+    },
+    {
+      "id": "P02",
+      "role": "wall_interior",
+      "room": "Both",
+      "collection": "VAIC_03_Interior_Partition",
+      "source": "CSV (corrected)",
+      "label": "wall",
+      "location": [
+        10.0,
+        12.375,
+        2.25
+      ],
+      "bbox_min": [
+        9.875,
+        9.0,
+        0.0
+      ],
+      "bbox_max": [
+        10.125,
+        15.75,
+        4.5
+      ],
+      "size": [
+        0.25,
+        6.75,
+        4.5
+      ],
+      "vertices": 16,
+      "faces": 10,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": true
+    },
+    {
+      "id": "R01",
+      "role": "roof",
+      "room": "Both",
+      "collection": "VAIC_10_Roof",
+      "source": "CSV",
+      "label": "roof",
+      "location": [
+        12.0,
+        8.0,
+        4.6
+      ],
+      "bbox_min": [
+        0.0,
+        0.0,
+        4.5
+      ],
+      "bbox_max": [
+        24.0,
+        16.0,
+        4.7
+      ],
+      "size": [
+        24.0,
+        16.0,
+        0.2
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Ceiling_White",
+        "VAIC_Charcoal_Accent",
+        "VAIC_Roof_Membrane"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "S01",
+      "role": "wall_exterior",
+      "room": "Both",
+      "collection": "VAIC_02_Exterior_Walls",
+      "source": "CSV",
+      "label": "wall",
+      "location": [
+        2.0,
+        0.125,
+        2.25
+      ],
+      "bbox_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_max": [
+        4.0,
+        0.25,
+        4.5
+      ],
+      "size": [
+        4.0,
+        0.25,
+        4.5
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "S02",
+      "role": "wall_exterior",
+      "room": "Both",
+      "collection": "VAIC_02_Exterior_Walls",
+      "source": "CSV",
+      "label": "wall",
+      "location": [
+        13.0,
+        0.125,
+        2.25
+      ],
+      "bbox_min": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "bbox_max": [
+        20.0,
+        0.25,
+        4.5
+      ],
+      "size": [
+        14.0,
+        0.25,
+        4.5
+      ],
+      "vertices": 24,
+      "faces": 14,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "S03",
+      "role": "wall_exterior",
+      "room": "Both",
+      "collection": "VAIC_02_Exterior_Walls",
+      "source": "CSV",
+      "label": "wall",
+      "location": [
+        23.0,
+        0.125,
+        2.25
+      ],
+      "bbox_min": [
+        22.0,
+        0.0,
+        0.0
+      ],
+      "bbox_max": [
+        24.0,
+        0.25,
+        4.5
+      ],
+      "size": [
+        2.0,
+        0.25,
+        4.5
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "SITE-GROUND",
+      "role": "context",
+      "room": "Exterior",
+      "collection": "VAIC_Context",
+      "source": "Render context only",
+      "label": "Neutral ground plane (not part of the shell export)",
+      "location": [
+        12.0,
+        8.0,
+        -0.2
+      ],
+      "bbox_min": [
+        -68.0,
+        -72.0,
+        -0.2
+      ],
+      "bbox_max": [
+        92.0,
+        88.0,
+        -0.2
+      ],
+      "size": [
+        160.0,
+        160.0,
+        0.0
+      ],
+      "vertices": 4,
+      "faces": 1,
+      "materials": [
+        "VAIC_Site_Ground"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "W01",
+      "role": "window_glazing",
+      "room": "Both",
+      "collection": "VAIC_08_Window_Glazing",
+      "source": "CSV (opening) + derived panes",
+      "label": "rectangular glazing",
+      "location": [
+        2.5,
+        15.875,
+        2.8
+      ],
+      "bbox_min": [
+        1.36,
+        15.835,
+        2.06
+      ],
+      "bbox_max": [
+        3.64,
+        15.915,
+        3.54
+      ],
+      "size": [
+        2.28,
+        0.08,
+        1.48
+      ],
+      "vertices": 16,
+      "faces": 12,
+      "materials": [
+        "VAIC_Glass_Window"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "W01-FRAME",
+      "role": "window_frame",
+      "room": "Both",
+      "collection": "VAIC_07_Window_Frames",
+      "source": "Derived from CSV opening",
+      "label": "Black metal window frame with center mullion",
+      "location": [
+        2.5,
+        15.875,
+        2.8
+      ],
+      "bbox_min": [
+        1.3,
+        15.805,
+        2.0
+      ],
+      "bbox_max": [
+        3.7,
+        15.945,
+        3.6
+      ],
+      "size": [
+        2.4,
+        0.14,
+        1.6
+      ],
+      "vertices": 24,
+      "faces": 22,
+      "materials": [
+        "VAIC_Metal_Black"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "W01-HIGH",
+      "role": "wall_exterior",
+      "room": "Both",
+      "collection": "VAIC_02_Exterior_Walls",
+      "source": "CSV",
+      "label": "wall above opening",
+      "location": [
+        2.5,
+        15.875,
+        4.05
+      ],
+      "bbox_min": [
+        1.3,
+        15.75,
+        3.6
+      ],
+      "bbox_max": [
+        3.7,
+        16.0,
+        4.5
+      ],
+      "size": [
+        2.4,
+        0.25,
+        0.9
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "W01-LOW",
+      "role": "wall_exterior",
+      "room": "Both",
+      "collection": "VAIC_02_Exterior_Walls",
+      "source": "CSV",
+      "label": "wall below opening",
+      "location": [
+        2.5,
+        15.875,
+        1.0
+      ],
+      "bbox_min": [
+        1.3,
+        15.75,
+        0.0
+      ],
+      "bbox_max": [
+        3.7,
+        16.0,
+        2.0
+      ],
+      "size": [
+        2.4,
+        0.25,
+        2.0
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "W02",
+      "role": "window_glazing",
+      "room": "Both",
+      "collection": "VAIC_08_Window_Glazing",
+      "source": "CSV (opening) + derived panes",
+      "label": "rectangular glazing",
+      "location": [
+        7.5,
+        15.875,
+        2.8
+      ],
+      "bbox_min": [
+        6.36,
+        15.835,
+        2.06
+      ],
+      "bbox_max": [
+        8.64,
+        15.915,
+        3.54
+      ],
+      "size": [
+        2.28,
+        0.08,
+        1.48
+      ],
+      "vertices": 16,
+      "faces": 12,
+      "materials": [
+        "VAIC_Glass_Window"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "W02-FRAME",
+      "role": "window_frame",
+      "room": "Both",
+      "collection": "VAIC_07_Window_Frames",
+      "source": "Derived from CSV opening",
+      "label": "Black metal window frame with center mullion",
+      "location": [
+        7.5,
+        15.875,
+        2.8
+      ],
+      "bbox_min": [
+        6.3,
+        15.805,
+        2.0
+      ],
+      "bbox_max": [
+        8.7,
+        15.945,
+        3.6
+      ],
+      "size": [
+        2.4,
+        0.14,
+        1.6
+      ],
+      "vertices": 24,
+      "faces": 22,
+      "materials": [
+        "VAIC_Metal_Black"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "W02-HIGH",
+      "role": "wall_exterior",
+      "room": "Both",
+      "collection": "VAIC_02_Exterior_Walls",
+      "source": "CSV",
+      "label": "wall above opening",
+      "location": [
+        7.5,
+        15.875,
+        4.05
+      ],
+      "bbox_min": [
+        6.3,
+        15.75,
+        3.6
+      ],
+      "bbox_max": [
+        8.7,
+        16.0,
+        4.5
+      ],
+      "size": [
+        2.4,
+        0.25,
+        0.9
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "W02-LOW",
+      "role": "wall_exterior",
+      "room": "Both",
+      "collection": "VAIC_02_Exterior_Walls",
+      "source": "CSV",
+      "label": "wall below opening",
+      "location": [
+        7.5,
+        15.875,
+        1.0
+      ],
+      "bbox_min": [
+        6.3,
+        15.75,
+        0.0
+      ],
+      "bbox_max": [
+        8.7,
+        16.0,
+        2.0
+      ],
+      "size": [
+        2.4,
+        0.25,
+        2.0
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "W03",
+      "role": "window_glazing",
+      "room": "Both",
+      "collection": "VAIC_08_Window_Glazing",
+      "source": "CSV (opening) + derived pane",
+      "label": "circular glazing",
+      "location": [
+        13.5,
+        15.875,
+        2.8
+      ],
+      "bbox_min": [
+        12.66,
+        15.835,
+        1.96
+      ],
+      "bbox_max": [
+        14.34,
+        15.915,
+        3.64
+      ],
+      "size": [
+        1.68,
+        0.08,
+        1.68
+      ],
+      "vertices": 128,
+      "faces": 66,
+      "materials": [
+        "VAIC_Glass_Window"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "W03-FRAME",
+      "role": "window_frame",
+      "room": "Both",
+      "collection": "VAIC_07_Window_Frames",
+      "source": "Derived from CSV opening",
+      "label": "Black metal circular window frame",
+      "location": [
+        13.5,
+        15.875,
+        2.8
+      ],
+      "bbox_min": [
+        12.6,
+        15.805,
+        1.9
+      ],
+      "bbox_max": [
+        14.4,
+        15.945,
+        3.7
+      ],
+      "size": [
+        1.8,
+        0.14,
+        1.8
+      ],
+      "vertices": 256,
+      "faces": 256,
+      "materials": [
+        "VAIC_Metal_Black"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "W03-HIGH",
+      "role": "wall_exterior",
+      "room": "Both",
+      "collection": "VAIC_02_Exterior_Walls",
+      "source": "CSV",
+      "label": "wall above opening",
+      "location": [
+        13.5,
+        15.875,
+        4.1
+      ],
+      "bbox_min": [
+        12.6,
+        15.75,
+        3.7
+      ],
+      "bbox_max": [
+        14.4,
+        16.0,
+        4.5
+      ],
+      "size": [
+        1.8,
+        0.25,
+        0.8
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "W03-INFILL",
+      "role": "wall_exterior",
+      "room": "Both",
+      "collection": "VAIC_02_Exterior_Walls",
+      "source": "CSV",
+      "label": "circular cutout corner infill",
+      "location": [
+        13.5,
+        15.875,
+        2.8
+      ],
+      "bbox_min": [
+        12.6,
+        15.75,
+        1.9
+      ],
+      "bbox_max": [
+        14.4,
+        16.0,
+        3.7
+      ],
+      "size": [
+        1.8,
+        0.25,
+        1.8
+      ],
+      "vertices": 256,
+      "faces": 136,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "W03-LOW",
+      "role": "wall_exterior",
+      "room": "Both",
+      "collection": "VAIC_02_Exterior_Walls",
+      "source": "CSV",
+      "label": "wall below opening",
+      "location": [
+        13.5,
+        15.875,
+        0.95
+      ],
+      "bbox_min": [
+        12.6,
+        15.75,
+        0.0
+      ],
+      "bbox_max": [
+        14.4,
+        16.0,
+        1.9
+      ],
+      "size": [
+        1.8,
+        0.25,
+        1.9
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "W04",
+      "role": "window_glazing",
+      "room": "Both",
+      "collection": "VAIC_08_Window_Glazing",
+      "source": "CSV (opening) + derived pane",
+      "label": "circular glazing",
+      "location": [
+        20.5,
+        15.875,
+        2.8
+      ],
+      "bbox_min": [
+        19.66,
+        15.835,
+        1.96
+      ],
+      "bbox_max": [
+        21.34,
+        15.915,
+        3.64
+      ],
+      "size": [
+        1.68,
+        0.08,
+        1.68
+      ],
+      "vertices": 128,
+      "faces": 66,
+      "materials": [
+        "VAIC_Glass_Window"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "W04-FRAME",
+      "role": "window_frame",
+      "room": "Both",
+      "collection": "VAIC_07_Window_Frames",
+      "source": "Derived from CSV opening",
+      "label": "Black metal circular window frame",
+      "location": [
+        20.5,
+        15.875,
+        2.8
+      ],
+      "bbox_min": [
+        19.6,
+        15.805,
+        1.9
+      ],
+      "bbox_max": [
+        21.4,
+        15.945,
+        3.7
+      ],
+      "size": [
+        1.8,
+        0.14,
+        1.8
+      ],
+      "vertices": 256,
+      "faces": 256,
+      "materials": [
+        "VAIC_Metal_Black"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "W04-HIGH",
+      "role": "wall_exterior",
+      "room": "Both",
+      "collection": "VAIC_02_Exterior_Walls",
+      "source": "CSV",
+      "label": "wall above opening",
+      "location": [
+        20.5,
+        15.875,
+        4.1
+      ],
+      "bbox_min": [
+        19.6,
+        15.75,
+        3.7
+      ],
+      "bbox_max": [
+        21.4,
+        16.0,
+        4.5
+      ],
+      "size": [
+        1.8,
+        0.25,
+        0.8
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "W04-INFILL",
+      "role": "wall_exterior",
+      "room": "Both",
+      "collection": "VAIC_02_Exterior_Walls",
+      "source": "CSV",
+      "label": "circular cutout corner infill",
+      "location": [
+        20.5,
+        15.875,
+        2.8
+      ],
+      "bbox_min": [
+        19.6,
+        15.75,
+        1.9
+      ],
+      "bbox_max": [
+        21.4,
+        16.0,
+        3.7
+      ],
+      "size": [
+        1.8,
+        0.25,
+        1.8
+      ],
+      "vertices": 256,
+      "faces": 136,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "W04-LOW",
+      "role": "wall_exterior",
+      "room": "Both",
+      "collection": "VAIC_02_Exterior_Walls",
+      "source": "CSV",
+      "label": "wall below opening",
+      "location": [
+        20.5,
+        15.875,
+        0.95
+      ],
+      "bbox_min": [
+        19.6,
+        15.75,
+        0.0
+      ],
+      "bbox_max": [
+        21.4,
+        16.0,
+        1.9
+      ],
+      "size": [
+        1.8,
+        0.25,
+        1.9
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "WALK-01",
+      "role": "site",
+      "room": "Exterior",
+      "collection": "VAIC_11_Site_Circulation",
+      "source": "Supplemental (floor plan preview)",
+      "label": "Exterior entrance walkway",
+      "location": [
+        5.0,
+        -1.5,
+        -0.1
+      ],
+      "bbox_min": [
+        3.25,
+        -3.0,
+        -0.2
+      ],
+      "bbox_max": [
+        6.75,
+        0.0,
+        0.0
+      ],
+      "size": [
+        3.5,
+        3.0,
+        0.2
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Charcoal_Accent",
+        "VAIC_Concrete_Paving"
+      ],
+      "corrected": false
+    },
+    {
+      "id": "WEST",
+      "role": "wall_exterior",
+      "room": "Both",
+      "collection": "VAIC_02_Exterior_Walls",
+      "source": "CSV (corrected)",
+      "label": "wall",
+      "location": [
+        0.125,
+        8.0,
+        2.25
+      ],
+      "bbox_min": [
+        0.0,
+        0.25,
+        0.0
+      ],
+      "bbox_max": [
+        0.25,
+        15.75,
+        4.5
+      ],
+      "size": [
+        0.25,
+        15.5,
+        4.5
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "materials": [
+        "VAIC_Wall_WarmWhite"
+      ],
+      "corrected": true
+    }
+  ]
+}

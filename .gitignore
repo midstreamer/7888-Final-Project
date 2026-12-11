@@ -1,0 +1,17 @@
+# Blender backups and autosaves
+*.blend1
+*.blend2
+*.blend@
+/models/*.blend~
+
+# Python
+__pycache__/
+*.pyc
+
+# Build logs
+/logs/
+
+# Editor / OS
+.DS_Store
+*.swp
+*~

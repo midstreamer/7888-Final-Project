@@ -1,0 +1,252 @@
+{
+  "project": {
+    "name": "Virtual Apparel Innovation Center",
+    "code": "VAIC",
+    "phase": "Development Phase 1 - Architectural Shell",
+    "course": "University of Missouri ISLT 7888 Virtual Reality Instructional Design",
+    "team": ["Chad Alessi", "Cheyenne Staib, MS"],
+    "target_platforms": ["FrameVR", "OpenSim"]
+  },
+  "blender": {
+    "required_version": "4.5",
+    "default_executable": "/home/chad/Applications/blender-4.5.17-linux-x64/blender"
+  },
+  "paths": {
+    "coordinate_schedule": "reference/VAIC_Build_Coordinates.csv",
+    "coordinate_corrections": "config/coordinate_corrections.json",
+    "materials": "config/materials.json",
+    "blend_file": "models/VAIC_Shell.blend",
+    "renders_dir": "renders",
+    "build_manifest": "docs/build_manifest.json",
+    "render_manifest": "renders/render_manifest.json",
+    "validation_results": "docs/validation_results.json",
+    "validation_report": "docs/validation_report.md",
+    "build_report": "docs/build_report.md",
+    "coordinate_changes": "docs/coordinate_changes.csv"
+  },
+  "building": {
+    "length_x": 24.0,
+    "depth_y": 16.0,
+    "ceiling_height": 4.5,
+    "wall_thickness": 0.25,
+    "floor_thickness": 0.2,
+    "roof_thickness": 0.2,
+    "finished_floor_z": 0.0,
+    "partition_center_x": 10.0,
+    "rooms": {
+      "Lecture": {
+        "label": "01 Lecture Studio",
+        "floor_id": "F01",
+        "gross_min": [0.0, 0.0],
+        "gross_max": [10.0, 16.0],
+        "ceiling_id": "CEIL-LEC"
+      },
+      "Lab": {
+        "label": "02 Garment Evaluation Laboratory",
+        "floor_id": "F02",
+        "gross_min": [10.0, 0.0],
+        "gross_max": [24.0, 16.0],
+        "ceiling_id": "CEIL-LAB"
+      }
+    }
+  },
+  "schedule_type_roles": {
+    "floor": "floor",
+    "roof": "roof",
+    "wall": "wall",
+    "north wall full segment": "wall",
+    "wall below opening": "wall",
+    "wall above opening": "wall",
+    "circular cutout corner infill": "wall_infill_circular",
+    "header": "door_header",
+    "sliding door panel": "door_panel",
+    "rectangular glazing": "window_rect",
+    "circular glazing": "window_circular"
+  },
+  "collections": {
+    "floor": "VAIC_01_Floors",
+    "wall_exterior": "VAIC_02_Exterior_Walls",
+    "wall_interior": "VAIC_03_Interior_Partition",
+    "door_header": "VAIC_04_Door_Headers",
+    "door_panel": "VAIC_05_Door_Panels",
+    "door_frame": "VAIC_06_Door_Frames",
+    "window_frame": "VAIC_07_Window_Frames",
+    "window_glazing": "VAIC_08_Window_Glazing",
+    "ceiling": "VAIC_09_Ceiling",
+    "roof": "VAIC_10_Roof",
+    "site": "VAIC_11_Site_Circulation",
+    "accent": "VAIC_12_Accents",
+    "context": "VAIC_Context",
+    "presentation": "VAIC_Presentation"
+  },
+  "openings": {
+    "door_labels": {
+      "D01": "Main entrance",
+      "D02": "Interior connector",
+      "D03": "Emergency exit"
+    },
+    "pocket_side_clearance": 0.01,
+    "pocket_head_clearance": 0.02,
+    "pocket_end_margin": 0.05,
+    "pocket_open_end_overcut": 0.01,
+    "pocket_floor_overcut": 0.01,
+    "min_pocket_skin": 0.03,
+    "door_panel_stile_width": 0.08,
+    "door_casing_width": 0.08,
+    "door_casing_depth": 0.03,
+    "window_frame_width": 0.06,
+    "window_frame_depth": 0.14,
+    "window_mullion_width": 0.05,
+    "circle_segments": 64
+  },
+  "site_elements": [
+    {
+      "object_id": "WALK-01",
+      "label": "Exterior entrance walkway",
+      "serves": "D01",
+      "center": [5.0, -1.5, -0.1],
+      "size": [3.5, 3.0, 0.2],
+      "basis": "Not scheduled in CSV. Extent scaled from VAIC_Floor_Plan_Preview.png main-entry slab; top flush with finished floor Z=0."
+    },
+    {
+      "object_id": "LAND-01",
+      "label": "Emergency exit landing",
+      "serves": "D03",
+      "center": [21.0, -1.0, -0.1],
+      "size": [3.0, 2.0, 0.2],
+      "basis": "Not scheduled in CSV. Extent scaled from VAIC_Floor_Plan_Preview.png emergency-exit slab; top flush with finished floor Z=0."
+    }
+  ],
+  "accents": {
+    "gold_band": {
+      "z_min": 4.05,
+      "z_max": 4.15,
+      "depth": 0.02
+    }
+  },
+  "context": {
+    "ground_size": 160.0,
+    "ground_z": -0.2
+  },
+  "lighting": {
+    "world_color_srgb": [0.80, 0.81, 0.82],
+    "world_strength": 0.85,
+    "sun_strength": 3.6,
+    "sun_angle_deg": 2.0,
+    "sun_rotation_deg": [42.0, 0.0, -32.0],
+    "sun_color_srgb": [1.0, 0.97, 0.92],
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": 0.0
+  },
+  "render": {
+    "engine": "EEVEE",
+    "fallback_engine": "CYCLES",
+    "eevee_samples": 48,
+    "cycles_samples": 64,
+    "cycles_device": "CPU",
+    "perspective_resolution": [1920, 1080],
+    "file_format": "PNG",
+    "color_depth": "8"
+  },
+  "cameras": [
+    {
+      "name": "CAM_01_Exterior_Front",
+      "output": "01_Exterior_Front.png",
+      "title": "Exterior – South (front) elevation perspective",
+      "type": "PERSP",
+      "location": [-6.5, -18.5, 1.7],
+      "target": [10.5, 3.5, 2.3],
+      "lens_mm": 32.0,
+      "hide_collections": [],
+      "doors": "closed"
+    },
+    {
+      "name": "CAM_02_Exterior_Aerial",
+      "output": "02_Exterior_Aerial.png",
+      "title": "Exterior – Southwest aerial",
+      "type": "PERSP",
+      "location": [-15.0, -20.0, 19.0],
+      "target": [12.0, 7.5, 0.5],
+      "lens_mm": 32.0,
+      "hide_collections": [],
+      "doors": "closed"
+    },
+    {
+      "name": "CAM_03_Exterior_North",
+      "output": "03_Exterior_North.png",
+      "title": "Exterior – North elevation perspective (window wall)",
+      "type": "PERSP",
+      "location": [21.0, 39.0, 1.7],
+      "target": [12.0, 10.0, 2.6],
+      "lens_mm": 30.0,
+      "hide_collections": [],
+      "doors": "closed",
+      "sun_rotation_deg": [48.0, 0.0, 145.0]
+    },
+    {
+      "name": "CAM_04_Floor_Plan",
+      "output": "04_Floor_Plan.png",
+      "title": "Orthographic floor plan – roof and ceiling hidden, section cut at 2.4 m, doors open",
+      "type": "ORTHO",
+      "location": [12.0, 7.0, 60.0],
+      "rotation_deg": [0.0, 0.0, 0.0],
+      "ortho_scale": 31.0,
+      "resolution": [2048, 1536],
+      "section_cut_height": 2.4,
+      "hide_collections": ["roof", "ceiling"],
+      "doors": "open",
+      "sun_rotation_deg": [9.0, 0.0, -35.0],
+      "annotations": [
+        {"text": "01  LECTURE STUDIO", "xy": [5.0, 8.9], "size": 0.62},
+        {"text": "10.00 x 16.00 m gross", "xy": [5.0, 8.0], "size": 0.36},
+        {"text": "02  GARMENT EVALUATION LAB", "xy": [17.0, 8.9], "size": 0.62},
+        {"text": "14.00 x 16.00 m gross", "xy": [17.0, 8.0], "size": 0.36},
+        {"text": "D01  MAIN ENTRY", "xy": [5.0, -3.75], "size": 0.42},
+        {"text": "D03  EMERGENCY EXIT", "xy": [21.0, -2.75], "size": 0.42},
+        {"text": "D02", "xy": [11.0, 7.8], "size": 0.42},
+        {"text": "W01", "xy": [2.5, 16.55], "size": 0.42},
+        {"text": "W02", "xy": [7.5, 16.55], "size": 0.42},
+        {"text": "W03", "xy": [13.5, 16.55], "size": 0.42},
+        {"text": "W04", "xy": [20.5, 16.55], "size": 0.42},
+        {"text": "N", "xy": [26.4, 15.3], "size": 0.6}
+      ],
+      "north_arrow": {"xy": [26.4, 16.9], "length": 1.2, "width": 0.7}
+    },
+    {
+      "name": "CAM_05_Architectural_Cutaway",
+      "output": "05_Architectural_Cutaway.png",
+      "title": "Architectural cutaway – roof and ceiling hidden, doors open",
+      "type": "PERSP",
+      "location": [33.5, -15.5, 26.5],
+      "target": [12.0, 7.5, 0.0],
+      "lens_mm": 30.0,
+      "hide_collections": ["roof", "ceiling"],
+      "doors": "open",
+      "sun_rotation_deg": [35.0, 0.0, -20.0]
+    }
+  ],
+  "validation": {
+    "tolerance": 0.005,
+    "overlap_sample_step": 0.05,
+    "overlap_max_samples_per_axis": 14,
+    "overlap_shrink": 0.002,
+    "avatar_radius": 0.3,
+    "avatar_probe_heights": [0.3, 1.0, 1.7],
+    "grid_step": 0.1,
+    "grid_min": [-3.5, -4.0],
+    "grid_max": [27.5, 19.5],
+    "points": {
+      "walkway": [5.0, -2.0],
+      "lecture": [5.0, 8.0],
+      "lab": [17.0, 8.0],
+      "exit_landing": [21.0, -1.2]
+    },
+    "room_probes": {
+      "Lecture": {"x_ray_y": 5.0, "y_ray_x": 3.0, "origin": [5.0, 5.0], "z": 1.0},
+      "Lab": {"x_ray_y": 5.0, "y_ray_x": 16.0, "origin": [17.0, 5.0], "z": 1.0}
+    },
+    "min_landing_depth": 1.5,
+    "site_ground_step_warning": 0.15
+  }
+}

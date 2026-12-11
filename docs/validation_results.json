@@ -1,0 +1,680 @@
+{
+  "generated": "2026-12-10T23:48:47+00:00",
+  "blend_file": "models/VAIC_Shell.blend",
+  "blender": "4.5.17 LTS",
+  "seconds": 1.4,
+  "counts": {
+    "PASS": 65,
+    "FAIL": 0,
+    "WARNING": 2,
+    "NOT TESTED": 7
+  },
+  "results": [
+    {
+      "category": "Environment",
+      "check": "Blender version",
+      "status": "PASS",
+      "detail": "Running 4.5.17 LTS; required 4.5.x",
+      "measured": "4.5.17 LTS",
+      "expected": "4.5"
+    },
+    {
+      "category": "Environment",
+      "check": "Model file",
+      "status": "PASS",
+      "detail": "Validated VAIC_Shell.blend",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Schedule conformance",
+      "check": "Architectural CSV rows present as named objects",
+      "status": "PASS",
+      "detail": "35/35 scheduled architectural identifiers present",
+      "measured": 35,
+      "expected": 35
+    },
+    {
+      "category": "Schedule conformance",
+      "check": "Object names retain architectural identifiers",
+      "status": "PASS",
+      "detail": "Every object name equals its vaic_id",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Schedule conformance",
+      "check": "Objects organized in role collections",
+      "status": "PASS",
+      "detail": "50 objects in 12 collections",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Schedule conformance",
+      "check": "Object extents match corrected schedule (doors closed)",
+      "status": "PASS",
+      "detail": "31 objects within \u00b10.005 m of corrected CSV extents",
+      "measured": 31,
+      "expected": 31
+    },
+    {
+      "category": "Dimensions",
+      "check": "Overall building length \u00d7 depth (exterior wall faces)",
+      "status": "PASS",
+      "detail": "24.000 \u00d7 16.000 m, SW exterior corner at (0.000, 0.000)",
+      "measured": [
+        24.0,
+        16.0
+      ],
+      "expected": [
+        24.0,
+        16.0
+      ]
+    },
+    {
+      "category": "Dimensions",
+      "check": "Floor slab footprint",
+      "status": "PASS",
+      "detail": "24.000 \u00d7 16.000 m",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Dimensions",
+      "check": "Overall height (slab underside to roof top)",
+      "status": "PASS",
+      "detail": "Z -0.200 to 4.700 = 4.900 m",
+      "measured": 4.9,
+      "expected": 4.9
+    },
+    {
+      "category": "Dimensions",
+      "check": "01 Lecture Studio gross dimensions",
+      "status": "PASS",
+      "detail": "10.000 \u00d7 16.000 m (floor F01)",
+      "measured": [
+        10.0,
+        16.0
+      ],
+      "expected": [
+        10.0,
+        16.0
+      ]
+    },
+    {
+      "category": "Dimensions",
+      "check": "01 Lecture Studio clear interior (ray-measured)",
+      "status": "PASS",
+      "detail": "9.625 \u00d7 15.500 m clear; floor area 149.2 m\u00b2 (gross 160 m\u00b2)",
+      "measured": [
+        9.625,
+        15.5
+      ],
+      "expected": [
+        9.625,
+        15.5
+      ]
+    },
+    {
+      "category": "Dimensions",
+      "check": "02 Garment Evaluation Laboratory gross dimensions",
+      "status": "PASS",
+      "detail": "14.000 \u00d7 16.000 m (floor F02)",
+      "measured": [
+        14.0,
+        16.0
+      ],
+      "expected": [
+        14.0,
+        16.0
+      ]
+    },
+    {
+      "category": "Dimensions",
+      "check": "02 Garment Evaluation Laboratory clear interior (ray-measured)",
+      "status": "PASS",
+      "detail": "13.625 \u00d7 15.500 m clear; floor area 211.2 m\u00b2 (gross 224 m\u00b2)",
+      "measured": [
+        13.625,
+        15.5
+      ],
+      "expected": [
+        13.625,
+        15.5
+      ]
+    },
+    {
+      "category": "Dimensions",
+      "check": "Wall thickness (walls, infill, headers)",
+      "status": "PASS",
+      "detail": "25/25 wall elements are 0.25 m thick",
+      "measured": 25,
+      "expected": 25
+    },
+    {
+      "category": "Dimensions",
+      "check": "Interior partition centerline",
+      "status": "PASS",
+      "detail": "Partition segments P01, P02 centered at X = [10.0]",
+      "measured": [
+        10.0
+      ],
+      "expected": 10.0
+    },
+    {
+      "category": "Dimensions",
+      "check": "Exterior walls lie inside the footprint",
+      "status": "PASS",
+      "detail": "All exterior wall elements within 0\u201324 \u00d7 0\u201316 m",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Elevations",
+      "check": "F01 finished floor and slab",
+      "status": "PASS",
+      "detail": "Top Z = 0.000, underside Z = -0.200, thickness 0.200 m",
+      "measured": [
+        0.0,
+        0.2
+      ],
+      "expected": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "category": "Elevations",
+      "check": "F02 finished floor and slab",
+      "status": "PASS",
+      "detail": "Top Z = 0.000, underside Z = -0.200, thickness 0.200 m",
+      "measured": [
+        0.0,
+        0.2
+      ],
+      "expected": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "category": "Elevations",
+      "check": "LAND-01 flush with finished floor",
+      "status": "PASS",
+      "detail": "Emergency exit landing: top Z = 0.000 (step-free threshold at D03)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Elevations",
+      "check": "WALK-01 flush with finished floor",
+      "status": "PASS",
+      "detail": "Exterior entrance walkway: top Z = 0.000 (step-free threshold at D01)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Elevations",
+      "check": "Walls bear on finished floor and stop at ceiling datum",
+      "status": "PASS",
+      "detail": "All wall elements within Z 0.00\u20134.50",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Ceiling",
+      "check": "Wall top elevation",
+      "status": "PASS",
+      "detail": "Maximum wall top Z = 4.500 m",
+      "measured": 4.5,
+      "expected": 4.5
+    },
+    {
+      "category": "Ceiling",
+      "check": "01 Lecture Studio clear ceiling height",
+      "status": "PASS",
+      "detail": "Vertical ray from finished floor hits CEIL-LEC at Z = 4.500 m",
+      "measured": 4.5,
+      "expected": 4.5
+    },
+    {
+      "category": "Ceiling",
+      "check": "02 Garment Evaluation Laboratory clear ceiling height",
+      "status": "PASS",
+      "detail": "Vertical ray from finished floor hits CEIL-LAB at Z = 4.500 m",
+      "measured": 4.5,
+      "expected": 4.5
+    },
+    {
+      "category": "Ceiling",
+      "check": "Ceiling finish faces downward",
+      "status": "PASS",
+      "detail": "2 ceiling planes, normals \u2212Z",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Roof",
+      "check": "Roof slab extents",
+      "status": "PASS",
+      "detail": "R01: 24.00 \u00d7 16.00 m, Z 4.500\u20134.700",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Roof",
+      "check": "Roof independent of building (not merged)",
+      "status": "PASS",
+      "detail": "R01 is a standalone object in VAIC_10_Roof with its own mesh; can be hidden/removed",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Ceiling",
+      "check": "Ceiling planes coincide with roof underside",
+      "status": "WARNING",
+      "detail": "CEIL-* planes are coplanar with the R01 underside at Z = 4.50 (blueprint datum). Both surfaces use VAIC_Ceiling_White so no visible artifact in Blender; confirm no z-fighting in FrameVR/OpenSim or drop the ceiling planes on export.",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Doors",
+      "check": "Three sliding door panels",
+      "status": "PASS",
+      "detail": "Found ['D01', 'D02', 'D03']",
+      "measured": 3,
+      "expected": 3
+    },
+    {
+      "category": "Doors",
+      "check": "D01 independent object",
+      "status": "PASS",
+      "detail": "Main entrance: standalone object, own mesh, origin at panel center, slide +2.2 m X, pocket host S02",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Doors",
+      "check": "D02 independent object",
+      "status": "PASS",
+      "detail": "Interior connector: standalone object, own mesh, origin at panel center, slide +2.2 m Y, pocket host P02",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Doors",
+      "check": "D03 independent object",
+      "status": "PASS",
+      "detail": "Emergency exit: standalone object, own mesh, origin at panel center, slide -2.2 m X, pocket host S02",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Doors",
+      "check": "D01 clear opening size",
+      "status": "PASS",
+      "detail": "Clear width 2.000 m, clear height 3.000 m (header underside)",
+      "measured": [
+        2.0,
+        3.0
+      ],
+      "expected": [
+        2.0,
+        3.0
+      ]
+    },
+    {
+      "category": "Doors",
+      "check": "D01 opening unobstructed when open",
+      "status": "PASS",
+      "detail": "99/99 through-rays clear across the full 2.00 \u00d7 3.00 m opening (all doors open; frames, walls, panels tested)",
+      "measured": 99,
+      "expected": 99
+    },
+    {
+      "category": "Doors",
+      "check": "D01 closed panel fills opening",
+      "status": "PASS",
+      "detail": "99/99 through-rays intercepted by the closed panel",
+      "measured": 99,
+      "expected": 99
+    },
+    {
+      "category": "Doors",
+      "check": "D02 clear opening size",
+      "status": "PASS",
+      "detail": "Clear width 2.000 m, clear height 3.000 m (header underside)",
+      "measured": [
+        2.0,
+        3.0
+      ],
+      "expected": [
+        2.0,
+        3.0
+      ]
+    },
+    {
+      "category": "Doors",
+      "check": "D02 opening unobstructed when open",
+      "status": "PASS",
+      "detail": "99/99 through-rays clear across the full 2.00 \u00d7 3.00 m opening (all doors open; frames, walls, panels tested)",
+      "measured": 99,
+      "expected": 99
+    },
+    {
+      "category": "Doors",
+      "check": "D02 closed panel fills opening",
+      "status": "PASS",
+      "detail": "99/99 through-rays intercepted by the closed panel",
+      "measured": 99,
+      "expected": 99
+    },
+    {
+      "category": "Doors",
+      "check": "D03 clear opening size",
+      "status": "PASS",
+      "detail": "Clear width 2.000 m, clear height 3.000 m (header underside)",
+      "measured": [
+        2.0,
+        3.0
+      ],
+      "expected": [
+        2.0,
+        3.0
+      ]
+    },
+    {
+      "category": "Doors",
+      "check": "D03 opening unobstructed when open",
+      "status": "PASS",
+      "detail": "99/99 through-rays clear across the full 2.00 \u00d7 3.00 m opening (all doors open; frames, walls, panels tested)",
+      "measured": 99,
+      "expected": 99
+    },
+    {
+      "category": "Doors",
+      "check": "D03 closed panel fills opening",
+      "status": "PASS",
+      "detail": "99/99 through-rays intercepted by the closed panel",
+      "measured": 99,
+      "expected": 99
+    },
+    {
+      "category": "Windows",
+      "check": "Rectangular window count",
+      "status": "PASS",
+      "detail": "2 rectangular windows",
+      "measured": 2,
+      "expected": 2
+    },
+    {
+      "category": "Windows",
+      "check": "Circular window count",
+      "status": "PASS",
+      "detail": "2 circular windows",
+      "measured": 2,
+      "expected": 2
+    },
+    {
+      "category": "Windows",
+      "check": "W01 genuine rectangular opening",
+      "status": "PASS",
+      "detail": "63/63 rays pass the wall (glazing/frame excluded); measured 2.400 \u00d7 1.600 m, sill Z = 2.000, head Z = 3.600",
+      "measured": [
+        2.4,
+        1.6
+      ],
+      "expected": [
+        2.4,
+        1.6
+      ]
+    },
+    {
+      "category": "Windows",
+      "check": "W01 frame and glazing installed in opening",
+      "status": "PASS",
+      "detail": "W01 glazing intercepts the opening ray; W01-FRAME present",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Windows",
+      "check": "W02 genuine rectangular opening",
+      "status": "PASS",
+      "detail": "63/63 rays pass the wall (glazing/frame excluded); measured 2.400 \u00d7 1.600 m, sill Z = 2.000, head Z = 3.600",
+      "measured": [
+        2.4,
+        1.6
+      ],
+      "expected": [
+        2.4,
+        1.6
+      ]
+    },
+    {
+      "category": "Windows",
+      "check": "W02 frame and glazing installed in opening",
+      "status": "PASS",
+      "detail": "W02 glazing intercepts the opening ray; W02-FRAME present",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Windows",
+      "check": "W03 genuine circular opening",
+      "status": "PASS",
+      "detail": "49/49 interior rays pass the wall; 4/4 corner rays blocked by W03-INFILL",
+      "measured": 1.799,
+      "expected": 1.8
+    },
+    {
+      "category": "Windows",
+      "check": "W03 circular opening diameter",
+      "status": "PASS",
+      "detail": "Radial rays (16) measure \u00d8 1.799\u20131.799 m (64-segment polygon), sill Z = 1.900",
+      "measured": 1.799,
+      "expected": 1.8
+    },
+    {
+      "category": "Windows",
+      "check": "W03 frame and glazing installed in opening",
+      "status": "PASS",
+      "detail": "W03 glazing intercepts the opening ray; W03-FRAME present",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Windows",
+      "check": "W04 genuine circular opening",
+      "status": "PASS",
+      "detail": "49/49 interior rays pass the wall; 4/4 corner rays blocked by W04-INFILL",
+      "measured": 1.799,
+      "expected": 1.8
+    },
+    {
+      "category": "Windows",
+      "check": "W04 circular opening diameter",
+      "status": "PASS",
+      "detail": "Radial rays (16) measure \u00d8 1.799\u20131.799 m (64-segment polygon), sill Z = 1.900",
+      "measured": 1.799,
+      "expected": 1.8
+    },
+    {
+      "category": "Windows",
+      "check": "W04 frame and glazing installed in opening",
+      "status": "PASS",
+      "detail": "W04 glazing intercepts the opening ray; W04-FRAME present",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Mesh validity",
+      "check": "Closed manifold solids, outward normals, no degenerate/duplicate/loose geometry",
+      "status": "PASS",
+      "detail": "51/51 meshes clean (3 intentional open surfaces: ceilings, ground)",
+      "measured": 51,
+      "expected": 51
+    },
+    {
+      "category": "Mesh validity",
+      "check": "Point contacts between shells within one object",
+      "status": "PASS",
+      "detail": "Circular infill corner pieces meet only at the four circle/square tangent points (CSV circle diameter equals infill size); each piece is a closed manifold shell: W03-INFILL (8 coincident vertex pairs between 4 separate shells); W04-INFILL (8 coincident vertex pairs between 4 separate shells)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Mesh validity",
+      "check": "Every face has an assigned material",
+      "status": "PASS",
+      "detail": "All faces reference valid material slots",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Overlaps",
+      "check": "No unintended volumetric overlap (doors closed)",
+      "status": "PASS",
+      "detail": "48 solids; 20 bounding-box-adjacent pairs sampled at \u22640.05 m; no shared volume (contacts are face-to-face only)",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "category": "Overlaps",
+      "check": "No unintended volumetric overlap (doors open)",
+      "status": "PASS",
+      "detail": "48 solids; 20 bounding-box-adjacent pairs sampled at \u22640.05 m; no shared volume (contacts are face-to-face only)",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "category": "Circulation",
+      "check": "Exterior-to-interior circulation",
+      "status": "PASS",
+      "detail": "Walkway \u2192 D01 \u2192 Lecture studio (only D01 open): reachable by a 0.6 m wide avatar probe (heights [0.3, 1.0, 1.7] m); path length 10.0 m",
+      "measured": 10.0,
+      "expected": "reachable"
+    },
+    {
+      "category": "Circulation",
+      "check": "Lecture-to-laboratory circulation",
+      "status": "PASS",
+      "detail": "Lecture studio \u2192 D02 \u2192 Laboratory (only D02 open): reachable by a 0.6 m wide avatar probe (heights [0.3, 1.0, 1.7] m); path length 12.0 m",
+      "measured": 12.0,
+      "expected": "reachable"
+    },
+    {
+      "category": "Circulation",
+      "check": "Emergency exit accessibility",
+      "status": "PASS",
+      "detail": "Laboratory \u2192 D03 \u2192 Emergency landing (only D03 open): reachable by a 0.6 m wide avatar probe (heights [0.3, 1.0, 1.7] m); path length 10.9 m",
+      "measured": 10.86,
+      "expected": "reachable"
+    },
+    {
+      "category": "Circulation",
+      "check": "Full building route",
+      "status": "PASS",
+      "detail": "Walkway \u2192 Lecture \u2192 Laboratory \u2192 Emergency landing (all doors open): reachable by a 0.6 m wide avatar probe (heights [0.3, 1.0, 1.7] m); path length 16.3 m",
+      "measured": 16.33,
+      "expected": "reachable"
+    },
+    {
+      "category": "Circulation",
+      "check": "Closed panels block passage",
+      "status": "PASS",
+      "detail": "With all three doors closed the interior is sealed from the exterior",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Circulation",
+      "check": "Laboratory floor coverage to emergency exit",
+      "status": "PASS",
+      "detail": "19370/19370 unobstructed laboratory cells reach LAND-01 via D03; longest exit travel 20.9 m (empty shell; informational, no code compliance asserted)",
+      "measured": 20.95,
+      "expected": null
+    },
+    {
+      "category": "Circulation",
+      "check": "Emergency landing serves D03",
+      "status": "PASS",
+      "detail": "LAND-01 spans X 19.50\u201322.50 (opening 20.00\u201322.00), depth 2.00 m (min 1.5 m), flush with Z = 0",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Circulation",
+      "check": "Entrance walkway serves D01",
+      "status": "PASS",
+      "detail": "WALK-01 spans X 3.25\u20136.75 (opening 4.00\u20136.00), depth 3.00 m, flush with Z = 0",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Circulation",
+      "check": "Site ground to walkway/landing edge",
+      "status": "WARNING",
+      "detail": "The render context ground plane is 0.20 m below the walkway and landing edges (exposed slab plinth). The site grade is not part of the shell; set grade or ramps during platform import.",
+      "measured": 0.2,
+      "expected": null
+    },
+    {
+      "category": "Not tested",
+      "check": "FrameVR runtime behavior",
+      "status": "NOT TESTED",
+      "detail": "Model has not been imported into FrameVR in Phase 1.",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Not tested",
+      "check": "OpenSim runtime behavior",
+      "status": "NOT TESTED",
+      "detail": "Model has not been imported into OpenSim in Phase 1.",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Not tested",
+      "check": "GLB / COLLADA export of the shell",
+      "status": "NOT TESTED",
+      "detail": "Export is a later-phase deliverable (exporters verified separately).",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Not tested",
+      "check": "Interactive door scripting",
+      "status": "NOT TESTED",
+      "detail": "Door panels carry open/closed metadata only; no platform scripts exist yet.",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Not tested",
+      "check": "Platform avatar collision and physics",
+      "status": "NOT TESTED",
+      "detail": "Circulation verified only with a geometric avatar probe in Blender.",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Not tested",
+      "check": "Real-time performance budgets",
+      "status": "NOT TESTED",
+      "detail": "Triangle/material budgets per platform not yet defined.",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Not tested",
+      "check": "Building-code compliance",
+      "status": "NOT TESTED",
+      "detail": "Concept drawing per blueprint; not a construction or code-compliance model.",
+      "measured": null,
+      "expected": null
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "schema": "VAIC coordinate corrections v1",
+  "description": "Reviewed overrides applied to reference/VAIC_Build_Coordinates.csv at build time. The reference CSV is never modified. Every applied change is written to docs/coordinate_changes.csv.",
+  "corrections": [
+    {
+      "object_id": "WEST",
+      "center": [0.125, 8.0, 2.25],
+      "size": [0.25, 15.5, 4.5],
+      "change_type": "TRIM_CORNER_OVERLAP",
+      "reason": "Scheduled WEST wall (Y 0-16) overlaps S01 (SW corner) and N01 (NW corner) by 0.25 x 0.25 x 4.5 m each. Trimmed to Y 0.25-15.75 so the south and north walls run the full 24 m; exterior faces and footprint are unchanged."
+    },
+    {
+      "object_id": "EAST",
+      "center": [23.875, 8.0, 2.25],
+      "size": [0.25, 15.5, 4.5],
+      "change_type": "TRIM_CORNER_OVERLAP",
+      "reason": "Scheduled EAST wall (Y 0-16) overlaps S03 (SE corner) and N05 (NE corner) by 0.25 x 0.25 x 4.5 m each. Trimmed to Y 0.25-15.75; exterior faces and footprint are unchanged."
+    },
+    {
+      "object_id": "P01",
+      "center": [10.0, 3.625, 2.25],
+      "size": [0.25, 6.75, 4.5],
+      "change_type": "TRIM_PARTITION_OVERLAP",
+      "reason": "Scheduled P01 (Y 0-7) penetrates the south exterior wall S02 (Y 0-0.25). Trimmed to start at the south wall interior face Y=0.25. The D02 jamb at Y=7.0 is unchanged."
+    },
+    {
+      "object_id": "P02",
+      "center": [10.0, 12.375, 2.25],
+      "size": [0.25, 6.75, 4.5],
+      "change_type": "TRIM_PARTITION_OVERLAP",
+      "reason": "Scheduled P02 (Y 9-16) penetrates the north exterior wall N03 (Y 15.75-16). Trimmed to end at the north wall interior face Y=15.75. The D02 jamb at Y=9.0 is unchanged."
+    }
+  ],
+  "documented_inconsistencies": [
+    {
+      "id": "INC-01",
+      "topic": "Exterior wall corners",
+      "finding": "WEST/EAST and S01/S03/N01/N05 all claim the four 0.25 m corner columns (double-counted volume).",
+      "resolution": "Corrected via TRIM_CORNER_OVERLAP on WEST and EAST."
+    },
+    {
+      "id": "INC-02",
+      "topic": "Partition ends",
+      "finding": "P01 and P02 extend to the exterior faces (Y=0 and Y=16) and intersect S02 and N03.",
+      "resolution": "Corrected via TRIM_PARTITION_OVERLAP on P01 and P02."
+    },
+    {
+      "id": "INC-03",
+      "topic": "Sliding door travel",
+      "finding": "Scheduled travel (D01 +2.2 X, D02 +2.2 Y, D03 -2.2 X) moves each 0.15 m panel into solid wall segments S02 and P02.",
+      "resolution": "Blueprint A02 directs 'model a pocket'. Concealed pocket cavities (0.17 m wide, 0.04 m skins each side) are cut into S02 (two pockets) and P02. Panel coordinates are unchanged."
+    },
+    {
+      "id": "INC-04",
+      "topic": "Door leaf count",
+      "finding": "Blueprint A02 elevation draws D01/D03 as two-leaf doors with a center mullion; the CSV schedules one 2.0 m sliding panel per door.",
+      "resolution": "CSV governs: one independent 2.0 m panel per door."
+    },
+    {
+      "id": "INC-05",
+      "topic": "Ceiling",
+      "finding": "No ceiling row in the CSV; blueprint datum 'ceiling underside Z=4.50' coincides with the R01 roof slab underside (Z 4.50-4.70).",
+      "resolution": "Ceiling generated as downward-facing finish planes at Z=4.50 over each room's clear interior. The roof underside uses the same ceiling material so the coincident surfaces cannot show visible z-fighting."
+    },
+    {
+      "id": "INC-06",
+      "topic": "Site circulation",
+      "finding": "Entrance walkway and emergency landing appear on the floor plan preview but are not scheduled in the CSV.",
+      "resolution": "Generated from config/environment.json site_elements (WALK-01 3.5 x 3.0 m, LAND-01 3.0 x 2.0 m), tops flush with Z=0."
+    },
+    {
+      "id": "INC-07",
+      "topic": "Glazing rows",
+      "finding": "Glazing rows give the full opening size (2.4 x 1.6 m; 1.8 m dia) but frames are also required inside the opening.",
+      "resolution": "Glazing rows define the opening. Panes are inset inside a 0.06 m black frame (rectangular windows also receive a 0.05 m center mullion, matching the A02 elevation). Opening sizes are unchanged."
+    },
+    {
+      "id": "INC-08",
+      "topic": "Room dimensions",
+      "finding": "Lecture 10 x 16 m and Lab 14 x 16 m are gross zone dimensions (exterior face to partition centerline).",
+      "resolution": "Gross dimensions retained. Clear interior dimensions are 9.625 x 15.50 m (Lecture) and 13.625 x 15.50 m (Lab); both are reported by validation."
+    },
+    {
+      "id": "INC-09",
+      "topic": "Schedule formatting",
+      "finding": "CSV uses CRLF line endings; object_type naming varies ('wall', 'north wall full segment'); the wall notes column repeats a generic build note.",
+      "resolution": "Parser normalizes line endings and maps object types through schedule_type_roles. No data change."
+    },
+    {
+      "id": "INC-10",
+      "topic": "Future furnishing interfaces",
+      "finding": "Deferred wall-mounted items L28 (X 6.40-8.80) and S4P (X 16.65-19.35) sit on the south wall over the D01 and D03 pocket zones (X 6.00-8.25 and X 17.75-20.00).",
+      "resolution": "No conflict for the shell (pockets are concealed inside the wall). Phase 2 must keep these items surface-mounted with no wall penetration."
+    },
+    {
+      "id": "INC-12",
+      "topic": "Circular infill topology",
+      "finding": "W03-INFILL / W04-INFILL are 1.8 m squares and the circular openings are 1.8 m in diameter, so the circle is tangent to the square edges and the 'square minus circle' has zero width at four points.",
+      "resolution": "Each infill is modeled as four closed corner pieces meeting only at the tangent points (no zero-length edges or non-manifold vertices). Validation reports these point contacts explicitly."
+    },
+    {
+      "id": "INC-11",
+      "topic": "Facade signage",
+      "finding": "Blueprint A02 shows a 'VAIC / APPAREL INNOVATION' sign band on the south elevation.",
+      "resolution": "Deferred to the graphics phase (signage is instructional/brand graphics)."
+    }
+  ]
+}
