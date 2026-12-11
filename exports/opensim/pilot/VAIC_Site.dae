@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <asset>
+    <contributor>
+      <author>Blender User</author>
+      <authoring_tool>Blender 4.5.17 LTS commit date:2026-11-23, commit time:15:05, hash:2f5ec98689b8</authoring_tool>
+    </contributor>
+    <created>2026-12-10T19:26:51</created>
+    <modified>2026-12-10T19:26:51</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_effects>
+    <effect id="VAIC_Concrete_Paving-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.3931231 0.3800563 0.3423916 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VAIC_Charcoal_Accent-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.02451501 0.02721178 0.0300741 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_images/>
+  <library_materials>
+    <material id="VAIC_Concrete_Paving-material" name="VAIC_Concrete_Paving">
+      <instance_effect url="#VAIC_Concrete_Paving-effect"/>
+    </material>
+    <material id="VAIC_Charcoal_Accent-material" name="VAIC_Charcoal_Accent">
+      <instance_effect url="#VAIC_Charcoal_Accent-effect"/>
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="LAND-01_mesh-mesh" name="LAND-01_mesh">
+      <mesh>
+        <source id="LAND-01_mesh-mesh-positions">
+          <float_array id="LAND-01_mesh-mesh-positions-array" count="24">-1.5 -1 -0.1 1.5 -1 -0.1 1.5 1 -0.1 -1.5 1 -0.1 -1.5 -1 0.1 1.5 -1 0.1 1.5 1 0.1 -1.5 1 0.1</float_array>
+          <technique_common>
+            <accessor source="#LAND-01_mesh-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="LAND-01_mesh-mesh-normals">
+          <float_array id="LAND-01_mesh-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#LAND-01_mesh-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="LAND-01_mesh-mesh-vertices">
+          <input semantic="POSITION" source="#LAND-01_mesh-mesh-positions"/>
+        </vertices>
+        <triangles material="VAIC_Concrete_Paving-material" count="2">
+          <input semantic="VERTEX" source="#LAND-01_mesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#LAND-01_mesh-mesh-normals" offset="1"/>
+          <p>5 1 7 1 4 1 5 7 6 7 7 7</p>
+        </triangles>
+        <triangles material="VAIC_Charcoal_Accent-material" count="10">
+          <input semantic="VERTEX" source="#LAND-01_mesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#LAND-01_mesh-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="RAMP-01_mesh-mesh" name="RAMP-01_mesh">
+      <mesh>
+        <source id="RAMP-01_mesh-mesh-positions">
+          <float_array id="RAMP-01_mesh-mesh-positions-array" count="18">-1.25 1.5 0.1 -1.25 1.5 -0.1 -1.25 -1.5 -0.1 1.25 1.5 0.1 1.25 1.5 -0.1 1.25 -1.5 -0.1</float_array>
+          <technique_common>
+            <accessor source="#RAMP-01_mesh-mesh-positions-array" count="6" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="RAMP-01_mesh-mesh-normals">
+          <float_array id="RAMP-01_mesh-mesh-normals-array" count="24">-1 0 0 1 0 0 0 1 0 0 0 -1 0 -0.06651896 0.9977852 0 1 0 0 0 -1 0 -0.06651896 0.9977852</float_array>
+          <technique_common>
+            <accessor source="#RAMP-01_mesh-mesh-normals-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="RAMP-01_mesh-mesh-vertices">
+          <input semantic="POSITION" source="#RAMP-01_mesh-mesh-positions"/>
+        </vertices>
+        <triangles material="VAIC_Concrete_Paving-material" count="2">
+          <input semantic="VERTEX" source="#RAMP-01_mesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RAMP-01_mesh-mesh-normals" offset="1"/>
+          <p>2 4 3 4 0 4 2 7 5 7 3 7</p>
+        </triangles>
+        <triangles material="VAIC_Charcoal_Accent-material" count="6">
+          <input semantic="VERTEX" source="#RAMP-01_mesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RAMP-01_mesh-mesh-normals" offset="1"/>
+          <p>0 0 1 0 2 0 3 1 5 1 4 1 3 2 1 2 0 2 4 3 2 3 1 3 3 5 4 5 1 5 4 6 5 6 2 6</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="RAMP-02_mesh-mesh" name="RAMP-02_mesh">
+      <mesh>
+        <source id="RAMP-02_mesh-mesh-positions">
+          <float_array id="RAMP-02_mesh-mesh-positions-array" count="18">-1.25 1.5 0.1 -1.25 1.5 -0.1 -1.25 -1.5 -0.1 1.25 1.5 0.1 1.25 1.5 -0.1 1.25 -1.5 -0.1</float_array>
+          <technique_common>
+            <accessor source="#RAMP-02_mesh-mesh-positions-array" count="6" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="RAMP-02_mesh-mesh-normals">
+          <float_array id="RAMP-02_mesh-mesh-normals-array" count="24">-1 0 0 1 0 0 0 1 0 0 0 -1 0 -0.06651896 0.9977852 0 1 0 0 0 -1 0 -0.06651896 0.9977852</float_array>
+          <technique_common>
+            <accessor source="#RAMP-02_mesh-mesh-normals-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="RAMP-02_mesh-mesh-vertices">
+          <input semantic="POSITION" source="#RAMP-02_mesh-mesh-positions"/>
+        </vertices>
+        <triangles material="VAIC_Concrete_Paving-material" count="2">
+          <input semantic="VERTEX" source="#RAMP-02_mesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RAMP-02_mesh-mesh-normals" offset="1"/>
+          <p>2 4 3 4 0 4 2 7 5 7 3 7</p>
+        </triangles>
+        <triangles material="VAIC_Charcoal_Accent-material" count="6">
+          <input semantic="VERTEX" source="#RAMP-02_mesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RAMP-02_mesh-mesh-normals" offset="1"/>
+          <p>0 0 1 0 2 0 3 1 5 1 4 1 3 2 1 2 0 2 4 3 2 3 1 3 3 5 4 5 1 5 4 6 5 6 2 6</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="WALK-01_mesh-mesh" name="WALK-01_mesh">
+      <mesh>
+        <source id="WALK-01_mesh-mesh-positions">
+          <float_array id="WALK-01_mesh-mesh-positions-array" count="24">-1.75 -1.5 -0.1 1.75 -1.5 -0.1 1.75 1.5 -0.1 -1.75 1.5 -0.1 -1.75 -1.5 0.1 1.75 -1.5 0.1 1.75 1.5 0.1 -1.75 1.5 0.1</float_array>
+          <technique_common>
+            <accessor source="#WALK-01_mesh-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="WALK-01_mesh-mesh-normals">
+          <float_array id="WALK-01_mesh-mesh-normals-array" count="36">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#WALK-01_mesh-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="WALK-01_mesh-mesh-vertices">
+          <input semantic="POSITION" source="#WALK-01_mesh-mesh-positions"/>
+        </vertices>
+        <triangles material="VAIC_Concrete_Paving-material" count="2">
+          <input semantic="VERTEX" source="#WALK-01_mesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#WALK-01_mesh-mesh-normals" offset="1"/>
+          <p>5 1 7 1 4 1 5 7 6 7 7 7</p>
+        </triangles>
+        <triangles material="VAIC_Charcoal_Accent-material" count="10">
+          <input semantic="VERTEX" source="#WALK-01_mesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#WALK-01_mesh-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 1 2 4 2 0 2 2 3 5 3 1 3 3 4 6 4 2 4 0 5 7 5 3 5 3 6 2 6 1 6 1 8 5 8 4 8 2 9 6 9 5 9 3 10 7 10 6 10 0 11 4 11 7 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="VAIC_Furnished" name="VAIC_Furnished">
+      <node id="LAND-01" name="LAND-01" type="NODE">
+        <matrix sid="transform">1 0 0 21 0 1 0 -1 0 0 1 -0.1 0 0 0 1</matrix>
+        <instance_geometry url="#LAND-01_mesh-mesh" name="LAND-01">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VAIC_Concrete_Paving-material" target="#VAIC_Concrete_Paving-material"/>
+              <instance_material symbol="VAIC_Charcoal_Accent-material" target="#VAIC_Charcoal_Accent-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="RAMP-01" name="RAMP-01" type="NODE">
+        <matrix sid="transform">1 0 0 5 0 1 0 -4.5 0 0 1 -0.1 0 0 0 1</matrix>
+        <instance_geometry url="#RAMP-01_mesh-mesh" name="RAMP-01">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VAIC_Concrete_Paving-material" target="#VAIC_Concrete_Paving-material"/>
+              <instance_material symbol="VAIC_Charcoal_Accent-material" target="#VAIC_Charcoal_Accent-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="RAMP-02" name="RAMP-02" type="NODE">
+        <matrix sid="transform">1 0 0 21 0 1 0 -3.5 0 0 1 -0.1 0 0 0 1</matrix>
+        <instance_geometry url="#RAMP-02_mesh-mesh" name="RAMP-02">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VAIC_Concrete_Paving-material" target="#VAIC_Concrete_Paving-material"/>
+              <instance_material symbol="VAIC_Charcoal_Accent-material" target="#VAIC_Charcoal_Accent-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="WALK-01" name="WALK-01" type="NODE">
+        <matrix sid="transform">1 0 0 5 0 1 0 -1.5 0 0 1 -0.1 0 0 0 1</matrix>
+        <instance_geometry url="#WALK-01_mesh-mesh" name="WALK-01">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VAIC_Concrete_Paving-material" target="#VAIC_Concrete_Paving-material"/>
+              <instance_material symbol="VAIC_Charcoal_Accent-material" target="#VAIC_Charcoal_Accent-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#VAIC_Furnished"/>
+  </scene>
+</COLLADA>

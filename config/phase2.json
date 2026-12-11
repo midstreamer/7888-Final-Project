@@ -1,0 +1,1917 @@
+{
+  "description": "Phase 2 - interior development and architectural refinement. Extends config/environment.json; Phase 1 settings are not modified.",
+  "paths": {
+    "furnished_blend": "models/VAIC_Furnished.blend",
+    "materials": "config/materials_phase2.json",
+    "renders_dir": "renders/phase2",
+    "render_manifest": "renders/phase2/render_manifest.json",
+    "build_manifest": "docs/phase2_build_manifest.json",
+    "build_report": "docs/phase2_build_report.md",
+    "validation_report": "docs/phase2_validation_report.md",
+    "validation_results": "docs/phase2_validation_results.json",
+    "export_report": "docs/phase2_export_report.md",
+    "export_manifest": "docs/phase2_export_manifest.json",
+    "furniture_inventory": "docs/furniture_inventory.csv",
+    "anchor_manifest": "docs/interaction_anchor_manifest.json",
+    "garment_manifest": "docs/garment_asset_manifest.csv",
+    "coordinate_changes": "docs/coordinate_changes.csv",
+    "signage_dir": "assets/signage/generated",
+    "framevr_pilot_dir": "exports/framevr/pilot",
+    "opensim_pilot_dir": "exports/opensim/pilot"
+  },
+  "architecture": {
+    "ceiling_mode": "roof_underside",
+    "ceiling_note": "Phase 1 CEIL-LEC/CEIL-LAB planes were coplanar with the R01 underside (Z 4.50, same facing). Phase 2 removes the redundant planes; the R01 underside (VAIC_Ceiling_White) is the finished ceiling at Z 4.50. Hiding R01 hides the ceiling for plan and cutaway views.",
+    "ramps": [
+      {
+        "object_id": "RAMP-01",
+        "label": "Main entrance access ramp",
+        "serves": "WALK-01",
+        "x_range": [
+          3.75,
+          6.25
+        ],
+        "y_high": -3.0,
+        "y_low": -6.0,
+        "z_high": 0.0,
+        "z_low": -0.2
+      },
+      {
+        "object_id": "RAMP-02",
+        "label": "Emergency exit access ramp",
+        "serves": "LAND-01",
+        "x_range": [
+          19.75,
+          22.25
+        ],
+        "y_high": -2.0,
+        "y_low": -5.0,
+        "z_high": 0.0,
+        "z_low": -0.2
+      }
+    ]
+  },
+  "coordinate_corrections": [
+    {
+      "object_id": "L01",
+      "center": [
+        5.0,
+        14.25,
+        1.875
+      ],
+      "size": [
+        4.9,
+        0.6,
+        3.75
+      ],
+      "change_type": "MEDIA_BOARD_ASSEMBLY",
+      "reason": "CSV 4.80 x 2.70 m is used as the active 16:9 screen (L01_Media_Board_Screen, unchanged position). A 0.05 m dark metal bezel (4.90 x 2.80 m) and a freestanding floor stand (feet 0.60 m deep) are added, so the assembly bounding box grows; screen bottom stays at Z 1.00 per blueprint A03."
+    },
+    {
+      "object_id": "L27",
+      "center": [
+        2.4,
+        0.325,
+        1.65
+      ],
+      "size": [
+        2.4,
+        0.15,
+        1.5
+      ],
+      "change_type": "SURFACE_MOUNT",
+      "reason": "Scheduled center leaves the display 0.055 m off the south wall face with no support. Moved perpendicular to the wall so the back face bears on the wall face (surface-mounted); size unchanged."
+    },
+    {
+      "object_id": "L28",
+      "center": [
+        7.6,
+        0.325,
+        1.65
+      ],
+      "size": [
+        2.4,
+        0.15,
+        1.5
+      ],
+      "change_type": "SURFACE_MOUNT",
+      "reason": "Brief: surface-mount L28. Scheduled back face is 0.055 m off the south wall over the D01 pocket zone (X 6.00-8.25). Moved so the back face bears on the wall face (Y 0.25) with zero penetration into the 0.04 m pocket skin; size unchanged."
+    },
+    {
+      "object_id": "L29",
+      "center": [
+        0.325,
+        8.0,
+        1.65
+      ],
+      "size": [
+        0.15,
+        1.8,
+        1.2
+      ],
+      "change_type": "SURFACE_MOUNT",
+      "reason": "Scheduled center leaves the display 0.055 m off the west wall face with no support. Moved perpendicular to the wall so the back face bears on the wall face (surface-mounted); size unchanged."
+    },
+    {
+      "object_id": "LP1",
+      "center": [
+        0.3,
+        3.2,
+        1.65
+      ],
+      "size": [
+        0.1,
+        1.05,
+        1.3
+      ],
+      "change_type": "SURFACE_MOUNT",
+      "reason": "Scheduled center leaves the display 0.02 m off the west wall face with no support. Moved perpendicular to the wall so the back face bears on the wall face (surface-mounted); size unchanged."
+    },
+    {
+      "object_id": "LP2",
+      "center": [
+        0.3,
+        5.5,
+        1.65
+      ],
+      "size": [
+        0.1,
+        1.05,
+        1.3
+      ],
+      "change_type": "SURFACE_MOUNT",
+      "reason": "Scheduled center leaves the display 0.02 m off the west wall face with no support. Moved perpendicular to the wall so the back face bears on the wall face (surface-mounted); size unchanged."
+    },
+    {
+      "object_id": "LP3",
+      "center": [
+        0.3,
+        9.65,
+        1.65
+      ],
+      "size": [
+        0.1,
+        1.05,
+        1.3
+      ],
+      "change_type": "SURFACE_MOUNT",
+      "reason": "Scheduled center leaves the display 0.02 m off the west wall face with no support. Moved perpendicular to the wall so the back face bears on the wall face (surface-mounted); size unchanged."
+    },
+    {
+      "object_id": "LP4",
+      "center": [
+        0.3,
+        13.0,
+        1.65
+      ],
+      "size": [
+        0.1,
+        1.05,
+        1.3
+      ],
+      "change_type": "SURFACE_MOUNT",
+      "reason": "Scheduled center leaves the display 0.02 m off the west wall face with no support. Moved perpendicular to the wall so the back face bears on the wall face (surface-mounted); size unchanged."
+    },
+    {
+      "object_id": "S2P",
+      "center": [
+        20.0,
+        15.675,
+        1.4
+      ],
+      "size": [
+        3.2,
+        0.15,
+        0.85
+      ],
+      "change_type": "WINDOW_CONFLICT",
+      "reason": "Scheduled S2P (Z 0.925-2.375) covers the lower 0.475 m of circular window W04 (sill Z 1.90) and stands 0.125 m off the north wall. Height reduced to 0.85 m (Z 0.975-1.825, fully below the sill) and surface-mounted on the wall face (Y 15.75)."
+    },
+    {
+      "object_id": "S3P",
+      "center": [
+        12.6,
+        0.325,
+        1.65
+      ],
+      "size": [
+        2.5,
+        0.15,
+        1.4
+      ],
+      "change_type": "SURFACE_MOUNT",
+      "reason": "Scheduled center leaves the display 0.055 m off the south wall face with no support. Moved perpendicular to the wall so the back face bears on the wall face (surface-mounted); size unchanged."
+    },
+    {
+      "object_id": "S4P",
+      "center": [
+        18.0,
+        0.325,
+        1.65
+      ],
+      "size": [
+        2.7,
+        0.15,
+        1.4
+      ],
+      "change_type": "SURFACE_MOUNT",
+      "reason": "Brief: surface-mount S4P. Scheduled back face is 0.055 m off the south wall over the D03 pocket zone (X 17.75-20.00). Moved so the back face bears on the wall face (Y 0.25) with zero penetration into the pocket skin; size unchanged."
+    },
+    {
+      "object_id": "B02",
+      "center": [
+        23.675,
+        8.0,
+        1.65
+      ],
+      "size": [
+        0.15,
+        2.9,
+        1.4
+      ],
+      "change_type": "SURFACE_MOUNT",
+      "reason": "Scheduled center leaves the display 0.055 m off the east wall face with no support. Moved perpendicular to the wall so the back face bears on the wall face (surface-mounted); size unchanged."
+    },
+    {
+      "object_id": "B03",
+      "center": [
+        23.675,
+        4.8,
+        1.65
+      ],
+      "size": [
+        0.15,
+        1.8,
+        1.4
+      ],
+      "change_type": "SURFACE_MOUNT",
+      "reason": "Scheduled center leaves the display 0.055 m off the east wall face with no support. Moved perpendicular to the wall so the back face bears on the wall face (surface-mounted); size unchanged."
+    },
+    {
+      "object_id": "B05",
+      "center": [
+        15.9,
+        0.6,
+        0.8
+      ],
+      "size": [
+        1.3,
+        0.6,
+        1.6
+      ],
+      "change_type": "DISPLAY_CONFLICT",
+      "reason": "Scheduled B05 cabinet (X 16.35-17.65, 1.6 m tall) stands in front of the S4P assessment display (X 16.65-19.35, Z from 0.70). Moved 1.1 m west (X 15.25-16.55) to clear the display; still against the south wall and clear of S3A and the D03 pocket."
+    }
+  ],
+  "furniture_types": {
+    "media board": "media_board",
+    "podium": "podium",
+    "instructor desk": "instructor_desk",
+    "chair": "chair",
+    "student desk": "student_desk",
+    "mannequin": "mannequin",
+    "bookshelf": "bookshelf",
+    "plant": "plant",
+    "wall display": "wall_display",
+    "poster": "poster",
+    "workstation": "workstation",
+    "collaboration table": "collaboration_table",
+    "cabinet": "cabinet"
+  },
+  "facings": {
+    "default_by_type": {
+      "chair": "N",
+      "student desk": "N",
+      "instructor desk": "N"
+    },
+    "by_id": {
+      "L01": "S",
+      "L02": "S",
+      "L04": "N",
+      "L21": "S",
+      "L22": "E",
+      "L23": "E",
+      "L24": "W",
+      "L27": "N",
+      "L28": "N",
+      "L29": "E",
+      "LP1": "E",
+      "LP2": "E",
+      "LP3": "E",
+      "LP4": "E",
+      "S1A": "S",
+      "S1B": "S",
+      "S3B": "N",
+      "S4B": "N",
+      "S1P": "N",
+      "S2A": "N",
+      "S3A": "S",
+      "S4A": "S",
+      "S2P": "S",
+      "S3P": "N",
+      "S4P": "N",
+      "B01": "N",
+      "BC11": "N",
+      "BC21": "N",
+      "BC31": "N",
+      "BC12": "S",
+      "BC22": "S",
+      "BC32": "S",
+      "B02": "W",
+      "B03": "W",
+      "B04": "E",
+      "B05": "N"
+    }
+  },
+  "variants": {
+    "L04": "task_chair"
+  },
+  "stations": {
+    "S1": {
+      "name": "01 | FIT ANALYSIS LAB",
+      "required": {
+        "mannequin": 2,
+        "pedestal": 2,
+        "workstation": 1,
+        "comparison_display": 1,
+        "station_sign": 1,
+        "instruction_display": 1,
+        "feedback_control": 1
+      },
+      "csv_members": [
+        "S1A",
+        "S1B",
+        "S1P"
+      ]
+    },
+    "S2": {
+      "name": "02 | MATERIAL INNOVATION LAB",
+      "required": {
+        "workstation": 1,
+        "sample_display_area": 3,
+        "swatch_placeholder": 3,
+        "comparison_display": 1,
+        "info_card": 3,
+        "station_sign": 1,
+        "selection_control": 3
+      },
+      "csv_members": [
+        "S2A",
+        "S2P"
+      ]
+    },
+    "S3": {
+      "name": "03 | CONSTRUCTION QUALITY LAB",
+      "required": {
+        "mannequin": 1,
+        "workstation": 1,
+        "detail_display": 1,
+        "inspection_area": 1,
+        "station_sign": 1,
+        "feedback_control": 1
+      },
+      "csv_members": [
+        "S3A",
+        "S3B",
+        "S3P"
+      ]
+    },
+    "S4": {
+      "name": "04 | DESIGN DECISION STUDIO",
+      "required": {
+        "mannequin": 1,
+        "workstation": 1,
+        "pedestal": 1,
+        "assessment_display": 1,
+        "submission_control": 1,
+        "station_sign": 1
+      },
+      "csv_members": [
+        "S4A",
+        "S4B",
+        "S4P"
+      ]
+    }
+  },
+  "station_members": {
+    "S1A": "S1",
+    "S1B": "S1",
+    "S1P": "S1",
+    "S2A": "S2",
+    "S2P": "S2",
+    "S3A": "S3",
+    "S3B": "S3",
+    "S3P": "S3",
+    "S4A": "S4",
+    "S4B": "S4",
+    "S4P": "S4",
+    "B01": "COLLAB",
+    "BC11": "COLLAB",
+    "BC12": "COLLAB",
+    "BC21": "COLLAB",
+    "BC22": "COLLAB",
+    "BC31": "COLLAB",
+    "BC32": "COLLAB",
+    "B02": "COLLAB",
+    "B03": "COLLAB",
+    "B04": "COLLAB",
+    "B05": "COLLAB",
+    "B06": "COLLAB",
+    "B07": "COLLAB"
+  },
+  "component_by_id": {
+    "S1A": "mannequin",
+    "S1B": "mannequin",
+    "S3B": "mannequin",
+    "S4B": "mannequin",
+    "S1P": "workstation",
+    "S2A": "workstation",
+    "S3A": "workstation",
+    "S4A": "workstation",
+    "S2P": "comparison_display",
+    "S3P": "detail_display",
+    "S4P": "assessment_display"
+  },
+  "display_content": {
+    "L27": "welcome",
+    "L28": "objectives",
+    "L29": "knowledge_check",
+    "LP1": "poster_1",
+    "LP2": "poster_2",
+    "LP3": "poster_3",
+    "LP4": "poster_4",
+    "S2P": "material_comparison",
+    "S3P": "construction_details",
+    "S4P": "assessment_instructions",
+    "B02": "whiteboard",
+    "B03": "submission"
+  },
+  "mannequins": {
+    "height": 1.75,
+    "pedestal_height": 0.15,
+    "garment_anchor_height": 1.25,
+    "max_triangles": 5000
+  },
+  "garments": [
+    {
+      "garment_id": "G01",
+      "name": "G01_Proper_Fit",
+      "mannequin": "L21",
+      "station": "LECTURE",
+      "purpose": "Exemplar garment for the lecture demonstration of the evaluation criteria"
+    },
+    {
+      "garment_id": "G02",
+      "name": "G02_Intentional_Fit_Issue",
+      "mannequin": "S1A",
+      "station": "S1",
+      "purpose": "Fit comparison - garment with an intentional fit issue (issue to be defined and validated by SME)"
+    },
+    {
+      "garment_id": "G03",
+      "name": "G03_Corrected_Fit",
+      "mannequin": "S1B",
+      "station": "S1",
+      "purpose": "Fit comparison - corrected version of G02 (correction to be defined and validated by SME)"
+    },
+    {
+      "garment_id": "G04",
+      "name": "G04_Construction_Issue",
+      "mannequin": "S3B",
+      "station": "S3",
+      "purpose": "Construction quality inspection garment (construction concern to be defined and validated by SME)"
+    },
+    {
+      "garment_id": "G05",
+      "name": "G05_Alternative_Material",
+      "mannequin": "L22",
+      "station": "LECTURE",
+      "purpose": "Alternative-material version for material comparison (proposed assignment; SME may move to Station 2)"
+    },
+    {
+      "garment_id": "G06",
+      "name": "G06_Independent_Assessment",
+      "mannequin": "S4B",
+      "station": "S4",
+      "purpose": "Garment for independent learner assessment (no expert answers displayed)"
+    }
+  ],
+  "signage": [
+    {
+      "object_id": "SG-EXT-VAIC",
+      "content": "exterior_main",
+      "facing": "S",
+      "center": [
+        13.0,
+        0.0,
+        3.4
+      ],
+      "size": [
+        7.0,
+        1.1
+      ],
+      "room": "Exterior"
+    },
+    {
+      "object_id": "SG-EXT-D01",
+      "content": "main_entrance",
+      "facing": "S",
+      "center": [
+        5.0,
+        0.0,
+        3.45
+      ],
+      "size": [
+        1.8,
+        0.45
+      ],
+      "room": "Exterior"
+    },
+    {
+      "object_id": "SG-EXT-D03",
+      "content": "emergency_exit",
+      "facing": "S",
+      "center": [
+        21.0,
+        0.0,
+        3.45
+      ],
+      "size": [
+        1.8,
+        0.45
+      ],
+      "room": "Exterior"
+    },
+    {
+      "object_id": "SG-INT-D03",
+      "content": "emergency_exit",
+      "facing": "N",
+      "center": [
+        21.0,
+        0.25,
+        3.45
+      ],
+      "size": [
+        1.8,
+        0.45
+      ],
+      "room": "Lab"
+    },
+    {
+      "object_id": "SG-RM-LEC",
+      "content": "room_lecture",
+      "facing": "S",
+      "center": [
+        2.4,
+        0.0,
+        1.7
+      ],
+      "size": [
+        1.8,
+        0.6
+      ],
+      "room": "Exterior"
+    },
+    {
+      "object_id": "SG-RM-LAB",
+      "content": "room_lab",
+      "facing": "W",
+      "center": [
+        9.875,
+        6.2,
+        1.7
+      ],
+      "size": [
+        1.2,
+        0.6
+      ],
+      "room": "Lecture"
+    },
+    {
+      "object_id": "SG-S01",
+      "content": "station_1",
+      "facing": "S",
+      "center": [
+        13.5,
+        15.75,
+        4.08
+      ],
+      "size": [
+        2.6,
+        0.5
+      ],
+      "room": "Lab",
+      "station": "S1",
+      "component": "station_sign"
+    },
+    {
+      "object_id": "SG-S02",
+      "content": "station_2",
+      "facing": "S",
+      "center": [
+        20.5,
+        15.75,
+        4.08
+      ],
+      "size": [
+        2.6,
+        0.5
+      ],
+      "room": "Lab",
+      "station": "S2",
+      "component": "station_sign"
+    },
+    {
+      "object_id": "SG-S03",
+      "content": "station_3",
+      "facing": "N",
+      "center": [
+        12.6,
+        0.25,
+        3.35
+      ],
+      "size": [
+        2.6,
+        0.5
+      ],
+      "room": "Lab",
+      "station": "S3",
+      "component": "station_sign"
+    },
+    {
+      "object_id": "SG-S04",
+      "content": "station_4",
+      "facing": "N",
+      "center": [
+        18.0,
+        0.25,
+        3.35
+      ],
+      "size": [
+        2.6,
+        0.5
+      ],
+      "room": "Lab",
+      "station": "S4",
+      "component": "station_sign"
+    },
+    {
+      "object_id": "S1-INFO",
+      "content": "station_1_instructions",
+      "facing": "S",
+      "center": [
+        11.2,
+        15.75,
+        1.85
+      ],
+      "size": [
+        1.6,
+        0.9
+      ],
+      "room": "Lab",
+      "station": "S1",
+      "component": "instruction_display",
+      "depth": 0.05
+    },
+    {
+      "object_id": "SG-FRAMEWORK",
+      "content": "framework",
+      "facing": "E",
+      "center": [
+        10.125,
+        14.0,
+        1.8
+      ],
+      "size": [
+        1.6,
+        1.0
+      ],
+      "room": "Lab",
+      "depth": 0.05
+    },
+    {
+      "object_id": "SG-TEAM",
+      "content": "team_review",
+      "facing": "W",
+      "center": [
+        23.75,
+        8.0,
+        2.75
+      ],
+      "size": [
+        2.4,
+        0.4
+      ],
+      "room": "Lab",
+      "station": "COLLAB",
+      "component": "collaboration_sign"
+    }
+  ],
+  "sign_content": {
+    "exterior_main": {
+      "template": "exterior",
+      "lines": [
+        "VAIC",
+        "VIRTUAL APPAREL INNOVATION CENTER",
+        "Explore. Evaluate. Innovate."
+      ]
+    },
+    "main_entrance": {
+      "template": "door",
+      "lines": [
+        "MAIN ENTRANCE"
+      ]
+    },
+    "emergency_exit": {
+      "template": "exit",
+      "lines": [
+        "EMERGENCY EXIT"
+      ]
+    },
+    "room_lecture": {
+      "template": "room",
+      "lines": [
+        "DIGITAL APPAREL DESIGN",
+        "LECTURE STUDIO"
+      ]
+    },
+    "room_lab": {
+      "template": "room",
+      "lines": [
+        "GARMENT EVALUATION",
+        "LABORATORY"
+      ]
+    },
+    "station_1": {
+      "template": "station",
+      "lines": [
+        "01",
+        "FIT ANALYSIS LAB"
+      ]
+    },
+    "station_2": {
+      "template": "station",
+      "lines": [
+        "02",
+        "MATERIAL INNOVATION LAB"
+      ]
+    },
+    "station_3": {
+      "template": "station",
+      "lines": [
+        "03",
+        "CONSTRUCTION QUALITY LAB"
+      ]
+    },
+    "station_4": {
+      "template": "station",
+      "lines": [
+        "04",
+        "DESIGN DECISION STUDIO"
+      ]
+    },
+    "station_1_instructions": {
+      "template": "panel",
+      "lines": [
+        "FIT ANALYSIS",
+        "Station instructions",
+        "Placeholder - content pending instructional review"
+      ]
+    },
+    "framework": {
+      "template": "panel",
+      "lines": [
+        "GARMENT EVALUATION FRAMEWORK",
+        "Fit  |  Functionality  |  Materials  |  Construction",
+        "Criteria detail pending SME review"
+      ]
+    },
+    "team_review": {
+      "template": "door",
+      "lines": [
+        "TEAM REVIEW"
+      ]
+    },
+    "welcome": {
+      "template": "panel",
+      "lines": [
+        "WELCOME",
+        "Digital Apparel Design Lecture Studio",
+        "Placeholder - welcome content pending instructional review"
+      ]
+    },
+    "objectives": {
+      "template": "panel",
+      "lines": [
+        "LEARNING OBJECTIVES",
+        "LO1 - LO5",
+        "Placeholder - final objectives supplied by the instructional team"
+      ]
+    },
+    "knowledge_check": {
+      "template": "panel",
+      "lines": [
+        "KNOWLEDGE CHECK",
+        "Three-question check",
+        "Placeholder - questions pending SME review"
+      ]
+    },
+    "poster_1": {
+      "template": "poster",
+      "lines": [
+        "LP1",
+        "Apparel graphic placeholder"
+      ]
+    },
+    "poster_2": {
+      "template": "poster",
+      "lines": [
+        "LP2",
+        "Apparel graphic placeholder"
+      ]
+    },
+    "poster_3": {
+      "template": "poster",
+      "lines": [
+        "LP3",
+        "Apparel graphic placeholder"
+      ]
+    },
+    "poster_4": {
+      "template": "poster",
+      "lines": [
+        "LP4",
+        "Apparel graphic placeholder"
+      ]
+    },
+    "material_comparison": {
+      "template": "tiles",
+      "lines": [
+        "MATERIAL COMPARISON"
+      ],
+      "tiles": [
+        "SAMPLE A",
+        "SAMPLE B",
+        "SAMPLE C"
+      ],
+      "note": "Specifications pending SME validation"
+    },
+    "construction_details": {
+      "template": "tiles",
+      "lines": [
+        "CONSTRUCTION DETAILS"
+      ],
+      "tiles": [
+        "SEAMS",
+        "CLOSURES",
+        "POCKETS",
+        "HEMS + FINISHES"
+      ],
+      "note": "Close-up image placeholders"
+    },
+    "assessment_instructions": {
+      "template": "panel",
+      "lines": [
+        "INDEPENDENT ASSESSMENT",
+        "Assessment instructions placeholder",
+        "No expert answers are displayed at this station"
+      ]
+    },
+    "whiteboard": {
+      "template": "whiteboard",
+      "lines": [
+        "TEAM REVIEW"
+      ],
+      "tiles": [
+        "Observed Issue",
+        "Supporting Evidence",
+        "Recommended Modification",
+        "Expected Improvement",
+        "Remaining Questions"
+      ]
+    },
+    "submission": {
+      "template": "panel",
+      "lines": [
+        "SUBMIT EVALUATION",
+        "Submission link placeholder",
+        "Connects to the individual final assessment"
+      ]
+    },
+    "media_board": {
+      "template": "screen",
+      "lines": [
+        "VAIC",
+        "Digital Garment Evaluation",
+        "Fit  |  Materials  |  Construction  |  Functionality"
+      ]
+    },
+    "monitor_s1": {
+      "template": "screen_small",
+      "lines": [
+        "GARMENT COMPARISON",
+        "View A  |  View B",
+        "CLO views pending"
+      ]
+    },
+    "monitor_s4": {
+      "template": "screen_small",
+      "lines": [
+        "INDEPENDENT EVALUATION",
+        "Workspace placeholder",
+        "Responses submitted at B03"
+      ]
+    },
+    "card_a": {
+      "template": "card",
+      "lines": [
+        "MATERIAL A",
+        "Information pending",
+        "SME validation"
+      ]
+    },
+    "card_b": {
+      "template": "card",
+      "lines": [
+        "MATERIAL B",
+        "Information pending",
+        "SME validation"
+      ]
+    },
+    "card_c": {
+      "template": "card",
+      "lines": [
+        "MATERIAL C",
+        "Information pending",
+        "SME validation"
+      ]
+    },
+    "swatch_a": {
+      "template": "swatch",
+      "lines": [
+        "SWATCH A",
+        "PLACEHOLDER"
+      ]
+    },
+    "swatch_b": {
+      "template": "swatch",
+      "lines": [
+        "SWATCH B",
+        "PLACEHOLDER"
+      ]
+    },
+    "swatch_c": {
+      "template": "swatch",
+      "lines": [
+        "SWATCH C",
+        "PLACEHOLDER"
+      ]
+    }
+  },
+  "sign_palette": {
+    "panel": [
+      0.165,
+      0.18,
+      0.2
+    ],
+    "ink": [
+      0.97,
+      0.96,
+      0.93
+    ],
+    "muted": [
+      0.72,
+      0.73,
+      0.74
+    ],
+    "gold": [
+      0.86,
+      0.68,
+      0.33
+    ],
+    "exit": [
+      0.11,
+      0.55,
+      0.27
+    ],
+    "screen": [
+      0.05,
+      0.06,
+      0.08
+    ],
+    "whiteboard": [
+      0.96,
+      0.96,
+      0.95
+    ],
+    "whiteboard_ink": [
+      0.2,
+      0.22,
+      0.25
+    ],
+    "swatch": [
+      0.82,
+      0.8,
+      0.76
+    ]
+  },
+  "anchors": [
+    {
+      "id": "INT_D01_Main_Entrance",
+      "target": "D01",
+      "room": "Exterior/Lecture",
+      "station": "ENTRY",
+      "offset": [
+        0,
+        -0.6,
+        -0.3
+      ],
+      "facing": "S",
+      "interaction": "Door open/close trigger for sliding panel D01 (slide +2.2 m X)",
+      "framevr": "Separate door GLB; animate or toggle visibility via Frame object controls",
+      "opensim": "Scripted prim on D01 panel; touch_start -> llSetPos along +X 2.2 m"
+    },
+    {
+      "id": "INT_D02_Laboratory_Entrance",
+      "target": "D02",
+      "room": "Lecture/Lab",
+      "station": "CONNECTOR",
+      "offset": [
+        -0.6,
+        0,
+        -0.3
+      ],
+      "facing": "W",
+      "interaction": "Door open/close trigger for sliding panel D02 (slide +2.2 m Y)",
+      "framevr": "Separate door GLB; toggle via Frame object controls",
+      "opensim": "Scripted prim; slide +2.2 m Y"
+    },
+    {
+      "id": "INT_D03_Emergency_Exit",
+      "target": "D03",
+      "room": "Lab",
+      "station": "EXIT",
+      "offset": [
+        0,
+        0.6,
+        -0.3
+      ],
+      "facing": "N",
+      "interaction": "Door open/close trigger for sliding panel D03 (slide -2.2 m X); exit route",
+      "framevr": "Separate door GLB; keep open by default if Frame cannot script doors",
+      "opensim": "Scripted prim; slide -2.2 m X; consider phantom-when-open"
+    },
+    {
+      "id": "INT_L01_Media_Board",
+      "target": "L01_Media_Board_Screen",
+      "room": "Lecture",
+      "station": "LECTURE",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facing": "S",
+      "interaction": "Main instructional media surface (16:9, 4.80 x 2.70 m)",
+      "framevr": "Place a Frame screen-share/video/web asset at this anchor, same size and facing",
+      "opensim": "Shared media (llSetPrimMediaParams) on the screen face"
+    },
+    {
+      "id": "INT_S01_Garment_A",
+      "target": "S1A",
+      "room": "Lab",
+      "station": "S1",
+      "offset": [
+        0,
+        0,
+        0.35
+      ],
+      "facing": "S",
+      "interaction": "Garment A view / reveal (G02 placeholder)",
+      "framevr": "3D model or image asset placement",
+      "opensim": "Touch-to-reveal scripted prim"
+    },
+    {
+      "id": "INT_S01_Garment_B",
+      "target": "S1B",
+      "room": "Lab",
+      "station": "S1",
+      "offset": [
+        0,
+        0,
+        0.35
+      ],
+      "facing": "S",
+      "interaction": "Garment B view / reveal (G03 placeholder)",
+      "framevr": "3D model or image asset placement",
+      "opensim": "Touch-to-reveal scripted prim"
+    },
+    {
+      "id": "INT_S01_Feedback",
+      "target": "S1-CTRL",
+      "room": "Lab",
+      "station": "S1",
+      "offset": [
+        0.0,
+        0.0,
+        0.05
+      ],
+      "facing": "S",
+      "interaction": "Feedback control placeholder",
+      "framevr": "Clickable image/link asset",
+      "opensim": "touch_start -> feedback dialog (llDialog)"
+    },
+    {
+      "id": "INT_S02_Material_A",
+      "target": "S2-CTRL-A",
+      "room": "Lab",
+      "station": "S2",
+      "offset": [
+        0.0,
+        0.0,
+        0.05
+      ],
+      "facing": "S",
+      "interaction": "Material A selection control (data pending SME)",
+      "framevr": "Clickable asset revealing specification card",
+      "opensim": "touch_start -> show card texture"
+    },
+    {
+      "id": "INT_S02_Material_B",
+      "target": "S2-CTRL-B",
+      "room": "Lab",
+      "station": "S2",
+      "offset": [
+        0.0,
+        0.0,
+        0.05
+      ],
+      "facing": "S",
+      "interaction": "Material B selection control (data pending SME)",
+      "framevr": "Clickable asset revealing specification card",
+      "opensim": "touch_start -> show card texture"
+    },
+    {
+      "id": "INT_S02_Material_C",
+      "target": "S2-CTRL-C",
+      "room": "Lab",
+      "station": "S2",
+      "offset": [
+        0.0,
+        0.0,
+        0.05
+      ],
+      "facing": "S",
+      "interaction": "Material C selection control (data pending SME)",
+      "framevr": "Clickable asset revealing specification card",
+      "opensim": "touch_start -> show card texture"
+    },
+    {
+      "id": "INT_S03_Construction_Detail",
+      "target": "S3P",
+      "room": "Lab",
+      "station": "S3",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facing": "N",
+      "interaction": "Enlarged construction detail images (seams, closures, pockets, hems)",
+      "framevr": "Image assets placed over the four tiles",
+      "opensim": "Texture-swap or media on S3P face"
+    },
+    {
+      "id": "INT_S03_Feedback",
+      "target": "S3-CTRL",
+      "room": "Lab",
+      "station": "S3",
+      "offset": [
+        0.0,
+        0.0,
+        0.05
+      ],
+      "facing": "N",
+      "interaction": "Feedback control placeholder",
+      "framevr": "Clickable image/link asset",
+      "opensim": "touch_start -> feedback dialog"
+    },
+    {
+      "id": "INT_S04_Assessment",
+      "target": "S4-CTRL",
+      "room": "Lab",
+      "station": "S4",
+      "offset": [
+        0.0,
+        0.0,
+        0.05
+      ],
+      "facing": "N",
+      "interaction": "Independent assessment entry; withholds expert answers until submission",
+      "framevr": "Link asset to external assessment form",
+      "opensim": "touch_start -> llLoadURL to assessment"
+    },
+    {
+      "id": "INT_B02_Collaboration_Whiteboard",
+      "target": "B02",
+      "room": "Lab",
+      "station": "COLLAB",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facing": "W",
+      "interaction": "Collaborative whiteboard (five headings)",
+      "framevr": "Frame whiteboard/sticky-note asset at this anchor",
+      "opensim": "Shared media whiteboard or notecard giver"
+    },
+    {
+      "id": "INT_B03_Submission",
+      "target": "B03",
+      "room": "Lab",
+      "station": "COLLAB",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "facing": "W",
+      "interaction": "Assessment submission board",
+      "framevr": "Link asset to submission form",
+      "opensim": "touch_start -> llLoadURL to submission form"
+    }
+  ],
+  "lighting": {
+    "fixture_size": [
+      1.2,
+      0.3,
+      0.04
+    ],
+    "lecture_fixtures": {
+      "x": [
+        2.5,
+        5.0,
+        7.5
+      ],
+      "y": [
+        2.5,
+        6.0,
+        9.5,
+        12.5
+      ]
+    },
+    "lab_fixtures": {
+      "x": [
+        12.5,
+        15.7,
+        18.9,
+        22.0
+      ],
+      "y": [
+        2.6,
+        6.0,
+        9.6,
+        13.2
+      ]
+    },
+    "fixture_power_w": 90.0,
+    "fixture_color_srgb": [
+      1.0,
+      0.97,
+      0.92
+    ],
+    "accent_power_w": 260.0,
+    "accent_spot_deg": 32.0,
+    "instructor_power_w": 300.0,
+    "collab_pendant": {
+      "center": [
+        17.0,
+        8.0
+      ],
+      "z": 3.1,
+      "size": [
+        2.4,
+        0.25,
+        0.05
+      ],
+      "power_w": 140.0
+    },
+    "world_strength_interior": 0.85,
+    "interior_exposure": 0.0
+  },
+  "cameras": [
+    {
+      "name": "P2_01_Exterior_Front",
+      "output": "01_Exterior_Front.png",
+      "title": "Exterior - south entrance with access ramps and signage",
+      "type": "PERSP",
+      "location": [
+        -6.5,
+        -19.5,
+        1.7
+      ],
+      "target": [
+        10.5,
+        2.5,
+        2.3
+      ],
+      "lens_mm": 30.0,
+      "hide_collections": [],
+      "doors": "closed"
+    },
+    {
+      "name": "P2_02_Exterior_Aerial",
+      "output": "02_Exterior_Aerial.png",
+      "title": "Exterior - southwest aerial",
+      "type": "PERSP",
+      "location": [
+        -15.0,
+        -22.0,
+        19.0
+      ],
+      "target": [
+        12.0,
+        6.5,
+        0.5
+      ],
+      "lens_mm": 32.0,
+      "hide_collections": [],
+      "doors": "closed"
+    },
+    {
+      "name": "P2_03_Exterior_North",
+      "output": "03_Exterior_North.png",
+      "title": "Exterior - north window wall",
+      "type": "PERSP",
+      "location": [
+        21.0,
+        39.0,
+        1.7
+      ],
+      "target": [
+        12.0,
+        10.0,
+        2.6
+      ],
+      "lens_mm": 30.0,
+      "hide_collections": [],
+      "doors": "closed",
+      "sun_rotation_deg": [
+        48.0,
+        0.0,
+        145.0
+      ]
+    },
+    {
+      "name": "P2_04_Furnished_Floor_Plan",
+      "output": "04_Furnished_Floor_Plan.png",
+      "title": "Furnished orthographic floor plan - roof hidden, section cut 2.4 m, doors open",
+      "type": "ORTHO",
+      "location": [
+        12.0,
+        5.6,
+        60.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ortho_scale": 33.0,
+      "resolution": [
+        2048,
+        1536
+      ],
+      "section_cut_height": 2.4,
+      "hide_collections": [
+        "roof",
+        "fixtures"
+      ],
+      "doors": "open",
+      "sun_rotation_deg": [
+        9.0,
+        0.0,
+        -35.0
+      ],
+      "plan": true,
+      "annotations": [
+        {
+          "text": "01  LECTURE STUDIO",
+          "xy": [
+            5.0,
+            8.25
+          ],
+          "size": 0.5
+        },
+        {
+          "text": "02  GARMENT EVALUATION LAB",
+          "xy": [
+            17.0,
+            11.3
+          ],
+          "size": 0.5
+        },
+        {
+          "text": "S1 FIT",
+          "xy": [
+            13.45,
+            12.5
+          ],
+          "size": 0.36
+        },
+        {
+          "text": "S2 MATERIALS",
+          "xy": [
+            20.0,
+            12.5
+          ],
+          "size": 0.36
+        },
+        {
+          "text": "S3 CONSTRUCTION",
+          "xy": [
+            13.6,
+            5.0
+          ],
+          "size": 0.36
+        },
+        {
+          "text": "S4 DESIGN DECISION",
+          "xy": [
+            18.4,
+            5.3
+          ],
+          "size": 0.36
+        },
+        {
+          "text": "TEAM REVIEW",
+          "xy": [
+            17.0,
+            10.2
+          ],
+          "size": 0.3
+        },
+        {
+          "text": "D01",
+          "xy": [
+            5.0,
+            -0.6
+          ],
+          "size": 0.36
+        },
+        {
+          "text": "D02",
+          "xy": [
+            10.85,
+            8.0
+          ],
+          "size": 0.36
+        },
+        {
+          "text": "D03",
+          "xy": [
+            21.0,
+            -0.6
+          ],
+          "size": 0.36
+        },
+        {
+          "text": "MAIN ENTRY RAMP",
+          "xy": [
+            5.0,
+            -6.6
+          ],
+          "size": 0.36
+        },
+        {
+          "text": "EXIT RAMP",
+          "xy": [
+            21.0,
+            -5.6
+          ],
+          "size": 0.36
+        },
+        {
+          "text": "N",
+          "xy": [
+            27.0,
+            15.0
+          ],
+          "size": 0.6
+        }
+      ],
+      "north_arrow": {
+        "xy": [
+          27.0,
+          16.6
+        ],
+        "length": 1.2,
+        "width": 0.7
+      }
+    },
+    {
+      "name": "P2_05_Furnished_Cutaway",
+      "output": "05_Furnished_Architectural_Cutaway.png",
+      "title": "Furnished architectural cutaway - roof hidden, doors open",
+      "type": "PERSP",
+      "location": [
+        33.5,
+        -16.5,
+        26.5
+      ],
+      "target": [
+        12.0,
+        7.0,
+        0.0
+      ],
+      "lens_mm": 30.0,
+      "hide_collections": [
+        "roof",
+        "fixtures"
+      ],
+      "doors": "open",
+      "sun_rotation_deg": [
+        35.0,
+        0.0,
+        -20.0
+      ]
+    },
+    {
+      "name": "P2_06_Lecture_Studio_Front",
+      "output": "06_Lecture_Studio_Front.png",
+      "title": "Lecture studio - toward the media board",
+      "type": "PERSP",
+      "location": [
+        6.3,
+        0.9,
+        1.85
+      ],
+      "target": [
+        4.4,
+        12.5,
+        1.95
+      ],
+      "lens_mm": 18.0,
+      "hide_collections": [],
+      "doors": "closed",
+      "interior": true
+    },
+    {
+      "name": "P2_07_Lecture_Studio_Rear",
+      "output": "07_Lecture_Studio_Rear.png",
+      "title": "Lecture studio - toward the entrance and instruction displays",
+      "type": "PERSP",
+      "location": [
+        8.65,
+        13.3,
+        2.45
+      ],
+      "target": [
+        3.4,
+        1.5,
+        1.0
+      ],
+      "lens_mm": 18.0,
+      "hide_collections": [],
+      "doors": "closed",
+      "interior": true
+    },
+    {
+      "name": "P2_08_Laboratory_Overview",
+      "output": "08_Laboratory_Overview.png",
+      "title": "Garment evaluation laboratory overview",
+      "type": "PERSP",
+      "location": [
+        10.8,
+        2.3,
+        3.2
+      ],
+      "target": [
+        19.0,
+        11.0,
+        0.8
+      ],
+      "lens_mm": 16.0,
+      "hide_collections": [],
+      "doors": "closed",
+      "interior": true
+    },
+    {
+      "name": "P2_09_Fit_Analysis_Station",
+      "output": "09_Fit_Analysis_Station.png",
+      "title": "Station 1 - Fit Analysis Lab",
+      "type": "PERSP",
+      "location": [
+        13.45,
+        9.4,
+        1.75
+      ],
+      "target": [
+        13.45,
+        14.0,
+        1.4
+      ],
+      "lens_mm": 24.0,
+      "hide_collections": [],
+      "doors": "closed",
+      "interior": true
+    },
+    {
+      "name": "P2_10_Material_Innovation_Station",
+      "output": "10_Material_Innovation_Station.png",
+      "title": "Station 2 - Material Innovation Lab",
+      "type": "PERSP",
+      "location": [
+        18.6,
+        10.4,
+        2.0
+      ],
+      "target": [
+        20.1,
+        14.4,
+        1.0
+      ],
+      "lens_mm": 24.0,
+      "hide_collections": [],
+      "doors": "closed",
+      "interior": true
+    },
+    {
+      "name": "P2_11_Construction_Quality_Station",
+      "output": "11_Construction_Quality_Station.png",
+      "title": "Station 3 - Construction Quality Lab",
+      "type": "PERSP",
+      "location": [
+        14.6,
+        6.2,
+        1.95
+      ],
+      "target": [
+        13.2,
+        1.8,
+        1.25
+      ],
+      "lens_mm": 22.0,
+      "hide_collections": [],
+      "doors": "closed",
+      "interior": true
+    },
+    {
+      "name": "P2_12_Design_Decision_Station",
+      "output": "12_Design_Decision_Station.png",
+      "title": "Station 4 - Design Decision Studio",
+      "type": "PERSP",
+      "location": [
+        16.4,
+        6.3,
+        1.95
+      ],
+      "target": [
+        19.8,
+        2.0,
+        1.25
+      ],
+      "lens_mm": 22.0,
+      "hide_collections": [],
+      "doors": "closed",
+      "interior": true
+    },
+    {
+      "name": "P2_13_Collaboration_Area",
+      "output": "13_Collaboration_Area.png",
+      "title": "Collaboration area - team review table and whiteboard",
+      "type": "PERSP",
+      "location": [
+        12.0,
+        11.8,
+        2.5
+      ],
+      "target": [
+        19.5,
+        7.4,
+        1.0
+      ],
+      "lens_mm": 22.0,
+      "hide_collections": [],
+      "doors": "closed",
+      "interior": true
+    }
+  ],
+  "navigation": {
+    "grid_step": 0.1,
+    "grid_min": [
+      -3.5,
+      -10.0
+    ],
+    "grid_max": [
+      27.5,
+      19.5
+    ],
+    "avatar_radius": 0.3,
+    "probe_heights": [
+      0.25,
+      0.6,
+      1.0,
+      1.6
+    ],
+    "max_step": 0.05,
+    "spawn": [
+      8.0,
+      -8.0
+    ],
+    "primary_width": 2.0,
+    "secondary_width": 1.5,
+    "width_tolerance": 0.05,
+    "target_radius": 0.75,
+    "targets": [
+      {
+        "id": "main_entrance",
+        "label": "Main entrance (D01 threshold)",
+        "xy": [
+          5.0,
+          0.125
+        ],
+        "class": "primary"
+      },
+      {
+        "id": "lecture_seating",
+        "label": "Lecture studio seating (cross aisle)",
+        "xy": [
+          5.0,
+          7.9
+        ],
+        "class": "primary"
+      },
+      {
+        "id": "instructor_area",
+        "label": "Instructor demonstration area (behind podium)",
+        "xy": [
+          5.0,
+          13.25
+        ],
+        "class": "secondary"
+      },
+      {
+        "id": "media_board",
+        "label": "Main media board (front of screen)",
+        "xy": [
+          3.4,
+          13.4
+        ],
+        "class": "secondary"
+      },
+      {
+        "id": "lab_entrance",
+        "label": "Laboratory entrance (D02 threshold)",
+        "xy": [
+          10.0,
+          8.0
+        ],
+        "class": "primary"
+      },
+      {
+        "id": "station_1",
+        "label": "Station 1 - Fit Analysis",
+        "xy": [
+          13.45,
+          12.1
+        ],
+        "class": "secondary"
+      },
+      {
+        "id": "station_2",
+        "label": "Station 2 - Material Innovation",
+        "xy": [
+          20.0,
+          12.2
+        ],
+        "class": "secondary"
+      },
+      {
+        "id": "station_3",
+        "label": "Station 3 - Construction Quality",
+        "xy": [
+          13.6,
+          5.1
+        ],
+        "class": "secondary"
+      },
+      {
+        "id": "station_4",
+        "label": "Station 4 - Design Decision",
+        "xy": [
+          18.65,
+          5.3
+        ],
+        "class": "secondary"
+      },
+      {
+        "id": "collaboration",
+        "label": "Collaboration area",
+        "xy": [
+          17.0,
+          10.3
+        ],
+        "class": "secondary"
+      },
+      {
+        "id": "submission_board",
+        "label": "Submission board (B03)",
+        "xy": [
+          22.8,
+          4.8
+        ],
+        "class": "secondary"
+      },
+      {
+        "id": "emergency_exit",
+        "label": "Emergency exit (D03 threshold)",
+        "xy": [
+          21.0,
+          0.125
+        ],
+        "class": "primary"
+      },
+      {
+        "id": "exit_ramp",
+        "label": "Exterior exit ramp foot",
+        "xy": [
+          21.0,
+          -5.4
+        ],
+        "class": "primary"
+      }
+    ],
+    "primary_route": [
+      "main_entrance",
+      "lab_entrance",
+      "emergency_exit",
+      "exit_ramp"
+    ],
+    "seat_access_tolerance": 0.8,
+    "mannequin_standoff": 0.3,
+    "mannequin_directions": 16,
+    "mannequin_min_coverage": 0.5,
+    "mannequin_warn_coverage": 0.75,
+    "doorway_clear_depth": 1.2,
+    "exit_clear_zone": {
+      "x": [
+        19.5,
+        22.5
+      ],
+      "y": [
+        0.25,
+        2.25
+      ]
+    },
+    "navmesh_cell": 0.2,
+    "framevr_spawn_note": "FrameVR uses the scene origin as the default spawn; the FrameVR export is translated so the configured spawn point becomes (0,0,0) with the site grade at Y-up 0."
+  },
+  "validation": {
+    "tolerance": 0.005,
+    "placement_tolerance": 0.03,
+    "ramp_max_slope": 0.0833,
+    "media_board_size": [
+      4.8,
+      2.7
+    ],
+    "static_triangle_target": 100000,
+    "mannequin_triangle_target": 5000,
+    "texture_max_default": 1024,
+    "texture_max_display": 2048,
+    "door_sweep_step": 0.1
+  },
+  "export": {
+    "framevr_site_apron": {
+      "min": [
+        -12.0,
+        -14.0
+      ],
+      "max": [
+        36.0,
+        28.0
+      ],
+      "z": -0.2
+    },
+    "opensim_max_faces": 8,
+    "opensim_max_prim_size": 256.0,
+    "opensim_upload_limit_bytes": 52428800,
+    "framevr_upload_limit_bytes": 52428800,
+    "framevr_bounding_radius": 500.0
+  },
+  "collections": {
+    "lecture": "VAIC_20_Lecture_Furniture",
+    "media": "VAIC_21_Media_Displays",
+    "lab": "VAIC_22_Laboratory_Stations",
+    "collaboration": "VAIC_23_Collaboration",
+    "mannequins": "VAIC_24_Mannequins",
+    "signage": "VAIC_25_Signage",
+    "fixtures": "VAIC_26_Light_Fixtures",
+    "navigation": "VAIC_27_Navigation",
+    "anchors": "VAIC_28_Interaction_Anchors",
+    "garments": "VAIC_29_Garment_Placeholders",
+    "render_lights": "VAIC_Render_Lights",
+    "interior_root": "VAIC_Interior"
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "engine": "BLENDER_EEVEE_NEXT",
+  "samples": 48,
+  "blender": "4.5.17 LTS",
+  "views": [
+    {
+      "file": "renders/phase2/01_Exterior_Front.png",
+      "title": "Exterior - south entrance with access ramps and signage",
+      "camera": "P2_01_Exterior_Front",
+      "projection": "PERSP",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "hidden_collections": [],
+      "doors": "closed",
+      "section_cut_height": null,
+      "seconds": 80.9
+    },
+    {
+      "file": "renders/phase2/02_Exterior_Aerial.png",
+      "title": "Exterior - southwest aerial",
+      "camera": "P2_02_Exterior_Aerial",
+      "projection": "PERSP",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "hidden_collections": [],
+      "doors": "closed",
+      "section_cut_height": null,
+      "seconds": 96.0
+    },
+    {
+      "file": "renders/phase2/03_Exterior_North.png",
+      "title": "Exterior - north window wall",
+      "camera": "P2_03_Exterior_North",
+      "projection": "PERSP",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "hidden_collections": [],
+      "doors": "closed",
+      "section_cut_height": null,
+      "seconds": 81.2
+    },
+    {
+      "file": "renders/phase2/04_Furnished_Floor_Plan.png",
+      "title": "Furnished orthographic floor plan - roof hidden, section cut 2.4 m, doors open",
+      "camera": "P2_04_Furnished_Floor_Plan",
+      "projection": "ORTHO",
+      "resolution": [
+        2048,
+        1536
+      ],
+      "hidden_collections": [
+        "VAIC_10_Roof",
+        "VAIC_26_Light_Fixtures"
+      ],
+      "doors": "open",
+      "section_cut_height": 2.4,
+      "seconds": 202.6
+    },
+    {
+      "file": "renders/phase2/05_Furnished_Architectural_Cutaway.png",
+      "title": "Furnished architectural cutaway - roof hidden, doors open",
+      "camera": "P2_05_Furnished_Cutaway",
+      "projection": "PERSP",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "hidden_collections": [
+        "VAIC_10_Roof",
+        "VAIC_26_Light_Fixtures"
+      ],
+      "doors": "open",
+      "section_cut_height": null,
+      "seconds": 112.3
+    },
+    {
+      "file": "renders/phase2/06_Lecture_Studio_Front.png",
+      "title": "Lecture studio - toward the media board",
+      "camera": "P2_06_Lecture_Studio_Front",
+      "projection": "PERSP",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "hidden_collections": [],
+      "doors": "closed",
+      "section_cut_height": null,
+      "seconds": 68057.4
+    },
+    {
+      "file": "renders/phase2/07_Lecture_Studio_Rear.png",
+      "title": "Lecture studio - toward the entrance and instruction displays",
+      "camera": "P2_07_Lecture_Studio_Rear",
+      "projection": "PERSP",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "hidden_collections": [],
+      "doors": "closed",
+      "section_cut_height": null,
+      "seconds": 214.7
+    },
+    {
+      "file": "renders/phase2/08_Laboratory_Overview.png",
+      "title": "Garment evaluation laboratory overview",
+      "camera": "P2_08_Laboratory_Overview",
+      "projection": "PERSP",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "hidden_collections": [],
+      "doors": "closed",
+      "section_cut_height": null,
+      "seconds": 189.1
+    },
+    {
+      "file": "renders/phase2/09_Fit_Analysis_Station.png",
+      "title": "Station 1 - Fit Analysis Lab",
+      "camera": "P2_09_Fit_Analysis_Station",
+      "projection": "PERSP",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "hidden_collections": [],
+      "doors": "closed",
+      "section_cut_height": null,
+      "seconds": 164.4
+    },
+    {
+      "file": "renders/phase2/10_Material_Innovation_Station.png",
+      "title": "Station 2 - Material Innovation Lab",
+      "camera": "P2_10_Material_Innovation_Station",
+      "projection": "PERSP",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "hidden_collections": [],
+      "doors": "closed",
+      "section_cut_height": null,
+      "seconds": 158.3
+    },
+    {
+      "file": "renders/phase2/11_Construction_Quality_Station.png",
+      "title": "Station 3 - Construction Quality Lab",
+      "camera": "P2_11_Construction_Quality_Station",
+      "projection": "PERSP",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "hidden_collections": [],
+      "doors": "closed",
+      "section_cut_height": null,
+      "seconds": 163.3
+    },
+    {
+      "file": "renders/phase2/12_Design_Decision_Station.png",
+      "title": "Station 4 - Design Decision Studio",
+      "camera": "P2_12_Design_Decision_Station",
+      "projection": "PERSP",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "hidden_collections": [],
+      "doors": "closed",
+      "section_cut_height": null,
+      "seconds": 163.2
+    },
+    {
+      "file": "renders/phase2/13_Collaboration_Area.png",
+      "title": "Collaboration area - team review table and whiteboard",
+      "camera": "P2_13_Collaboration_Area",
+      "projection": "PERSP",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "hidden_collections": [],
+      "doors": "closed",
+      "section_cut_height": null,
+      "seconds": 183.6
+    }
+  ],
+  "note": "Blender EEVEE presentation renders of models/VAIC_Furnished.blend. These are not FrameVR or OpenSim screenshots; platform appearance is NOT TESTED."
+}

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <asset>
+    <contributor>
+      <author>Blender User</author>
+      <authoring_tool>Blender 4.5.17 LTS commit date:2026-11-23, commit time:15:05, hash:2f5ec98689b8</authoring_tool>
+    </contributor>
+    <created>2026-12-10T19:26:51</created>
+    <modified>2026-12-10T19:26:51</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_effects/>
+  <library_images/>
+  <library_geometries>
+    <geometry id="LAND-01_PHYS-mesh" name="LAND-01_PHYS">
+      <mesh>
+        <source id="LAND-01_PHYS-mesh-positions">
+          <float_array id="LAND-01_PHYS-mesh-positions-array" count="24">19.5 -2 -0.2 19.5 -2 0 22.5 -2 0 22.5 0 0 22.5 0 -0.2 19.5 0 0 19.5 0 -0.2 22.5 -2 -0.2</float_array>
+          <technique_common>
+            <accessor source="#LAND-01_PHYS-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="LAND-01_PHYS-mesh-normals">
+          <float_array id="LAND-01_PHYS-mesh-normals-array" count="36">0 1 0 0 1 0 0 0 1 0 0 1 1 0 0 1 0 0 0 0 -1 0 0 -1 -1 0 0 -1 0 0 0 -1 0 0 -1 0</float_array>
+          <technique_common>
+            <accessor source="#LAND-01_PHYS-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="LAND-01_PHYS-mesh-vertices">
+          <input semantic="POSITION" source="#LAND-01_PHYS-mesh-positions"/>
+        </vertices>
+        <triangles count="12">
+          <input semantic="VERTEX" source="#LAND-01_PHYS-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#LAND-01_PHYS-mesh-normals" offset="1"/>
+          <p>4 0 6 0 5 0 4 1 5 1 3 1 5 2 1 2 2 2 5 3 2 3 3 3 2 4 7 4 4 4 2 5 4 5 3 5 7 6 0 6 6 6 7 7 6 7 4 7 6 8 0 8 1 8 6 9 1 9 5 9 1 10 0 10 7 10 1 11 7 11 2 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="RAMP-01_PHYS-mesh" name="RAMP-01_PHYS">
+      <mesh>
+        <source id="RAMP-01_PHYS-mesh-positions">
+          <float_array id="RAMP-01_PHYS-mesh-positions-array" count="18">3.75 -3 0 6.25 -3 0 6.25 -6 -0.2 6.25 -3 -0.2 3.75 -3 -0.2 3.75 -6 -0.2</float_array>
+          <technique_common>
+            <accessor source="#RAMP-01_PHYS-mesh-positions-array" count="6" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="RAMP-01_PHYS-mesh-normals">
+          <float_array id="RAMP-01_PHYS-mesh-normals-array" count="24">0 0 -1 0 0 -1 0 -0.06651896 0.9977852 0 -0.06651896 0.9977852 -1 0 0 0 1 0 0 1 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#RAMP-01_PHYS-mesh-normals-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="RAMP-01_PHYS-mesh-vertices">
+          <input semantic="POSITION" source="#RAMP-01_PHYS-mesh-positions"/>
+        </vertices>
+        <triangles count="8">
+          <input semantic="VERTEX" source="#RAMP-01_PHYS-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RAMP-01_PHYS-mesh-normals" offset="1"/>
+          <p>4 0 3 0 2 0 4 1 2 1 5 1 2 2 1 2 0 2 2 3 0 3 5 3 0 4 4 4 5 4 0 5 1 5 3 5 0 6 3 6 4 6 3 7 1 7 2 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="RAMP-02_PHYS-mesh" name="RAMP-02_PHYS">
+      <mesh>
+        <source id="RAMP-02_PHYS-mesh-positions">
+          <float_array id="RAMP-02_PHYS-mesh-positions-array" count="18">19.75 -2 0 22.25 -2 0 22.25 -5 -0.2 22.25 -2 -0.2 19.75 -2 -0.2 19.75 -5 -0.2</float_array>
+          <technique_common>
+            <accessor source="#RAMP-02_PHYS-mesh-positions-array" count="6" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="RAMP-02_PHYS-mesh-normals">
+          <float_array id="RAMP-02_PHYS-mesh-normals-array" count="24">0 0 -1 0 0 -1 0 -0.06651896 0.9977852 0 -0.06651896 0.9977852 -1 0 0 0 1 0 0 1 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#RAMP-02_PHYS-mesh-normals-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="RAMP-02_PHYS-mesh-vertices">
+          <input semantic="POSITION" source="#RAMP-02_PHYS-mesh-positions"/>
+        </vertices>
+        <triangles count="8">
+          <input semantic="VERTEX" source="#RAMP-02_PHYS-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#RAMP-02_PHYS-mesh-normals" offset="1"/>
+          <p>4 0 3 0 2 0 4 1 2 1 5 1 2 2 1 2 0 2 2 3 0 3 5 3 0 4 4 4 5 4 0 5 1 5 3 5 0 6 3 6 4 6 3 7 1 7 2 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="WALK-01_PHYS-mesh" name="WALK-01_PHYS">
+      <mesh>
+        <source id="WALK-01_PHYS-mesh-positions">
+          <float_array id="WALK-01_PHYS-mesh-positions-array" count="24">3.25 -3 -0.2 3.25 -3 0 6.75 -3 0 6.75 0 0 6.75 0 -0.2 3.25 0 0 3.25 0 -0.2 6.75 -3 -0.2</float_array>
+          <technique_common>
+            <accessor source="#WALK-01_PHYS-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="WALK-01_PHYS-mesh-normals">
+          <float_array id="WALK-01_PHYS-mesh-normals-array" count="36">0 1 0 0 1 0 0 0 1 0 0 1 1 0 0 1 0 0 0 0 -1 0 0 -1 -1 0 0 -1 0 0 0 -1 0 0 -1 0</float_array>
+          <technique_common>
+            <accessor source="#WALK-01_PHYS-mesh-normals-array" count="12" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="WALK-01_PHYS-mesh-vertices">
+          <input semantic="POSITION" source="#WALK-01_PHYS-mesh-positions"/>
+        </vertices>
+        <triangles count="12">
+          <input semantic="VERTEX" source="#WALK-01_PHYS-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#WALK-01_PHYS-mesh-normals" offset="1"/>
+          <p>4 0 6 0 5 0 4 1 5 1 3 1 5 2 1 2 2 2 5 3 2 3 3 3 2 4 7 4 4 4 2 5 4 5 3 5 7 6 0 6 6 6 7 7 6 7 4 7 6 8 0 8 1 8 6 9 1 9 5 9 1 10 0 10 7 10 1 11 7 11 2 11</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="VAIC_Furnished" name="VAIC_Furnished">
+      <node id="LAND-01_PHYS" name="LAND-01_PHYS" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#LAND-01_PHYS-mesh" name="LAND-01_PHYS"/>
+      </node>
+      <node id="RAMP-01_PHYS" name="RAMP-01_PHYS" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#RAMP-01_PHYS-mesh" name="RAMP-01_PHYS"/>
+      </node>
+      <node id="RAMP-02_PHYS" name="RAMP-02_PHYS" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#RAMP-02_PHYS-mesh" name="RAMP-02_PHYS"/>
+      </node>
+      <node id="WALK-01_PHYS" name="WALK-01_PHYS" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#WALK-01_PHYS-mesh" name="WALK-01_PHYS"/>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#VAIC_Furnished"/>
+  </scene>
+</COLLADA>

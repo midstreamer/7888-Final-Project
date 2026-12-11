@@ -1,0 +1,592 @@
+{
+  "project": {
+    "name": "Virtual Apparel Innovation Center",
+    "code": "VAIC",
+    "phase": "Development Phase 1 - Architectural Shell",
+    "course": "University of Missouri ISLT 7888 Virtual Reality Instructional Design",
+    "team": [
+      "Chad Alessi",
+      "Cheyenne Staib, MS"
+    ],
+    "target_platforms": [
+      "FrameVR",
+      "OpenSim"
+    ]
+  },
+  "phase": "Development Phase 2 - interior development",
+  "blender_version": "4.5.17 LTS",
+  "blend_file": "models/VAIC_Furnished.blend",
+  "build_seconds": 9.0,
+  "navigation_seconds": 2.9,
+  "shell_fingerprint_sha256": "ac8ab529733c6da593e99127afe2469bb26e7f562c4423a4e28c676b49bf700a",
+  "interior_fingerprint_sha256": "c3d72c88fc65df286ed28cba9a0edf3d38163fe516c00f8adcf12e2584ff8e83",
+  "phase1_baseline_untouched": "models/VAIC_Shell.blend",
+  "architecture_options": {
+    "ceiling_mode": "roof_underside",
+    "ramps": [
+      "RAMP-01",
+      "RAMP-02"
+    ]
+  },
+  "phase2_corrections": [
+    "L01",
+    "L27",
+    "L28",
+    "L29",
+    "LP1",
+    "LP2",
+    "LP3",
+    "LP4",
+    "S2P",
+    "S3P",
+    "S4P",
+    "B02",
+    "B03",
+    "B05"
+  ],
+  "change_count": {
+    "phase1": 18,
+    "phase2": 23
+  },
+  "shell_objects": 51,
+  "interior_objects": {
+    "mesh": 134,
+    "unique_meshes": 59,
+    "empties": 21
+  },
+  "render_lights": 37,
+  "fixtures": 37,
+  "textures": {
+    "assessment_instructions": {
+      "path": "assets/signage/generated/VAIC_assessment_instructions.png",
+      "resolution": [
+        1024,
+        512
+      ],
+      "size_m": [
+        2.7,
+        1.4
+      ],
+      "template": "panel"
+    },
+    "card_a": {
+      "path": "assets/signage/generated/VAIC_card_a.png",
+      "resolution": [
+        256,
+        256
+      ],
+      "size_m": [
+        0.3,
+        0.2
+      ],
+      "template": "card"
+    },
+    "card_b": {
+      "path": "assets/signage/generated/VAIC_card_b.png",
+      "resolution": [
+        256,
+        256
+      ],
+      "size_m": [
+        0.3,
+        0.2
+      ],
+      "template": "card"
+    },
+    "card_c": {
+      "path": "assets/signage/generated/VAIC_card_c.png",
+      "resolution": [
+        256,
+        256
+      ],
+      "size_m": [
+        0.3,
+        0.2
+      ],
+      "template": "card"
+    },
+    "construction_details": {
+      "path": "assets/signage/generated/VAIC_construction_details.png",
+      "resolution": [
+        1024,
+        512
+      ],
+      "size_m": [
+        2.5,
+        1.4
+      ],
+      "template": "tiles"
+    },
+    "emergency_exit": {
+      "path": "assets/signage/generated/VAIC_emergency_exit.png",
+      "resolution": [
+        512,
+        256
+      ],
+      "size_m": [
+        1.8,
+        0.45
+      ],
+      "template": "exit"
+    },
+    "exterior_main": {
+      "path": "assets/signage/generated/VAIC_exterior_main.png",
+      "resolution": [
+        2048,
+        512
+      ],
+      "size_m": [
+        7.0,
+        1.1
+      ],
+      "template": "exterior"
+    },
+    "framework": {
+      "path": "assets/signage/generated/VAIC_framework.png",
+      "resolution": [
+        512,
+        512
+      ],
+      "size_m": [
+        1.6,
+        1.0
+      ],
+      "template": "panel"
+    },
+    "knowledge_check": {
+      "path": "assets/signage/generated/VAIC_knowledge_check.png",
+      "resolution": [
+        512,
+        512
+      ],
+      "size_m": [
+        1.8,
+        1.2
+      ],
+      "template": "panel"
+    },
+    "main_entrance": {
+      "path": "assets/signage/generated/VAIC_main_entrance.png",
+      "resolution": [
+        512,
+        256
+      ],
+      "size_m": [
+        1.8,
+        0.45
+      ],
+      "template": "door"
+    },
+    "material_comparison": {
+      "path": "assets/signage/generated/VAIC_material_comparison.png",
+      "resolution": [
+        1024,
+        256
+      ],
+      "size_m": [
+        3.2,
+        0.85
+      ],
+      "template": "tiles"
+    },
+    "media_board": {
+      "path": "assets/signage/generated/VAIC_media_board.png",
+      "resolution": [
+        2048,
+        1024
+      ],
+      "size_m": [
+        4.8,
+        2.7
+      ],
+      "template": "screen"
+    },
+    "monitor_s1": {
+      "path": "assets/signage/generated/VAIC_monitor_s1.png",
+      "resolution": [
+        512,
+        256
+      ],
+      "size_m": [
+        0.96,
+        0.46
+      ],
+      "template": "screen_small"
+    },
+    "monitor_s4": {
+      "path": "assets/signage/generated/VAIC_monitor_s4.png",
+      "resolution": [
+        512,
+        256
+      ],
+      "size_m": [
+        0.96,
+        0.46
+      ],
+      "template": "screen_small"
+    },
+    "objectives": {
+      "path": "assets/signage/generated/VAIC_objectives.png",
+      "resolution": [
+        1024,
+        512
+      ],
+      "size_m": [
+        2.4,
+        1.5
+      ],
+      "template": "panel"
+    },
+    "poster_1": {
+      "path": "assets/signage/generated/VAIC_poster_1.png",
+      "resolution": [
+        512,
+        512
+      ],
+      "size_m": [
+        1.05,
+        1.3
+      ],
+      "template": "poster"
+    },
+    "poster_2": {
+      "path": "assets/signage/generated/VAIC_poster_2.png",
+      "resolution": [
+        512,
+        512
+      ],
+      "size_m": [
+        1.05,
+        1.3
+      ],
+      "template": "poster"
+    },
+    "poster_3": {
+      "path": "assets/signage/generated/VAIC_poster_3.png",
+      "resolution": [
+        512,
+        512
+      ],
+      "size_m": [
+        1.05,
+        1.3
+      ],
+      "template": "poster"
+    },
+    "poster_4": {
+      "path": "assets/signage/generated/VAIC_poster_4.png",
+      "resolution": [
+        512,
+        512
+      ],
+      "size_m": [
+        1.05,
+        1.3
+      ],
+      "template": "poster"
+    },
+    "room_lab": {
+      "path": "assets/signage/generated/VAIC_room_lab.png",
+      "resolution": [
+        512,
+        256
+      ],
+      "size_m": [
+        1.2,
+        0.6
+      ],
+      "template": "room"
+    },
+    "room_lecture": {
+      "path": "assets/signage/generated/VAIC_room_lecture.png",
+      "resolution": [
+        512,
+        256
+      ],
+      "size_m": [
+        1.8,
+        0.6
+      ],
+      "template": "room"
+    },
+    "station_1": {
+      "path": "assets/signage/generated/VAIC_station_1.png",
+      "resolution": [
+        1024,
+        256
+      ],
+      "size_m": [
+        2.6,
+        0.5
+      ],
+      "template": "station"
+    },
+    "station_1_instructions": {
+      "path": "assets/signage/generated/VAIC_station_1_instructions.png",
+      "resolution": [
+        512,
+        256
+      ],
+      "size_m": [
+        1.6,
+        0.9
+      ],
+      "template": "panel"
+    },
+    "station_2": {
+      "path": "assets/signage/generated/VAIC_station_2.png",
+      "resolution": [
+        1024,
+        256
+      ],
+      "size_m": [
+        2.6,
+        0.5
+      ],
+      "template": "station"
+    },
+    "station_3": {
+      "path": "assets/signage/generated/VAIC_station_3.png",
+      "resolution": [
+        1024,
+        256
+      ],
+      "size_m": [
+        2.6,
+        0.5
+      ],
+      "template": "station"
+    },
+    "station_4": {
+      "path": "assets/signage/generated/VAIC_station_4.png",
+      "resolution": [
+        1024,
+        256
+      ],
+      "size_m": [
+        2.6,
+        0.5
+      ],
+      "template": "station"
+    },
+    "submission": {
+      "path": "assets/signage/generated/VAIC_submission.png",
+      "resolution": [
+        512,
+        512
+      ],
+      "size_m": [
+        1.8,
+        1.4
+      ],
+      "template": "panel"
+    },
+    "swatch_a": {
+      "path": "assets/signage/generated/VAIC_swatch_a.png",
+      "resolution": [
+        256,
+        256
+      ],
+      "size_m": [
+        0.4,
+        0.3
+      ],
+      "template": "swatch"
+    },
+    "swatch_b": {
+      "path": "assets/signage/generated/VAIC_swatch_b.png",
+      "resolution": [
+        256,
+        256
+      ],
+      "size_m": [
+        0.4,
+        0.3
+      ],
+      "template": "swatch"
+    },
+    "swatch_c": {
+      "path": "assets/signage/generated/VAIC_swatch_c.png",
+      "resolution": [
+        256,
+        256
+      ],
+      "size_m": [
+        0.4,
+        0.3
+      ],
+      "template": "swatch"
+    },
+    "team_review": {
+      "path": "assets/signage/generated/VAIC_team_review.png",
+      "resolution": [
+        1024,
+        256
+      ],
+      "size_m": [
+        2.4,
+        0.4
+      ],
+      "template": "door"
+    },
+    "welcome": {
+      "path": "assets/signage/generated/VAIC_welcome.png",
+      "resolution": [
+        1024,
+        512
+      ],
+      "size_m": [
+        2.4,
+        1.5
+      ],
+      "template": "panel"
+    },
+    "whiteboard": {
+      "path": "assets/signage/generated/VAIC_whiteboard.png",
+      "resolution": [
+        1024,
+        512
+      ],
+      "size_m": [
+        2.9,
+        1.4
+      ],
+      "template": "whiteboard"
+    }
+  },
+  "navmesh": {
+    "source_cells": 18496,
+    "cell_size_m": 0.2,
+    "islands_removed_cells": 0,
+    "components_before": 1,
+    "triangles": 549,
+    "vertices": 480
+  },
+  "navigation_grid": {
+    "cells": 92056,
+    "step": 0.1,
+    "reachable_cells": 73547,
+    "step_edges": 938
+  },
+  "garments": [
+    {
+      "garment_id": "G01",
+      "name": "G01_Proper_Fit",
+      "object_name": "G01_Proper_Fit",
+      "mannequin": "L21",
+      "station": "LECTURE",
+      "room": "Lecture",
+      "world_x": 1.15,
+      "world_y": 13.5,
+      "world_z": 0.15,
+      "facing": "S",
+      "status": "PLACEHOLDER",
+      "sme_validated": "NO",
+      "garment_geometry": "none (empty anchor only)",
+      "purpose": "Exemplar garment for the lecture demonstration of the evaluation criteria",
+      "notes": "Anchor at mannequin feet origin; final CLO garment, fit/defect definition and feedback require SME validation."
+    },
+    {
+      "garment_id": "G02",
+      "name": "G02_Intentional_Fit_Issue",
+      "object_name": "G02_Intentional_Fit_Issue",
+      "mannequin": "S1A",
+      "station": "S1",
+      "room": "Lab",
+      "world_x": 12.4,
+      "world_y": 13.6,
+      "world_z": 0.15,
+      "facing": "S",
+      "status": "PLACEHOLDER",
+      "sme_validated": "NO",
+      "garment_geometry": "none (empty anchor only)",
+      "purpose": "Fit comparison - garment with an intentional fit issue (issue to be defined and validated by SME)",
+      "notes": "Anchor at mannequin feet origin; final CLO garment, fit/defect definition and feedback require SME validation."
+    },
+    {
+      "garment_id": "G03",
+      "name": "G03_Corrected_Fit",
+      "object_name": "G03_Corrected_Fit",
+      "mannequin": "S1B",
+      "station": "S1",
+      "room": "Lab",
+      "world_x": 14.45,
+      "world_y": 13.6,
+      "world_z": 0.15,
+      "facing": "S",
+      "status": "PLACEHOLDER",
+      "sme_validated": "NO",
+      "garment_geometry": "none (empty anchor only)",
+      "purpose": "Fit comparison - corrected version of G02 (correction to be defined and validated by SME)",
+      "notes": "Anchor at mannequin feet origin; final CLO garment, fit/defect definition and feedback require SME validation."
+    },
+    {
+      "garment_id": "G04",
+      "name": "G04_Construction_Issue",
+      "object_name": "G04_Construction_Issue",
+      "mannequin": "S3B",
+      "station": "S3",
+      "room": "Lab",
+      "world_x": 13.6,
+      "world_y": 1.65,
+      "world_z": 0.15,
+      "facing": "N",
+      "status": "PLACEHOLDER",
+      "sme_validated": "NO",
+      "garment_geometry": "none (empty anchor only)",
+      "purpose": "Construction quality inspection garment (construction concern to be defined and validated by SME)",
+      "notes": "Anchor at mannequin feet origin; final CLO garment, fit/defect definition and feedback require SME validation."
+    },
+    {
+      "garment_id": "G05",
+      "name": "G05_Alternative_Material",
+      "object_name": "G05_Alternative_Material",
+      "mannequin": "L22",
+      "station": "LECTURE",
+      "room": "Lecture",
+      "world_x": 1.15,
+      "world_y": 1.55,
+      "world_z": 0.15,
+      "facing": "E",
+      "status": "PLACEHOLDER",
+      "sme_validated": "NO",
+      "garment_geometry": "none (empty anchor only)",
+      "purpose": "Alternative-material version for material comparison (proposed assignment; SME may move to Station 2)",
+      "notes": "Anchor at mannequin feet origin; final CLO garment, fit/defect definition and feedback require SME validation."
+    },
+    {
+      "garment_id": "G06",
+      "name": "G06_Independent_Assessment",
+      "object_name": "G06_Independent_Assessment",
+      "mannequin": "S4B",
+      "station": "S4",
+      "room": "Lab",
+      "world_x": 20.65,
+      "world_y": 4.0,
+      "world_z": 0.15,
+      "facing": "N",
+      "status": "PLACEHOLDER",
+      "sme_validated": "NO",
+      "garment_geometry": "none (empty anchor only)",
+      "purpose": "Garment for independent learner assessment (no expert answers displayed)",
+      "notes": "Anchor at mannequin feet origin; final CLO garment, fit/defect definition and feedback require SME validation."
+    }
+  ],
+  "anchors": [
+    "INT_D01_Main_Entrance",
+    "INT_D02_Laboratory_Entrance",
+    "INT_D03_Emergency_Exit",
+    "INT_L01_Media_Board",
+    "INT_S01_Garment_A",
+    "INT_S01_Garment_B",
+    "INT_S01_Feedback",
+    "INT_S02_Material_A",
+    "INT_S02_Material_B",
+    "INT_S02_Material_C",
+    "INT_S03_Construction_Detail",
+    "INT_S03_Feedback",
+    "INT_S04_Assessment",
+    "INT_B02_Collaboration_Whiteboard",
+    "INT_B03_Submission"
+  ]
+}

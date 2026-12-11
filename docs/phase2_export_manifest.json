@@ -1,0 +1,1647 @@
+{
+  "project": {
+    "name": "Virtual Apparel Innovation Center",
+    "code": "VAIC",
+    "phase": "Development Phase 1 - Architectural Shell",
+    "course": "University of Missouri ISLT 7888 Virtual Reality Instructional Design",
+    "team": [
+      "Chad Alessi",
+      "Cheyenne Staib, MS"
+    ],
+    "target_platforms": [
+      "FrameVR",
+      "OpenSim"
+    ]
+  },
+  "phase": "Development Phase 2 - preliminary platform exports",
+  "blender_version": "4.5.17 LTS",
+  "source_blend": "models/VAIC_Furnished.blend",
+  "source_blend_sha256": "8bb028d0451d269ead976a35719198762854c290c0844b4761b7279537a61cae",
+  "export_seconds": 12.2,
+  "framevr": {
+    "origin": "spawn point (8.0, -8.0, -0.20) Blender world -> GLB origin",
+    "offset_applied_m": [
+      -8.0,
+      8.0,
+      0.2
+    ],
+    "axis": "glTF Y-up, right-handed; Blender +Y north -> glTF -Z",
+    "apron": {
+      "min": [
+        -12.0,
+        -14.0
+      ],
+      "max": [
+        36.0,
+        28.0
+      ],
+      "z": -0.2
+    },
+    "navmesh_shell": {
+      "source_cells": 20848,
+      "cell_size_m": 0.2,
+      "islands_removed_cells": 0,
+      "components_before": 1,
+      "triangles": 159,
+      "vertices": 128
+    }
+  },
+  "opensim": {
+    "units": "meters",
+    "axis": "Z-up (Blender world coordinates preserved)",
+    "rez_note": "Upload each .dae as one linkset; rez its root at region_origin + rez_position_region_offset (module bounding-box center in Blender world meters)",
+    "physics": [
+      {
+        "module": "VAIC_Walls",
+        "visual_objects": 29,
+        "physics_objects": 25,
+        "convex_hulls": 31,
+        "doorways_blocked": [],
+        "phantom": [
+          "ACC-GOLD-S",
+          "ACC-GOLD-N",
+          "ACC-GOLD-W",
+          "ACC-GOLD-E"
+        ]
+      },
+      {
+        "module": "VAIC_Floors",
+        "visual_objects": 2,
+        "physics_objects": 2,
+        "convex_hulls": 2,
+        "doorways_blocked": [],
+        "phantom": []
+      },
+      {
+        "module": "VAIC_Roof",
+        "visual_objects": 1,
+        "physics_objects": 1,
+        "convex_hulls": 1,
+        "doorways_blocked": [],
+        "phantom": []
+      },
+      {
+        "module": "VAIC_Windows",
+        "visual_objects": 8,
+        "physics_objects": 4,
+        "convex_hulls": 6,
+        "doorways_blocked": [],
+        "phantom": [
+          "W01",
+          "W02",
+          "W03",
+          "W04"
+        ]
+      },
+      {
+        "module": "VAIC_Door_Frames",
+        "visual_objects": 3,
+        "physics_objects": 3,
+        "convex_hulls": 18,
+        "doorways_blocked": [],
+        "phantom": []
+      },
+      {
+        "module": "VAIC_Site",
+        "visual_objects": 4,
+        "physics_objects": 4,
+        "convex_hulls": 4,
+        "doorways_blocked": [],
+        "phantom": []
+      },
+      {
+        "module": "VAIC_Door_D01",
+        "visual_objects": 1,
+        "physics_objects": 1,
+        "convex_hulls": 1,
+        "doorways_blocked": [],
+        "phantom": []
+      },
+      {
+        "module": "VAIC_Door_D02",
+        "visual_objects": 1,
+        "physics_objects": 1,
+        "convex_hulls": 1,
+        "doorways_blocked": [],
+        "phantom": []
+      },
+      {
+        "module": "VAIC_Door_D03",
+        "visual_objects": 1,
+        "physics_objects": 1,
+        "convex_hulls": 1,
+        "doorways_blocked": [],
+        "phantom": []
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "exports/framevr/pilot/VAIC_Shell_Pilot.glb",
+      "format": "GLB",
+      "bytes": 178980,
+      "sha256": "cc302137fec3900db7d3aff1e3125552b1d444ac16633d77064d859985f58cb6",
+      "objects": 48,
+      "triangles": 3274,
+      "platform": "FrameVR",
+      "purpose": "FrameVR pilot: refined shell + temporary site apron; doors are separate files",
+      "max_radius_m": 45.61,
+      "reimport": {
+        "objects_expected": 48,
+        "objects_reimported": 48,
+        "max_bbox_deviation_m": 1e-06,
+        "triangles_expected": 3274,
+        "triangles_reimported": 3274,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/framevr/pilot/VAIC_Shell_Pilot__nm.glb",
+      "format": "GLB",
+      "bytes": 8172,
+      "sha256": "35d9576d4ebcd48609b66c8f5910ba70b1fb0459979764a75c47956dd035f6e0",
+      "objects": 1,
+      "triangles": 159,
+      "platform": "FrameVR",
+      "purpose": "FrameVR custom navmesh for the shell pilot (doors open)",
+      "max_radius_m": 33.77,
+      "reimport": {
+        "objects_expected": 1,
+        "objects_reimported": 1,
+        "max_bbox_deviation_m": 1e-06,
+        "triangles_expected": 159,
+        "triangles_reimported": 159,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/framevr/pilot/VAIC_Door_D01.glb",
+      "format": "GLB",
+      "bytes": 3796,
+      "sha256": "51ee2a4279b2c80e21bc2815f2c996bf3ec4d67785e8eb6acdfe606f16f1766a",
+      "objects": 1,
+      "triangles": 28,
+      "platform": "FrameVR",
+      "purpose": "Sliding door D01 panel, closed position, spawn-origin frame",
+      "max_radius_m": 9.13,
+      "reimport": {
+        "objects_expected": 1,
+        "objects_reimported": 1,
+        "max_bbox_deviation_m": 0.0,
+        "triangles_expected": 28,
+        "triangles_reimported": 28,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/framevr/pilot/VAIC_Door_D02.glb",
+      "format": "GLB",
+      "bytes": 3796,
+      "sha256": "91aa40a8b2804cde6e8b42aa5ec517de471d118d0fe4ddbc3ec0faea06e05b89",
+      "objects": 1,
+      "triangles": 28,
+      "platform": "FrameVR",
+      "purpose": "Sliding door D02 panel, closed position, spawn-origin frame",
+      "max_radius_m": 17.42,
+      "reimport": {
+        "objects_expected": 1,
+        "objects_reimported": 1,
+        "max_bbox_deviation_m": 0.0,
+        "triangles_expected": 28,
+        "triangles_reimported": 28,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/framevr/pilot/VAIC_Door_D03.glb",
+      "format": "GLB",
+      "bytes": 3800,
+      "sha256": "12fb0f929283cae9108d7f3ab57159c4822578bdab6d50440c6d70d19bb7a43c",
+      "objects": 1,
+      "triangles": 28,
+      "platform": "FrameVR",
+      "purpose": "Sliding door D03 panel, closed position, spawn-origin frame",
+      "max_radius_m": 16.54,
+      "reimport": {
+        "objects_expected": 1,
+        "objects_reimported": 1,
+        "max_bbox_deviation_m": 0.0,
+        "triangles_expected": 28,
+        "triangles_reimported": 28,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/framevr/pilot/VAIC_Furnished_Preview.glb",
+      "format": "GLB",
+      "bytes": 9111664,
+      "sha256": "0cebc3e79dce0b3fafa67f708063cf644b69f76bf595f4077b2899044826251a",
+      "objects": 203,
+      "triangles": 21914,
+      "platform": "FrameVR",
+      "purpose": "Furnished preview (shell + interior + anchors) for size/budget review; doors are separate files",
+      "max_radius_m": 45.61,
+      "reimport": {
+        "objects_expected": 182,
+        "objects_reimported": 182,
+        "max_bbox_deviation_m": 4e-06,
+        "triangles_expected": 21914,
+        "triangles_reimported": 21914,
+        "images_reimported": 33
+      }
+    },
+    {
+      "path": "exports/framevr/pilot/VAIC_Furnished_Preview__nm.glb",
+      "format": "GLB",
+      "bytes": 19152,
+      "sha256": "9f4ef9eee55a45b72a359374f862ee1ccd0d93fb460215f61f89d538bfec6616",
+      "objects": 1,
+      "triangles": 549,
+      "platform": "FrameVR",
+      "purpose": "Furniture-aware navmesh for the furnished preview",
+      "max_radius_m": 33.77,
+      "reimport": {
+        "objects_expected": 1,
+        "objects_reimported": 1,
+        "max_bbox_deviation_m": 1e-06,
+        "triangles_expected": 549,
+        "triangles_reimported": 549,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/opensim/pilot/VAIC_Walls.dae",
+      "format": "DAE",
+      "bytes": 113723,
+      "sha256": "3564c74e0db23426e2b4718d4bc36450a952b4aca1ae2cd391632a5d0e700d1d",
+      "objects": 29,
+      "triangles": 1364,
+      "platform": "OpenSim",
+      "module": "Walls",
+      "materials_per_object_max": 1,
+      "max_prim_dimension_m": 24.04,
+      "rez_position_region_offset": [
+        12.0,
+        8.0,
+        2.25
+      ],
+      "reimport": {
+        "objects_expected": 29,
+        "objects_reimported": 29,
+        "max_bbox_deviation_m": 2e-06,
+        "triangles_expected": 1364,
+        "triangles_reimported": 1364,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/opensim/pilot/VAIC_Walls_physics.dae",
+      "format": "DAE",
+      "bytes": 50594,
+      "sha256": "d4b1b0705567524f526492622d6dd2d702b193cc2646ec8c8ba3d3a8dccb4e2c",
+      "objects": 25,
+      "triangles": 340,
+      "platform": "OpenSim",
+      "module": "Walls physics",
+      "physics_for": "VAIC_Walls.dae",
+      "convex_hulls": 31,
+      "reimport": {
+        "objects_expected": 25,
+        "objects_reimported": 25,
+        "max_bbox_deviation_m": 1e-06,
+        "triangles_expected": 340,
+        "triangles_reimported": 340,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/opensim/pilot/VAIC_Floors.dae",
+      "format": "DAE",
+      "bytes": 8047,
+      "sha256": "d093ad0cd70408aa4a718fc4f73672337361f5bb106487f93c4102c15fb91f0a",
+      "objects": 2,
+      "triangles": 24,
+      "platform": "OpenSim",
+      "module": "Floors",
+      "materials_per_object_max": 2,
+      "max_prim_dimension_m": 16.0,
+      "rez_position_region_offset": [
+        12.0,
+        8.0,
+        -0.1
+      ],
+      "reimport": {
+        "objects_expected": 2,
+        "objects_reimported": 2,
+        "max_bbox_deviation_m": 0.0,
+        "triangles_expected": 24,
+        "triangles_reimported": 24,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/opensim/pilot/VAIC_Floors_physics.dae",
+      "format": "DAE",
+      "bytes": 4564,
+      "sha256": "1119f9d67393146b23bc2e5c88ccdedc5de54c880ee3599f4ddb8121401e9cc8",
+      "objects": 2,
+      "triangles": 24,
+      "platform": "OpenSim",
+      "module": "Floors physics",
+      "physics_for": "VAIC_Floors.dae",
+      "convex_hulls": 2,
+      "reimport": {
+        "objects_expected": 2,
+        "objects_reimported": 2,
+        "max_bbox_deviation_m": 0.0,
+        "triangles_expected": 24,
+        "triangles_reimported": 24,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/opensim/pilot/VAIC_Roof.dae",
+      "format": "DAE",
+      "bytes": 5869,
+      "sha256": "8f0d33a36f1e0bce2feae9ce4091ea48afd4c22d418773a38b1e57a0fb2d8c69",
+      "objects": 1,
+      "triangles": 12,
+      "platform": "OpenSim",
+      "module": "Roof",
+      "materials_per_object_max": 3,
+      "max_prim_dimension_m": 24.0,
+      "rez_position_region_offset": [
+        12.0,
+        8.0,
+        4.6
+      ],
+      "reimport": {
+        "objects_expected": 1,
+        "objects_reimported": 1,
+        "max_bbox_deviation_m": 0.0,
+        "triangles_expected": 12,
+        "triangles_reimported": 12,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/opensim/pilot/VAIC_Roof_physics.dae",
+      "format": "DAE",
+      "bytes": 2704,
+      "sha256": "8ce6879bff347aa3c75e8b2911fea2e8851716442688154e3df5b143cebd473b",
+      "objects": 1,
+      "triangles": 12,
+      "platform": "OpenSim",
+      "module": "Roof physics",
+      "physics_for": "VAIC_Roof.dae",
+      "convex_hulls": 1,
+      "reimport": {
+        "objects_expected": 1,
+        "objects_reimported": 1,
+        "max_bbox_deviation_m": 0.0,
+        "triangles_expected": 12,
+        "triangles_reimported": 12,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/opensim/pilot/VAIC_Windows.dae",
+      "format": "DAE",
+      "bytes": 102149,
+      "sha256": "d12b6a37f04c2ce73690f3f776e122681510dda0ffb9f6cde1ec03460dcf53f2",
+      "objects": 8,
+      "triangles": 1664,
+      "platform": "OpenSim",
+      "module": "Windows",
+      "materials_per_object_max": 1,
+      "max_prim_dimension_m": 2.4,
+      "rez_position_region_offset": [
+        11.35,
+        15.875,
+        2.8
+      ],
+      "reimport": {
+        "objects_expected": 8,
+        "objects_reimported": 8,
+        "max_bbox_deviation_m": 1e-06,
+        "triangles_expected": 1664,
+        "triangles_reimported": 1664,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/opensim/pilot/VAIC_Windows_physics.dae",
+      "format": "DAE",
+      "bytes": 32888,
+      "sha256": "6b56d8e7d19f49d0dbbc78b99f6cd3c789de7edc278592ac8bbb922f018039db",
+      "objects": 4,
+      "triangles": 552,
+      "platform": "OpenSim",
+      "module": "Windows physics",
+      "physics_for": "VAIC_Windows.dae",
+      "convex_hulls": 6,
+      "reimport": {
+        "objects_expected": 4,
+        "objects_reimported": 4,
+        "max_bbox_deviation_m": 1e-06,
+        "triangles_expected": 552,
+        "triangles_reimported": 552,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/opensim/pilot/VAIC_Door_Frames.dae",
+      "format": "DAE",
+      "bytes": 14083,
+      "sha256": "39606796c499f8df9dfa242294672be7a55fac8259d1aecc4aaaa5df9dde7dad",
+      "objects": 3,
+      "triangles": 168,
+      "platform": "OpenSim",
+      "module": "Door_Frames",
+      "materials_per_object_max": 2,
+      "max_prim_dimension_m": 3.08,
+      "rez_position_region_offset": [
+        13.0,
+        4.525,
+        1.54
+      ],
+      "reimport": {
+        "objects_expected": 3,
+        "objects_reimported": 3,
+        "max_bbox_deviation_m": 0.0,
+        "triangles_expected": 168,
+        "triangles_reimported": 168,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/opensim/pilot/VAIC_Door_Frames_physics.dae",
+      "format": "DAE",
+      "bytes": 12804,
+      "sha256": "9e48742fb05230cc3258bc03858b90d2b4c4a43903c293d54ca90c48ea52d478",
+      "objects": 3,
+      "triangles": 216,
+      "platform": "OpenSim",
+      "module": "Door_Frames physics",
+      "physics_for": "VAIC_Door_Frames.dae",
+      "convex_hulls": 18,
+      "reimport": {
+        "objects_expected": 3,
+        "objects_reimported": 3,
+        "max_bbox_deviation_m": 2e-06,
+        "triangles_expected": 216,
+        "triangles_reimported": 216,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/opensim/pilot/VAIC_Site.dae",
+      "format": "DAE",
+      "bytes": 12721,
+      "sha256": "7cf67d0b95aed684c978e0705648b97110c490e5209792a83c58f25f7c7a9891",
+      "objects": 4,
+      "triangles": 40,
+      "platform": "OpenSim",
+      "module": "Site",
+      "materials_per_object_max": 2,
+      "max_prim_dimension_m": 3.5,
+      "rez_position_region_offset": [
+        12.875,
+        -3.0,
+        -0.1
+      ],
+      "reimport": {
+        "objects_expected": 4,
+        "objects_reimported": 4,
+        "max_bbox_deviation_m": 0.0,
+        "triangles_expected": 40,
+        "triangles_reimported": 40,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/opensim/pilot/VAIC_Site_physics.dae",
+      "format": "DAE",
+      "bytes": 8496,
+      "sha256": "42a0deb5dc0d331cbf148f2f9aa75dc834ade892067ae2f1fe76c00d6c918c57",
+      "objects": 4,
+      "triangles": 40,
+      "platform": "OpenSim",
+      "module": "Site physics",
+      "physics_for": "VAIC_Site.dae",
+      "convex_hulls": 4,
+      "reimport": {
+        "objects_expected": 4,
+        "objects_reimported": 4,
+        "max_bbox_deviation_m": 0.0,
+        "triangles_expected": 40,
+        "triangles_reimported": 40,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/opensim/pilot/VAIC_Door_D01.dae",
+      "format": "DAE",
+      "bytes": 5490,
+      "sha256": "cb1cafb81b3a786a38c81a67b0f90d1ee113000ceacf3240f54c05fca5e6a9a7",
+      "objects": 1,
+      "triangles": 28,
+      "platform": "OpenSim",
+      "module": "Door_D01",
+      "materials_per_object_max": 2,
+      "max_prim_dimension_m": 3.0,
+      "rez_position_region_offset": [
+        5.0,
+        0.125,
+        1.5
+      ],
+      "reimport": {
+        "objects_expected": 1,
+        "objects_reimported": 1,
+        "max_bbox_deviation_m": 0.0,
+        "triangles_expected": 28,
+        "triangles_reimported": 28,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/opensim/pilot/VAIC_Door_D01_physics.dae",
+      "format": "DAE",
+      "bytes": 2724,
+      "sha256": "dabf75620e7e1d0e0f4b5d333b6e36666556b1c1abc5aebd3cac301deb4c77b4",
+      "objects": 1,
+      "triangles": 12,
+      "platform": "OpenSim",
+      "module": "Door_D01 physics",
+      "physics_for": "VAIC_Door_D01.dae",
+      "convex_hulls": 1,
+      "reimport": {
+        "objects_expected": 1,
+        "objects_reimported": 1,
+        "max_bbox_deviation_m": 0.0,
+        "triangles_expected": 12,
+        "triangles_reimported": 12,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/opensim/pilot/VAIC_Door_D02.dae",
+      "format": "DAE",
+      "bytes": 5487,
+      "sha256": "5e0e7287ee9974d596d7e14406d88f1279fa97d02c2481c40a8a7a4cb7d39f27",
+      "objects": 1,
+      "triangles": 28,
+      "platform": "OpenSim",
+      "module": "Door_D02",
+      "materials_per_object_max": 2,
+      "max_prim_dimension_m": 3.0,
+      "rez_position_region_offset": [
+        10.0,
+        8.0,
+        1.5
+      ],
+      "reimport": {
+        "objects_expected": 1,
+        "objects_reimported": 1,
+        "max_bbox_deviation_m": 0.0,
+        "triangles_expected": 28,
+        "triangles_reimported": 28,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/opensim/pilot/VAIC_Door_D02_physics.dae",
+      "format": "DAE",
+      "bytes": 2728,
+      "sha256": "acc855b062fb0b9b68326f43d9cf2f5127ea9059b4dc180cc200646f1d75f1d2",
+      "objects": 1,
+      "triangles": 12,
+      "platform": "OpenSim",
+      "module": "Door_D02 physics",
+      "physics_for": "VAIC_Door_D02.dae",
+      "convex_hulls": 1,
+      "reimport": {
+        "objects_expected": 1,
+        "objects_reimported": 1,
+        "max_bbox_deviation_m": 1e-06,
+        "triangles_expected": 12,
+        "triangles_reimported": 12,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/opensim/pilot/VAIC_Door_D03.dae",
+      "format": "DAE",
+      "bytes": 5491,
+      "sha256": "5463b6e943ec4dffe3aa75dbd8f63cf8ff536b8f22904727ed14190648a8d57f",
+      "objects": 1,
+      "triangles": 28,
+      "platform": "OpenSim",
+      "module": "Door_D03",
+      "materials_per_object_max": 2,
+      "max_prim_dimension_m": 3.0,
+      "rez_position_region_offset": [
+        21.0,
+        0.125,
+        1.5
+      ],
+      "reimport": {
+        "objects_expected": 1,
+        "objects_reimported": 1,
+        "max_bbox_deviation_m": 0.0,
+        "triangles_expected": 28,
+        "triangles_reimported": 28,
+        "images_reimported": 0
+      }
+    },
+    {
+      "path": "exports/opensim/pilot/VAIC_Door_D03_physics.dae",
+      "format": "DAE",
+      "bytes": 2732,
+      "sha256": "789d63f65690ee28ee9902ec2a24518456c53cfdefd91d3afd6f83d5359b6cb0",
+      "objects": 1,
+      "triangles": 12,
+      "platform": "OpenSim",
+      "module": "Door_D03 physics",
+      "physics_for": "VAIC_Door_D03.dae",
+      "convex_hulls": 1,
+      "reimport": {
+        "objects_expected": 1,
+        "objects_reimported": 1,
+        "max_bbox_deviation_m": 0.0,
+        "triangles_expected": 12,
+        "triangles_reimported": 12,
+        "images_reimported": 0
+      }
+    }
+  ],
+  "verification": [
+    {
+      "category": "Export integrity",
+      "check": "OpenSim modules cover the shell",
+      "status": "PASS",
+      "detail": "All 50 shell objects assigned to one of 9 COLLADA modules (Walls, Floors, Roof, Windows, Door_Frames, Site, Door_D01, Door_D02, Door_D03)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot.glb: file size",
+      "status": "PASS",
+      "detail": "0.18 MB (48 objects, 3,274 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot__nm.glb: file size",
+      "status": "PASS",
+      "detail": "0.01 MB (1 objects, 159 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.glb: file size",
+      "status": "PASS",
+      "detail": "0.00 MB (1 objects, 28 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.glb: file size",
+      "status": "PASS",
+      "detail": "0.00 MB (1 objects, 28 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.glb: file size",
+      "status": "PASS",
+      "detail": "0.00 MB (1 objects, 28 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview.glb: file size",
+      "status": "PASS",
+      "detail": "9.11 MB (203 objects, 21,914 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview__nm.glb: file size",
+      "status": "PASS",
+      "detail": "0.02 MB (1 objects, 549 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls.dae: file size",
+      "status": "PASS",
+      "detail": "0.11 MB (29 objects, 1,364 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls_physics.dae: file size",
+      "status": "PASS",
+      "detail": "0.05 MB (25 objects, 340 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors.dae: file size",
+      "status": "PASS",
+      "detail": "0.01 MB (2 objects, 24 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors_physics.dae: file size",
+      "status": "PASS",
+      "detail": "0.00 MB (2 objects, 24 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof.dae: file size",
+      "status": "PASS",
+      "detail": "0.01 MB (1 objects, 12 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof_physics.dae: file size",
+      "status": "PASS",
+      "detail": "0.00 MB (1 objects, 12 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows.dae: file size",
+      "status": "PASS",
+      "detail": "0.10 MB (8 objects, 1,664 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows_physics.dae: file size",
+      "status": "PASS",
+      "detail": "0.03 MB (4 objects, 552 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames.dae: file size",
+      "status": "PASS",
+      "detail": "0.01 MB (3 objects, 168 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames_physics.dae: file size",
+      "status": "PASS",
+      "detail": "0.01 MB (3 objects, 216 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site.dae: file size",
+      "status": "PASS",
+      "detail": "0.01 MB (4 objects, 40 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site_physics.dae: file size",
+      "status": "PASS",
+      "detail": "0.01 MB (4 objects, 40 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.dae: file size",
+      "status": "PASS",
+      "detail": "0.01 MB (1 objects, 28 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01_physics.dae: file size",
+      "status": "PASS",
+      "detail": "0.00 MB (1 objects, 12 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.dae: file size",
+      "status": "PASS",
+      "detail": "0.01 MB (1 objects, 28 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02_physics.dae: file size",
+      "status": "PASS",
+      "detail": "0.00 MB (1 objects, 12 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.dae: file size",
+      "status": "PASS",
+      "detail": "0.01 MB (1 objects, 28 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03_physics.dae: file size",
+      "status": "PASS",
+      "detail": "0.00 MB (1 objects, 12 triangles); limit 50 MB"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot.glb: FrameVR extent",
+      "status": "PASS",
+      "detail": "Farthest vertex 45.6 m from the spawn origin (limit 500 m radius)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot__nm.glb: FrameVR extent",
+      "status": "PASS",
+      "detail": "Farthest vertex 33.8 m from the spawn origin (limit 500 m radius)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.glb: FrameVR extent",
+      "status": "PASS",
+      "detail": "Farthest vertex 9.1 m from the spawn origin (limit 500 m radius)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.glb: FrameVR extent",
+      "status": "PASS",
+      "detail": "Farthest vertex 17.4 m from the spawn origin (limit 500 m radius)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.glb: FrameVR extent",
+      "status": "PASS",
+      "detail": "Farthest vertex 16.5 m from the spawn origin (limit 500 m radius)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview.glb: FrameVR extent",
+      "status": "PASS",
+      "detail": "Farthest vertex 45.6 m from the spawn origin (limit 500 m radius)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview__nm.glb: FrameVR extent",
+      "status": "PASS",
+      "detail": "Farthest vertex 33.8 m from the spawn origin (limit 500 m radius)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "FrameVR spawn origin",
+      "status": "PASS",
+      "detail": "Exterior spawn (8.0, -8.0) on site grade maps to the GLB origin; apron top at Y(up) 0.000 in the spawn frame; building SW corner at (-8.0, 8.0) Blender XY"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_NavMesh__nm: FrameVR navmesh requirements",
+      "status": "PASS",
+      "detail": "'__nm' in object and file name; one mesh, 159 triangles, 834 m\u00b2 walkable, 1 connected component(s); single plain material (VAIC_NavMesh, no textures)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_NavMesh__nm: FrameVR navmesh requirements",
+      "status": "PASS",
+      "detail": "'__nm' in object and file name; one mesh, 549 triangles, 740 m\u00b2 walkable, 1 connected component(s); single plain material (VAIC_NavMesh, no textures)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls: physics proxies keep doorways open",
+      "status": "PASS",
+      "detail": "25 physics objects (31 convex pieces: one hull per loose part, parts spanning a doorway split into boxes around it); no hull intrudes into a door opening; phantom (no physics): ['ACC-GOLD-S', 'ACC-GOLD-N', 'ACC-GOLD-W', 'ACC-GOLD-E']"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors: physics proxies keep doorways open",
+      "status": "PASS",
+      "detail": "2 physics objects (2 convex pieces: one hull per loose part, parts spanning a doorway split into boxes around it); no hull intrudes into a door opening"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof: physics proxies keep doorways open",
+      "status": "PASS",
+      "detail": "1 physics objects (1 convex pieces: one hull per loose part, parts spanning a doorway split into boxes around it); no hull intrudes into a door opening"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows: physics proxies keep doorways open",
+      "status": "PASS",
+      "detail": "4 physics objects (6 convex pieces: one hull per loose part, parts spanning a doorway split into boxes around it); no hull intrudes into a door opening; phantom (no physics): ['W01', 'W02', 'W03', 'W04']"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames: physics proxies keep doorways open",
+      "status": "PASS",
+      "detail": "3 physics objects (18 convex pieces: one hull per loose part, parts spanning a doorway split into boxes around it); no hull intrudes into a door opening"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site: physics proxies keep doorways open",
+      "status": "PASS",
+      "detail": "4 physics objects (4 convex pieces: one hull per loose part, parts spanning a doorway split into boxes around it); no hull intrudes into a door opening"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01: physics proxies keep doorways open",
+      "status": "PASS",
+      "detail": "1 physics objects (1 convex pieces: one hull per loose part, parts spanning a doorway split into boxes around it); no hull intrudes into a door opening"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02: physics proxies keep doorways open",
+      "status": "PASS",
+      "detail": "1 physics objects (1 convex pieces: one hull per loose part, parts spanning a doorway split into boxes around it); no hull intrudes into a door opening"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03: physics proxies keep doorways open",
+      "status": "PASS",
+      "detail": "1 physics objects (1 convex pieces: one hull per loose part, parts spanning a doorway split into boxes around it); no hull intrudes into a door opening"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls.dae: OpenSim mesh limits",
+      "status": "PASS",
+      "detail": "Max 1 materials per object (limit 8 faces); largest object dimension 24.04 m (limit 256 m)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors.dae: OpenSim mesh limits",
+      "status": "PASS",
+      "detail": "Max 2 materials per object (limit 8 faces); largest object dimension 16.00 m (limit 256 m)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof.dae: OpenSim mesh limits",
+      "status": "PASS",
+      "detail": "Max 3 materials per object (limit 8 faces); largest object dimension 24.00 m (limit 256 m)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows.dae: OpenSim mesh limits",
+      "status": "PASS",
+      "detail": "Max 1 materials per object (limit 8 faces); largest object dimension 2.40 m (limit 256 m)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames.dae: OpenSim mesh limits",
+      "status": "PASS",
+      "detail": "Max 2 materials per object (limit 8 faces); largest object dimension 3.08 m (limit 256 m)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site.dae: OpenSim mesh limits",
+      "status": "PASS",
+      "detail": "Max 2 materials per object (limit 8 faces); largest object dimension 3.50 m (limit 256 m)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.dae: OpenSim mesh limits",
+      "status": "PASS",
+      "detail": "Max 2 materials per object (limit 8 faces); largest object dimension 3.00 m (limit 256 m)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.dae: OpenSim mesh limits",
+      "status": "PASS",
+      "detail": "Max 2 materials per object (limit 8 faces); largest object dimension 3.00 m (limit 256 m)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.dae: OpenSim mesh limits",
+      "status": "PASS",
+      "detail": "Max 2 materials per object (limit 8 faces); largest object dimension 3.00 m (limit 256 m)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot.glb: objects survive reimport",
+      "status": "PASS",
+      "detail": "48/48 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot.glb: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.001 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot.glb: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "3274/3274 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot.glb: materials",
+      "status": "PASS",
+      "detail": "Material slots, names and base colors preserved"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot.glb: orientation (no mirroring/rotation)",
+      "status": "PASS",
+      "detail": "Reimported RAMP-01 still rises 0.200 m toward +Y (north, toward the building): low edge Y 2.00, high edge Y 5.00; all object bounds match, so the layout is not mirrored or rotated"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot.glb: glTF axis convention (Y-up, -Z north)",
+      "status": "PASS",
+      "detail": "glTF 2.0 container; RAMP-01 node bounds in file X -4.250..-1.750, Y(up) 0.000..0.200, Z -5.000..-2.000 = Blender (x, z, -y) after the spawn offset (-8.0, 8.0, 0.2)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot__nm.glb: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot__nm.glb: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.001 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot__nm.glb: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "159/159 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot__nm.glb: materials",
+      "status": "PASS",
+      "detail": "Material slots, names and base colors preserved"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot__nm.glb: navmesh survives reimport",
+      "status": "PASS",
+      "detail": "One mesh object (VAIC_Shell_NavMesh__nm), 159 triangles, 1 connected component(s), material ['VAIC_NavMesh']"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.glb: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.glb: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.glb: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "28/28 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.glb: materials",
+      "status": "PASS",
+      "detail": "Material slots, names and base colors preserved"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.glb: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.glb: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.glb: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "28/28 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.glb: materials",
+      "status": "PASS",
+      "detail": "Material slots, names and base colors preserved"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.glb: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.glb: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.glb: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "28/28 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.glb: materials",
+      "status": "PASS",
+      "detail": "Material slots, names and base colors preserved"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview.glb: objects survive reimport",
+      "status": "PASS",
+      "detail": "182/182 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview.glb: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.004 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview.glb: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "21914/21914 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview.glb: materials",
+      "status": "PASS",
+      "detail": "Material slots, names and base colors preserved; image textures reimported: 33"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview.glb: orientation (no mirroring/rotation)",
+      "status": "PASS",
+      "detail": "Reimported RAMP-01 still rises 0.200 m toward +Y (north, toward the building): low edge Y 2.00, high edge Y 5.00; all object bounds match, so the layout is not mirrored or rotated"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview.glb: glTF axis convention (Y-up, -Z north)",
+      "status": "PASS",
+      "detail": "glTF 2.0 container; RAMP-01 node bounds in file X -4.250..-1.750, Y(up) 0.000..0.200, Z -5.000..-2.000 = Blender (x, z, -y) after the spawn offset (-8.0, 8.0, 0.2)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview__nm.glb: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview__nm.glb: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.001 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview__nm.glb: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "549/549 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview__nm.glb: materials",
+      "status": "PASS",
+      "detail": "Material slots, names and base colors preserved"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview__nm.glb: navmesh survives reimport",
+      "status": "PASS",
+      "detail": "One mesh object (VAIC_Furnished_NavMesh__nm), 549 triangles, 1 connected component(s), material ['VAIC_NavMesh']"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "29/29 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.002 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "1364/1364 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls_physics.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "25/25 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls_physics.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.001 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls_physics.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "340/340 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls_physics.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "2/2 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "24/24 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors_physics.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "2/2 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors_physics.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors_physics.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "24/24 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors_physics.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "12/12 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof_physics.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof_physics.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof_physics.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "12/12 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof_physics.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "8/8 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.001 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "1664/1664 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows_physics.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "4/4 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows_physics.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.001 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows_physics.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "552/552 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows_physics.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "3/3 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "168/168 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames_physics.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "3/3 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames_physics.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.002 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames_physics.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "216/216 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames_physics.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "4/4 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "40/40 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site.dae: orientation (no mirroring/rotation)",
+      "status": "PASS",
+      "detail": "Reimported RAMP-01 still rises 0.200 m toward +Y (north, toward the building): low edge Y -6.00, high edge Y -3.00; all object bounds match, so the layout is not mirrored or rotated"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site_physics.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "4/4 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site_physics.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site_physics.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "40/40 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site_physics.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "28/28 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01_physics.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01_physics.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01_physics.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "12/12 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01_physics.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "28/28 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02_physics.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02_physics.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.001 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02_physics.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "12/12 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02_physics.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "28/28 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03_physics.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03_physics.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03_physics.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "12/12 triangles; per-object counts identical"
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03_physics.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)"
+    }
+  ],
+  "runtime_status": "NOT TESTED - files were not uploaded to FrameVR or OpenSim"
+}

@@ -1,0 +1,101 @@
+{
+  "blend": "models/VAIC_Furnished.blend",
+  "seconds": 43.0,
+  "summary": "6/6 injected defects detected",
+  "note": "Defects injected in memory after reopening the clean model; the file is never saved.",
+  "scenarios": [
+    {
+      "scenario": "Obstructed emergency exit (B05 cabinet in front of D03)",
+      "defect": "B05 (1 object(s)) moved by (+5.10, +0.40) to center (21.00, 1.00)",
+      "status": "PASS",
+      "control_clean": true,
+      "detected": true,
+      "expected_fail": {
+        "Doorway and emergency clearance :: Emergency exit approach zone": [
+          "FAIL: X 19.5-22.5, Y 0.25-2.25 (3.0 x 2.0 m in front of D03) clear to 2.1 m; obstructed by ['B05']"
+        ]
+      },
+      "additional_fail_checks": [
+        "Doorway and emergency clearance :: D03 laboratory side clear zone"
+      ]
+    },
+    {
+      "scenario": "D02 blocked (BC11 chair in the doorway)",
+      "defect": "BC11 (1 object(s)) moved by (-5.95, +1.15) to center (10.00, 8.00) (D02 threshold)",
+      "status": "PASS",
+      "control_clean": true,
+      "detected": true,
+      "expected_fail": {
+        "Doorway and emergency clearance :: D02 threshold clear": [
+          "FAIL: Obstructed by ['BC11']"
+        ]
+      },
+      "additional_fail_checks": [
+        "Doorway and emergency clearance :: D02 lecture side clear zone",
+        "Doorway and emergency clearance :: D02 laboratory side clear zone",
+        "Collisions :: Furniture-to-door intersections (doors closed)"
+      ]
+    },
+    {
+      "scenario": "Missing station (Station 2 deleted)",
+      "defect": "deleted 18 Station 2 objects (INT_S02_Material_A, INT_S02_Material_B, INT_S02_Material_C, S2-CARD-A, S2-CARD-B, S2-CARD-C\u2026)",
+      "status": "PASS",
+      "control_clean": true,
+      "detected": true,
+      "expected_fail": {
+        "Inventory: laboratory stations :: S2": [
+          "FAIL: 0 objects; workstation 0/1, sample_display_area 0/3, swatch_placeholder 0/3, comparison_display 0/1, info_card 0/3, station_sign 0/1, selection_control 0/3; MISSING {'workstation': (0, 1), 'sample_display_area': (0, 3), 'swatch_placeholder': (0, 3), 'comparison_display': (0, 1), 'info_card': (0, 3), 'station_sign': (0, 1), 'selection_control': (0, 3)}",
+          "PASS: Swatch/card placeholders show labels only ('Information pending SME validation'); no fiber, weight or performance values"
+        ],
+        "Inventory: laboratory stations :: Four stations present": [
+          "FAIL: Stations with objects: ['S1', 'S3', 'S4']"
+        ]
+      },
+      "additional_fail_checks": []
+    },
+    {
+      "scenario": "Incorrect media board dimensions (screen x1.1)",
+      "defect": "L01_Media_Board_Screen scaled x1.1 in width and height (5.28 x 2.97 m)",
+      "status": "PASS",
+      "control_clean": true,
+      "detected": true,
+      "expected_fail": {
+        "Media board :: Screen dimensions": [
+          "FAIL: 5.280 x 2.970 m (required 4.80 x 2.70)"
+        ]
+      },
+      "additional_fail_checks": []
+    },
+    {
+      "scenario": "Door-pocket intersection (S4P pushed into the D03 pocket)",
+      "defect": "S4P center moved to Y 0.200 (back face Y 0.125, 0.125 m into the D03 pocket wall)",
+      "status": "PASS",
+      "control_clean": true,
+      "detected": true,
+      "expected_fail": {
+        "Door sweep :: D03 full travel": [
+          "FAIL: Intersections (object: offsets m): {'S4P': [0.67, 0.77, 0.86, 0.96, 1.05]}"
+        ],
+        "Placement :: S4P surface-mounted": [
+          "FAIL: Revised center (18.00, 0.33, 1.65), size 2.70 x 0.15 x 1.40; built back face Y 0.125, front Y 0.275 vs wall face Y 0.250: 0.125 m INTO the wall/pocket"
+        ]
+      },
+      "additional_fail_checks": [
+        "Placement :: Scheduled furniture matches corrected CSV extents"
+      ]
+    },
+    {
+      "scenario": "Inaccessible mannequin (ring barrier around S4B)",
+      "defect": "closed ring barrier (r 0.55-0.75 m, 1.2 m high) placed around S4B",
+      "status": "PASS",
+      "control_clean": true,
+      "detected": true,
+      "expected_fail": {
+        "Circulation :: S4B maneuvering space": [
+          "FAIL: 0/16 standoff points (0.90 m from center) reachable (0%); front (N) NOT accessible (PASS \u2265 75%, FAIL < 50% or front blocked)"
+        ]
+      },
+      "additional_fail_checks": []
+    }
+  ]
+}

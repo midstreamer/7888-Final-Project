@@ -1,0 +1,2942 @@
+{
+  "generated": "2026-12-11T20:46:53+00:00",
+  "blend_file": "models/VAIC_Furnished.blend",
+  "blender": "4.5.17 LTS",
+  "seconds": 5.5,
+  "counts": {
+    "PASS": 343,
+    "FAIL": 0,
+    "WARNING": 1,
+    "NOT TESTED": 10
+  },
+  "results": [
+    {
+      "category": "Environment",
+      "check": "Blender version",
+      "status": "PASS",
+      "detail": "Running 4.5.17 LTS; required 4.5.x",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Environment",
+      "check": "Model file",
+      "status": "PASS",
+      "detail": "Validated VAIC_Furnished.blend",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Environment",
+      "check": "Phase 1 baseline and references unchanged",
+      "status": "PASS",
+      "detail": "models/VAIC_Shell.blend, Phase 1 renders, Phase 1 configs and reference/ match Git HEAD",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Shell regression: Schedule conformance",
+      "check": "Architectural CSV rows present as named objects",
+      "status": "PASS",
+      "detail": "35/35 scheduled architectural identifiers present",
+      "measured": 35,
+      "expected": 35
+    },
+    {
+      "category": "Shell regression: Schedule conformance",
+      "check": "Object names retain architectural identifiers",
+      "status": "PASS",
+      "detail": "Every object name equals its vaic_id",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Shell regression: Schedule conformance",
+      "check": "Objects organized in role collections",
+      "status": "PASS",
+      "detail": "50 objects in 11 collections",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Shell regression: Schedule conformance",
+      "check": "Object extents match corrected schedule (doors closed)",
+      "status": "PASS",
+      "detail": "31 objects within \u00b10.005 m of corrected CSV extents",
+      "measured": 31,
+      "expected": 31
+    },
+    {
+      "category": "Shell regression: Dimensions",
+      "check": "Overall building length \u00d7 depth (exterior wall faces)",
+      "status": "PASS",
+      "detail": "24.000 \u00d7 16.000 m, SW exterior corner at (0.000, 0.000)",
+      "measured": [
+        24.0,
+        16.0
+      ],
+      "expected": [
+        24.0,
+        16.0
+      ]
+    },
+    {
+      "category": "Shell regression: Dimensions",
+      "check": "Floor slab footprint",
+      "status": "PASS",
+      "detail": "24.000 \u00d7 16.000 m",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Shell regression: Dimensions",
+      "check": "Overall height (slab underside to roof top)",
+      "status": "PASS",
+      "detail": "Z -0.200 to 4.700 = 4.900 m",
+      "measured": 4.9,
+      "expected": 4.9
+    },
+    {
+      "category": "Shell regression: Dimensions",
+      "check": "01 Lecture Studio gross dimensions",
+      "status": "PASS",
+      "detail": "10.000 \u00d7 16.000 m (floor F01)",
+      "measured": [
+        10.0,
+        16.0
+      ],
+      "expected": [
+        10.0,
+        16.0
+      ]
+    },
+    {
+      "category": "Shell regression: Dimensions",
+      "check": "01 Lecture Studio clear interior (ray-measured)",
+      "status": "PASS",
+      "detail": "9.625 \u00d7 15.500 m clear; floor area 149.2 m\u00b2 (gross 160 m\u00b2)",
+      "measured": [
+        9.625,
+        15.5
+      ],
+      "expected": [
+        9.625,
+        15.5
+      ]
+    },
+    {
+      "category": "Shell regression: Dimensions",
+      "check": "02 Garment Evaluation Laboratory gross dimensions",
+      "status": "PASS",
+      "detail": "14.000 \u00d7 16.000 m (floor F02)",
+      "measured": [
+        14.0,
+        16.0
+      ],
+      "expected": [
+        14.0,
+        16.0
+      ]
+    },
+    {
+      "category": "Shell regression: Dimensions",
+      "check": "02 Garment Evaluation Laboratory clear interior (ray-measured)",
+      "status": "PASS",
+      "detail": "13.625 \u00d7 15.500 m clear; floor area 211.2 m\u00b2 (gross 224 m\u00b2)",
+      "measured": [
+        13.625,
+        15.5
+      ],
+      "expected": [
+        13.625,
+        15.5
+      ]
+    },
+    {
+      "category": "Shell regression: Dimensions",
+      "check": "Wall thickness (walls, infill, headers)",
+      "status": "PASS",
+      "detail": "25/25 wall elements are 0.25 m thick",
+      "measured": 25,
+      "expected": 25
+    },
+    {
+      "category": "Shell regression: Dimensions",
+      "check": "Interior partition centerline",
+      "status": "PASS",
+      "detail": "Partition segments P01, P02 centered at X = [10.0]",
+      "measured": [
+        10.0
+      ],
+      "expected": 10.0
+    },
+    {
+      "category": "Shell regression: Dimensions",
+      "check": "Exterior walls lie inside the footprint",
+      "status": "PASS",
+      "detail": "All exterior wall elements within 0\u201324 \u00d7 0\u201316 m",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Shell regression: Elevations",
+      "check": "F01 finished floor and slab",
+      "status": "PASS",
+      "detail": "Top Z = 0.000, underside Z = -0.200, thickness 0.200 m",
+      "measured": [
+        0.0,
+        0.2
+      ],
+      "expected": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "category": "Shell regression: Elevations",
+      "check": "F02 finished floor and slab",
+      "status": "PASS",
+      "detail": "Top Z = 0.000, underside Z = -0.200, thickness 0.200 m",
+      "measured": [
+        0.0,
+        0.2
+      ],
+      "expected": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "category": "Shell regression: Elevations",
+      "check": "LAND-01 flush with finished floor",
+      "status": "PASS",
+      "detail": "Emergency exit landing: top Z = 0.000 (step-free threshold at D03)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Shell regression: Elevations",
+      "check": "RAMP-01 flush with finished floor",
+      "status": "PASS",
+      "detail": "Main entrance access ramp: top Z = 0.000 (step-free threshold at WALK-01)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Shell regression: Elevations",
+      "check": "RAMP-02 flush with finished floor",
+      "status": "PASS",
+      "detail": "Emergency exit access ramp: top Z = 0.000 (step-free threshold at LAND-01)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Shell regression: Elevations",
+      "check": "WALK-01 flush with finished floor",
+      "status": "PASS",
+      "detail": "Exterior entrance walkway: top Z = 0.000 (step-free threshold at D01)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Shell regression: Elevations",
+      "check": "Walls bear on finished floor and stop at ceiling datum",
+      "status": "PASS",
+      "detail": "All wall elements within Z 0.00\u20134.50",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Shell regression: Doors",
+      "check": "Three sliding door panels",
+      "status": "PASS",
+      "detail": "Found ['D01', 'D02', 'D03']",
+      "measured": 3,
+      "expected": 3
+    },
+    {
+      "category": "Shell regression: Doors",
+      "check": "D01 independent object",
+      "status": "PASS",
+      "detail": "Main entrance: standalone object, own mesh, origin at panel center, slide +2.2 m X, pocket host S02",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Shell regression: Doors",
+      "check": "D02 independent object",
+      "status": "PASS",
+      "detail": "Interior connector: standalone object, own mesh, origin at panel center, slide +2.2 m Y, pocket host P02",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Shell regression: Doors",
+      "check": "D03 independent object",
+      "status": "PASS",
+      "detail": "Emergency exit: standalone object, own mesh, origin at panel center, slide -2.2 m X, pocket host S02",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Shell regression: Doors",
+      "check": "D01 clear opening size",
+      "status": "PASS",
+      "detail": "Clear width 2.000 m, clear height 3.000 m (header underside)",
+      "measured": [
+        2.0,
+        3.0
+      ],
+      "expected": [
+        2.0,
+        3.0
+      ]
+    },
+    {
+      "category": "Shell regression: Doors",
+      "check": "D01 opening unobstructed when open",
+      "status": "PASS",
+      "detail": "99/99 through-rays clear across the full 2.00 \u00d7 3.00 m opening (all doors open; frames, walls, panels tested)",
+      "measured": 99,
+      "expected": 99
+    },
+    {
+      "category": "Shell regression: Doors",
+      "check": "D01 closed panel fills opening",
+      "status": "PASS",
+      "detail": "99/99 through-rays intercepted by the closed panel",
+      "measured": 99,
+      "expected": 99
+    },
+    {
+      "category": "Shell regression: Doors",
+      "check": "D02 clear opening size",
+      "status": "PASS",
+      "detail": "Clear width 2.000 m, clear height 3.000 m (header underside)",
+      "measured": [
+        2.0,
+        3.0
+      ],
+      "expected": [
+        2.0,
+        3.0
+      ]
+    },
+    {
+      "category": "Shell regression: Doors",
+      "check": "D02 opening unobstructed when open",
+      "status": "PASS",
+      "detail": "99/99 through-rays clear across the full 2.00 \u00d7 3.00 m opening (all doors open; frames, walls, panels tested)",
+      "measured": 99,
+      "expected": 99
+    },
+    {
+      "category": "Shell regression: Doors",
+      "check": "D02 closed panel fills opening",
+      "status": "PASS",
+      "detail": "99/99 through-rays intercepted by the closed panel",
+      "measured": 99,
+      "expected": 99
+    },
+    {
+      "category": "Shell regression: Doors",
+      "check": "D03 clear opening size",
+      "status": "PASS",
+      "detail": "Clear width 2.000 m, clear height 3.000 m (header underside)",
+      "measured": [
+        2.0,
+        3.0
+      ],
+      "expected": [
+        2.0,
+        3.0
+      ]
+    },
+    {
+      "category": "Shell regression: Doors",
+      "check": "D03 opening unobstructed when open",
+      "status": "PASS",
+      "detail": "99/99 through-rays clear across the full 2.00 \u00d7 3.00 m opening (all doors open; frames, walls, panels tested)",
+      "measured": 99,
+      "expected": 99
+    },
+    {
+      "category": "Shell regression: Doors",
+      "check": "D03 closed panel fills opening",
+      "status": "PASS",
+      "detail": "99/99 through-rays intercepted by the closed panel",
+      "measured": 99,
+      "expected": 99
+    },
+    {
+      "category": "Shell regression: Windows",
+      "check": "Rectangular window count",
+      "status": "PASS",
+      "detail": "2 rectangular windows",
+      "measured": 2,
+      "expected": 2
+    },
+    {
+      "category": "Shell regression: Windows",
+      "check": "Circular window count",
+      "status": "PASS",
+      "detail": "2 circular windows",
+      "measured": 2,
+      "expected": 2
+    },
+    {
+      "category": "Shell regression: Windows",
+      "check": "W01 genuine rectangular opening",
+      "status": "PASS",
+      "detail": "63/63 rays pass the wall (glazing/frame excluded); measured 2.400 \u00d7 1.600 m, sill Z = 2.000, head Z = 3.600",
+      "measured": [
+        2.4,
+        1.6
+      ],
+      "expected": [
+        2.4,
+        1.6
+      ]
+    },
+    {
+      "category": "Shell regression: Windows",
+      "check": "W01 frame and glazing installed in opening",
+      "status": "PASS",
+      "detail": "W01 glazing intercepts the opening ray; W01-FRAME present",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Shell regression: Windows",
+      "check": "W02 genuine rectangular opening",
+      "status": "PASS",
+      "detail": "63/63 rays pass the wall (glazing/frame excluded); measured 2.400 \u00d7 1.600 m, sill Z = 2.000, head Z = 3.600",
+      "measured": [
+        2.4,
+        1.6
+      ],
+      "expected": [
+        2.4,
+        1.6
+      ]
+    },
+    {
+      "category": "Shell regression: Windows",
+      "check": "W02 frame and glazing installed in opening",
+      "status": "PASS",
+      "detail": "W02 glazing intercepts the opening ray; W02-FRAME present",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Shell regression: Windows",
+      "check": "W03 genuine circular opening",
+      "status": "PASS",
+      "detail": "49/49 interior rays pass the wall; 4/4 corner rays blocked by W03-INFILL",
+      "measured": 1.799,
+      "expected": 1.8
+    },
+    {
+      "category": "Shell regression: Windows",
+      "check": "W03 circular opening diameter",
+      "status": "PASS",
+      "detail": "Radial rays (16) measure \u00d8 1.799\u20131.799 m (64-segment polygon), sill Z = 1.900",
+      "measured": 1.799,
+      "expected": 1.8
+    },
+    {
+      "category": "Shell regression: Windows",
+      "check": "W03 frame and glazing installed in opening",
+      "status": "PASS",
+      "detail": "W03 glazing intercepts the opening ray; W03-FRAME present",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Shell regression: Windows",
+      "check": "W04 genuine circular opening",
+      "status": "PASS",
+      "detail": "49/49 interior rays pass the wall; 4/4 corner rays blocked by W04-INFILL",
+      "measured": 1.799,
+      "expected": 1.8
+    },
+    {
+      "category": "Shell regression: Windows",
+      "check": "W04 circular opening diameter",
+      "status": "PASS",
+      "detail": "Radial rays (16) measure \u00d8 1.799\u20131.799 m (64-segment polygon), sill Z = 1.900",
+      "measured": 1.799,
+      "expected": 1.8
+    },
+    {
+      "category": "Shell regression: Windows",
+      "check": "W04 frame and glazing installed in opening",
+      "status": "PASS",
+      "detail": "W04 glazing intercepts the opening ray; W04-FRAME present",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Shell regression: Mesh validity",
+      "check": "Closed manifold solids, outward normals, no degenerate/duplicate/loose geometry",
+      "status": "PASS",
+      "detail": "50/50 meshes clean (0 intentional open surfaces: ceilings, ground)",
+      "measured": 50,
+      "expected": 50
+    },
+    {
+      "category": "Shell regression: Mesh validity",
+      "check": "Point contacts between shells within one object",
+      "status": "PASS",
+      "detail": "Circular infill corner pieces meet only at the four circle/square tangent points (CSV circle diameter equals infill size); each piece is a closed manifold shell: W03-INFILL (8 coincident vertex pairs between 4 separate shells); W04-INFILL (8 coincident vertex pairs between 4 separate shells)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Shell regression: Mesh validity",
+      "check": "Every face has an assigned material",
+      "status": "PASS",
+      "detail": "All faces reference valid material slots",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Architecture: ceiling/roof",
+      "check": "Redundant ceiling planes removed",
+      "status": "PASS",
+      "detail": "No CEIL-* planes; the R01 underside is the finished ceiling",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Architecture: ceiling/roof",
+      "check": "Lecture clear ceiling height",
+      "status": "PASS",
+      "detail": "Upward ray from the floor hits the R01 underside at Z = 4.500 m, face normal -Z, material VAIC_Ceiling_White",
+      "measured": 4.5,
+      "expected": 4.5
+    },
+    {
+      "category": "Architecture: ceiling/roof",
+      "check": "Lab clear ceiling height",
+      "status": "PASS",
+      "detail": "Upward ray from the floor hits the R01 underside at Z = 4.500 m, face normal -Z, material VAIC_Ceiling_White",
+      "measured": 4.5,
+      "expected": 4.5
+    },
+    {
+      "category": "Architecture: ceiling/roof",
+      "check": "Roof (with ceiling finish) independently hideable",
+      "status": "PASS",
+      "detail": "R01 is one standalone object in VAIC_10_Roof; hiding it removes roof and ceiling together for plan/cutaway views",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Architecture: ceiling/roof",
+      "check": "No coplanar same-facing overlapping faces (z-fighting)",
+      "status": "PASS",
+      "detail": "Checked 184 solid meshes; no overlapping coplanar faces with the same orientation",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "category": "Architecture: ramps",
+      "check": "RAMP-01 dimensions",
+      "status": "PASS",
+      "detail": "Rise 0.200 m, run 3.000 m, width 2.500 m (required 0.20 / 3.00 / 2.50)",
+      "measured": [
+        0.2,
+        3.0,
+        2.5
+      ],
+      "expected": [
+        0.2,
+        3.0,
+        2.5
+      ]
+    },
+    {
+      "category": "Architecture: ramps",
+      "check": "RAMP-01 slope",
+      "status": "PASS",
+      "detail": "Slope 0.0667 (1:15.0); limit 1:12",
+      "measured": 0.0667,
+      "expected": 0.0833
+    },
+    {
+      "category": "Architecture: ramps",
+      "check": "RAMP-01 connects grade to WALK-01 / D01",
+      "status": "PASS",
+      "detail": "Top edge at Y -3.00, Z 0.00 meets WALK-01 edge (Y -3.00, Z 0.00); foot at site grade Z -0.20; width X 3.75-6.25 spans the D01 opening X 4.00-6.00 and lies within WALK-01",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Architecture: ramps",
+      "check": "RAMP-02 dimensions",
+      "status": "PASS",
+      "detail": "Rise 0.200 m, run 3.000 m, width 2.500 m (required 0.20 / 3.00 / 2.50)",
+      "measured": [
+        0.2,
+        3.0,
+        2.5
+      ],
+      "expected": [
+        0.2,
+        3.0,
+        2.5
+      ]
+    },
+    {
+      "category": "Architecture: ramps",
+      "check": "RAMP-02 slope",
+      "status": "PASS",
+      "detail": "Slope 0.0667 (1:15.0); limit 1:12",
+      "measured": 0.0667,
+      "expected": 0.0833
+    },
+    {
+      "category": "Architecture: ramps",
+      "check": "RAMP-02 connects grade to LAND-01 / D03",
+      "status": "PASS",
+      "detail": "Top edge at Y -2.00, Z 0.00 meets LAND-01 edge (Y -2.00, Z 0.00); foot at site grade Z -0.20; width X 19.75-22.25 spans the D03 opening X 20.00-22.00 and lies within LAND-01",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Inventory: lecture studio",
+      "check": "Two-person student desks",
+      "status": "PASS",
+      "detail": "6 found (L11, L12, L13, L14, L15, L16)",
+      "measured": 6,
+      "expected": 6
+    },
+    {
+      "category": "Inventory: lecture studio",
+      "check": "Student chairs",
+      "status": "PASS",
+      "detail": "12 found (LC11, LC12, LC21, LC22, LC31, LC32, LC41, LC42, LC51, LC52, LC61, LC62)",
+      "measured": 12,
+      "expected": 12
+    },
+    {
+      "category": "Inventory: lecture studio",
+      "check": "Instructor desk",
+      "status": "PASS",
+      "detail": "1 found (L03)",
+      "measured": 1,
+      "expected": 1
+    },
+    {
+      "category": "Inventory: lecture studio",
+      "check": "Instructor chair",
+      "status": "PASS",
+      "detail": "1 found (L04)",
+      "measured": 1,
+      "expected": 1
+    },
+    {
+      "category": "Inventory: lecture studio",
+      "check": "Podium",
+      "status": "PASS",
+      "detail": "1 found (L02)",
+      "measured": 1,
+      "expected": 1
+    },
+    {
+      "category": "Inventory: lecture studio",
+      "check": "Lecture mannequins",
+      "status": "PASS",
+      "detail": "2 found (L21, L22)",
+      "measured": 2,
+      "expected": 2
+    },
+    {
+      "category": "Inventory: lecture studio",
+      "check": "Bookshelves",
+      "status": "PASS",
+      "detail": "2 found (L23, L24)",
+      "measured": 2,
+      "expected": 2
+    },
+    {
+      "category": "Inventory: lecture studio",
+      "check": "Plants",
+      "status": "PASS",
+      "detail": "2 found (L25, L26)",
+      "measured": 2,
+      "expected": 2
+    },
+    {
+      "category": "Inventory: lecture studio",
+      "check": "Poster frames",
+      "status": "PASS",
+      "detail": "4 found (LP1, LP2, LP3, LP4)",
+      "measured": 4,
+      "expected": 4
+    },
+    {
+      "category": "Inventory: lecture studio",
+      "check": "Media board (frame + independent screen)",
+      "status": "PASS",
+      "detail": "2 found (L01, L01_Media_Board_Screen)",
+      "measured": 2,
+      "expected": 2
+    },
+    {
+      "category": "Inventory: lecture studio",
+      "check": "Welcome display",
+      "status": "PASS",
+      "detail": "['L27']",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Inventory: lecture studio",
+      "check": "Learning Objectives display",
+      "status": "PASS",
+      "detail": "['L28']",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Inventory: lecture studio",
+      "check": "Knowledge Check display",
+      "status": "PASS",
+      "detail": "['L29']",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Inventory: lecture studio",
+      "check": "Room identification sign",
+      "status": "PASS",
+      "detail": "SG-RM-LEC 'DIGITAL APPAREL DESIGN / LECTURE STUDIO' beside the main entrance",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Inventory: lecture studio",
+      "check": "Student chairs face the instructor and media board",
+      "status": "PASS",
+      "detail": "All 12 chairs face north toward the board (facing vector within 45 deg of the board direction)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Inventory: lecture studio",
+      "check": "Desk construction",
+      "status": "PASS",
+      "detail": "L11: 8 solid parts; materials ['VAIC_Metal_Charcoal', 'VAIC_Wood_Natural']; beveled wood top, charcoal frame, legs, apron and modesty panel",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Inventory: lecture studio",
+      "check": "Chair construction",
+      "status": "PASS",
+      "detail": "LC11: 10 solid parts; materials ['VAIC_Metal_Charcoal', 'VAIC_Upholstery_Gray']; upholstered seat and backrest on a charcoal frame with four legs",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Inventory: lecture studio",
+      "check": "Central aisle width",
+      "status": "PASS",
+      "detail": "Clear aisle between seating groups X 3.50-6.50 = 3.00 m (required 3.00 m)",
+      "measured": 3.0,
+      "expected": 3.0
+    },
+    {
+      "category": "Inventory: lecture studio",
+      "check": "Cross aisle to D02 unobstructed",
+      "status": "PASS",
+      "detail": "No floor-standing furniture in the cross aisle band X 0.25-9.875, Y 7.00-9.00 (the D02 opening width) across the full room",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Inventory: laboratory stations",
+      "check": "S1 01 | FIT ANALYSIS LAB components",
+      "status": "PASS",
+      "detail": "11 objects; mannequin 2/2, pedestal 2/2, workstation 1/1, comparison_display 1/1, station_sign 1/1, instruction_display 1/1, feedback_control 1/1",
+      "measured": 11,
+      "expected": null
+    },
+    {
+      "category": "Inventory: laboratory stations",
+      "check": "S2 02 | MATERIAL INNOVATION LAB components",
+      "status": "PASS",
+      "detail": "15 objects; workstation 1/1, sample_display_area 3/3, swatch_placeholder 3/3, comparison_display 1/1, info_card 3/3, station_sign 1/1, selection_control 3/3",
+      "measured": 15,
+      "expected": null
+    },
+    {
+      "category": "Inventory: laboratory stations",
+      "check": "S3 03 | CONSTRUCTION QUALITY LAB components",
+      "status": "PASS",
+      "detail": "8 objects; mannequin 1/1, workstation 1/1, detail_display 1/1, inspection_area 1/1, station_sign 1/1, feedback_control 1/1",
+      "measured": 8,
+      "expected": null
+    },
+    {
+      "category": "Inventory: laboratory stations",
+      "check": "S4 04 | DESIGN DECISION STUDIO components",
+      "status": "PASS",
+      "detail": "8 objects; mannequin 1/1, workstation 1/1, pedestal 1/1, assessment_display 1/1, submission_control 1/1, station_sign 1/1",
+      "measured": 8,
+      "expected": null
+    },
+    {
+      "category": "Inventory: laboratory stations",
+      "check": "Four stations present",
+      "status": "PASS",
+      "detail": "Stations with objects: ['S1', 'S2', 'S3', 'S4']",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Inventory: laboratory stations",
+      "check": "S2 swatches carry no unverified fabric data",
+      "status": "PASS",
+      "detail": "Swatch/card placeholders show labels only ('Information pending SME validation'); no fiber, weight or performance values",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Inventory: laboratory stations",
+      "check": "S4 displays no assessment answers",
+      "status": "PASS",
+      "detail": "S4 surfaces show instructions/workspace placeholders only ('No expert answers are displayed at this station')",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Inventory: collaboration area",
+      "check": "Collaboration table",
+      "status": "PASS",
+      "detail": "1 found (B01)",
+      "measured": 1,
+      "expected": 1
+    },
+    {
+      "category": "Inventory: collaboration area",
+      "check": "Collaboration chairs",
+      "status": "PASS",
+      "detail": "6 found (BC11, BC12, BC21, BC22, BC31, BC32)",
+      "measured": 6,
+      "expected": 6
+    },
+    {
+      "category": "Inventory: collaboration area",
+      "check": "Whiteboard",
+      "status": "PASS",
+      "detail": "1 found (B02)",
+      "measured": 1,
+      "expected": 1
+    },
+    {
+      "category": "Inventory: collaboration area",
+      "check": "Submission board",
+      "status": "PASS",
+      "detail": "1 found (B03)",
+      "measured": 1,
+      "expected": 1
+    },
+    {
+      "category": "Inventory: collaboration area",
+      "check": "Storage cabinets",
+      "status": "PASS",
+      "detail": "2 found (B04, B05)",
+      "measured": 2,
+      "expected": 2
+    },
+    {
+      "category": "Inventory: collaboration area",
+      "check": "Plants",
+      "status": "PASS",
+      "detail": "2 found (B06, B07)",
+      "measured": 2,
+      "expected": 2
+    },
+    {
+      "category": "Inventory: collaboration area",
+      "check": "Whiteboard headings",
+      "status": "PASS",
+      "detail": "Observed Issue | Supporting Evidence | Recommended Modification | Expected Improvement | Remaining Questions",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Inventory: mannequins and garments",
+      "check": "Six mannequin placements",
+      "status": "PASS",
+      "detail": "['L21', 'L22', 'S1A', 'S1B', 'S3B', 'S4B']",
+      "measured": 6,
+      "expected": 6
+    },
+    {
+      "category": "Inventory: mannequins and garments",
+      "check": "Mannequins share one mesh datablock",
+      "status": "PASS",
+      "detail": "6 mannequins use ['VAIC_Mannequin_Figure_mesh']",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Inventory: mannequins and garments",
+      "check": "Mannequin triangle budget",
+      "status": "PASS",
+      "detail": "Figure 992 + pedestal = 1132 triangles per mannequin (limit < 5000)",
+      "measured": 1132,
+      "expected": 5000
+    },
+    {
+      "category": "Inventory: mannequins and garments",
+      "check": "Garment placeholders (unvalidated)",
+      "status": "PASS",
+      "detail": "6/6 placeholders present and flagged NOT VALIDATED: G01_Proper_Fit, G02_Intentional_Fit_Issue, G03_Corrected_Fit, G04_Construction_Issue, G05_Alternative_Material, G06_Independent_Assessment",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Inventory: mannequins and garments",
+      "check": "Garment asset manifest",
+      "status": "PASS",
+      "detail": "6 rows, all sme_validated = NO",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Media board",
+      "check": "Screen dimensions",
+      "status": "PASS",
+      "detail": "4.800 x 2.700 m (required 4.80 x 2.70)",
+      "measured": [
+        4.8,
+        2.7
+      ],
+      "expected": [
+        4.8,
+        2.7
+      ]
+    },
+    {
+      "category": "Media board",
+      "check": "Screen aspect ratio 16:9",
+      "status": "PASS",
+      "detail": "1.7778 (16:9 = 1.7778)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Media board",
+      "check": "Independent screen mesh",
+      "status": "PASS",
+      "detail": "L01_Media_Board_Screen has its own mesh (VAIC_MediaBoard_Screen_mesh), separate from the L01 bezel/stand",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Media board",
+      "check": "Replaceable screen material and UVs",
+      "status": "PASS",
+      "detail": "Material VAIC_Display_media_board (single image node 'VAIC_Replaceable_Content', 2048x1024), front face UV 0-1; replace the image to change content",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Media board",
+      "check": "Screen placement and orientation",
+      "status": "PASS",
+      "detail": "Center (5.000, 14.190 face / 14.180 center, 2.350); screen face Y 14.170; bottom Z 1.000, top Z 3.700; faces south (-Y) toward the seating; text reads left-to-right",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Media board",
+      "check": "Independent media anchor",
+      "status": "PASS",
+      "detail": "INT_L01_Media_Board at (5.000, 14.180, 2.350)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Media board",
+      "check": "Window obstruction",
+      "status": "WARNING",
+      "detail": "Viewed from the seating, the board (CSV center X 5.00, 4.90 m wide incl. bezel) screens W01 48% of width x 100% of height; W02 48% of width x 100% of height. It stands 1.20 m clear of the north wall, so daylight passes around it. Scheduled position retained; relocating windows or the board is a design decision for review.",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Signage",
+      "check": "Required sign text present",
+      "status": "PASS",
+      "detail": "15/15 required messages placed (exterior identity, room IDs, 4 station signs, entrance, emergency exit, welcome, objectives, knowledge check, framework, team review, submit evaluation)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Signage",
+      "check": "No University of Missouri marks",
+      "status": "PASS",
+      "detail": "Sign text contains no university names or logos; graphics are generated typography and a generic garment outline",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Signage",
+      "check": "Display faces oriented and readable",
+      "status": "PASS",
+      "detail": "31 textured surfaces: face normal matches the configured facing and text runs left-to-right, upright",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Signage",
+      "check": "Wall-mounted displays bear on a wall surface",
+      "status": "PASS",
+      "detail": "Every wall-mounted sign/display back face is within 2-10 mm of a wall/header face (surface-mounted, no gap)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Signage",
+      "check": "Display faces open to the viewer side",
+      "status": "PASS",
+      "detail": "No wall within 1 m in front of any wall-mounted display face",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Signage",
+      "check": "Display surfaces replaceable",
+      "status": "PASS",
+      "detail": "33 display materials, one image node each (node 'VAIC_Replaceable_Content'); content PNGs in assets/signage/generated/",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Placement",
+      "check": "Scheduled furniture matches corrected CSV extents",
+      "status": "PASS",
+      "detail": "59/59 scheduled interior rows built with world bounds within \u00b10.03 m of the (Phase 2 corrected) CSV box",
+      "measured": 59,
+      "expected": 59
+    },
+    {
+      "category": "Placement",
+      "check": "Object facing matches facing schedule",
+      "status": "PASS",
+      "detail": "Yaw of every interior object matches config facing (N 0\u00b0, W 90\u00b0, S 180\u00b0, E -90\u00b0)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Placement",
+      "check": "L28 surface-mounted",
+      "status": "PASS",
+      "detail": "Revised center (7.60, 0.33, 1.65), size 2.40 x 0.15 x 1.50; built back face Y 0.250, front Y 0.400 vs wall face Y 0.250: on the wall face, no penetration into the pocket skin",
+      "measured": 0.25,
+      "expected": 0.25
+    },
+    {
+      "category": "Placement",
+      "check": "S4P surface-mounted",
+      "status": "PASS",
+      "detail": "Revised center (18.00, 0.33, 1.65), size 2.70 x 0.15 x 1.40; built back face Y 0.250, front Y 0.400 vs wall face Y 0.250: on the wall face, no penetration into the pocket skin",
+      "measured": 0.25,
+      "expected": 0.25
+    },
+    {
+      "category": "Placement",
+      "check": "No wall-adjacent object covers a window opening",
+      "status": "PASS",
+      "detail": "Objects within 0.75 m of a glazed wall stay outside every opening in elevation (S2P lowered below the W04 sill; station signs above W03/W04 heads)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Collisions",
+      "check": "Furniture-to-wall/shell intersections (doors closed)",
+      "status": "PASS",
+      "detail": "184 solids; 24 pairs with overlapping bounds (all categories) volume-sampled at \u22640.05 m: none in this category share volume",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "category": "Collisions",
+      "check": "Furniture-to-door intersections (doors closed)",
+      "status": "PASS",
+      "detail": "184 solids; 24 pairs with overlapping bounds (all categories) volume-sampled at \u22640.05 m: none in this category share volume",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "category": "Collisions",
+      "check": "Furniture-to-furniture intersections (doors closed)",
+      "status": "PASS",
+      "detail": "184 solids; 24 pairs with overlapping bounds (all categories) volume-sampled at \u22640.05 m: none in this category share volume",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "category": "Collisions",
+      "check": "Shell elements intersections (doors closed)",
+      "status": "PASS",
+      "detail": "184 solids; 24 pairs with overlapping bounds (all categories) volume-sampled at \u22640.05 m: none in this category share volume",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "category": "Collisions",
+      "check": "Door panels/frames to shell intersections (doors closed)",
+      "status": "PASS",
+      "detail": "184 solids; 24 pairs with overlapping bounds (all categories) volume-sampled at \u22640.05 m: none in this category share volume",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "category": "Collisions",
+      "check": "Furniture-to-wall/shell intersections (doors open)",
+      "status": "PASS",
+      "detail": "184 solids; 24 pairs with overlapping bounds (all categories) volume-sampled at \u22640.05 m: none in this category share volume",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "category": "Collisions",
+      "check": "Furniture-to-door intersections (doors open)",
+      "status": "PASS",
+      "detail": "184 solids; 24 pairs with overlapping bounds (all categories) volume-sampled at \u22640.05 m: none in this category share volume",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "category": "Collisions",
+      "check": "Furniture-to-furniture intersections (doors open)",
+      "status": "PASS",
+      "detail": "184 solids; 24 pairs with overlapping bounds (all categories) volume-sampled at \u22640.05 m: none in this category share volume",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "category": "Collisions",
+      "check": "Shell elements intersections (doors open)",
+      "status": "PASS",
+      "detail": "184 solids; 24 pairs with overlapping bounds (all categories) volume-sampled at \u22640.05 m: none in this category share volume",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "category": "Collisions",
+      "check": "Door panels/frames to shell intersections (doors open)",
+      "status": "PASS",
+      "detail": "184 solids; 24 pairs with overlapping bounds (all categories) volume-sampled at \u22640.05 m: none in this category share volume",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "category": "Door sweep",
+      "check": "D01 full travel into S02 pocket",
+      "status": "PASS",
+      "detail": "23 positions every 0.1 m over 2.20 m (X): panel never intersects walls, pocket skins, frames, furniture or displays",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "category": "Door sweep",
+      "check": "D02 full travel into P02 pocket",
+      "status": "PASS",
+      "detail": "23 positions every 0.1 m over 2.20 m (Y): panel never intersects walls, pocket skins, frames, furniture or displays",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "category": "Door sweep",
+      "check": "D03 full travel into S02 pocket",
+      "status": "PASS",
+      "detail": "24 positions every 0.1 m over 2.20 m (X): panel never intersects walls, pocket skins, frames, furniture or displays",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "category": "Doorway and emergency clearance",
+      "check": "D01 exterior side clear zone",
+      "status": "PASS",
+      "detail": "2.00 m (opening width) x 1.2 m deep x 2.1 m high zone free of furniture",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Doorway and emergency clearance",
+      "check": "D01 threshold clear",
+      "status": "PASS",
+      "detail": "2.00 m opening x 0.25 m wall depth x 2.1 m free of furniture",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Doorway and emergency clearance",
+      "check": "D01 lecture side clear zone",
+      "status": "PASS",
+      "detail": "2.00 m (opening width) x 1.2 m deep x 2.1 m high zone free of furniture",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Doorway and emergency clearance",
+      "check": "D02 lecture side clear zone",
+      "status": "PASS",
+      "detail": "2.00 m (opening width) x 1.2 m deep x 2.1 m high zone free of furniture",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Doorway and emergency clearance",
+      "check": "D02 threshold clear",
+      "status": "PASS",
+      "detail": "2.00 m opening x 0.25 m wall depth x 2.1 m free of furniture",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Doorway and emergency clearance",
+      "check": "D02 laboratory side clear zone",
+      "status": "PASS",
+      "detail": "2.00 m (opening width) x 1.2 m deep x 2.1 m high zone free of furniture",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Doorway and emergency clearance",
+      "check": "D03 exterior side clear zone",
+      "status": "PASS",
+      "detail": "2.00 m (opening width) x 1.2 m deep x 2.1 m high zone free of furniture",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Doorway and emergency clearance",
+      "check": "D03 threshold clear",
+      "status": "PASS",
+      "detail": "2.00 m opening x 0.25 m wall depth x 2.1 m free of furniture",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Doorway and emergency clearance",
+      "check": "D03 laboratory side clear zone",
+      "status": "PASS",
+      "detail": "2.00 m (opening width) x 1.2 m deep x 2.1 m high zone free of furniture",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Doorway and emergency clearance",
+      "check": "Emergency exit approach zone",
+      "status": "PASS",
+      "detail": "X 19.5-22.5, Y 0.25-2.25 (3.0 x 2.0 m in front of D03) clear to 2.1 m",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Circulation",
+      "check": "Navigation grid",
+      "status": "PASS",
+      "detail": "311x296 cells at 0.1 m; avatar \u00d8 0.6 m probed at [0.25, 0.6, 1.0, 1.6] m above the local floor; max step 0.05 m; 73547 cells reachable from the exterior spawn (8.0, -8.0); all doors open (pocketed)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Circulation",
+      "check": "Spawn \u2192 Main entrance (D01 threshold)",
+      "status": "PASS",
+      "detail": "Reachable; path 8.6 m; narrowest point on the widest route 2.30 m (primary target 2.0 m)",
+      "measured": 2.3,
+      "expected": 2.0
+    },
+    {
+      "category": "Circulation",
+      "check": "Spawn \u2192 Lecture studio seating (cross aisle)",
+      "status": "PASS",
+      "detail": "Reachable; path 16.4 m; narrowest point on the widest route 2.00 m (primary target 2.0 m)",
+      "measured": 2.0,
+      "expected": 2.0
+    },
+    {
+      "category": "Circulation",
+      "check": "Spawn \u2192 Instructor demonstration area (behind podium)",
+      "status": "PASS",
+      "detail": "Reachable; path 22.3 m; narrowest point on the widest route 1.57 m (secondary target 1.5 m)",
+      "measured": 1.57,
+      "expected": 1.5
+    },
+    {
+      "category": "Circulation",
+      "check": "Spawn \u2192 Main media board (front of screen)",
+      "status": "PASS",
+      "detail": "Reachable; path 22.5 m; narrowest point on the widest route 1.58 m (secondary target 1.5 m)",
+      "measured": 1.58,
+      "expected": 1.5
+    },
+    {
+      "category": "Circulation",
+      "check": "Spawn \u2192 Laboratory entrance (D02 threshold)",
+      "status": "PASS",
+      "detail": "Reachable; path 19.1 m; narrowest point on the widest route 2.00 m (primary target 2.0 m)",
+      "measured": 2.0,
+      "expected": 2.0
+    },
+    {
+      "category": "Circulation",
+      "check": "Spawn \u2192 Station 1 - Fit Analysis",
+      "status": "PASS",
+      "detail": "Reachable; path 24.2 m; narrowest point on the widest route 2.00 m (secondary target 1.5 m)",
+      "measured": 2.0,
+      "expected": 1.5
+    },
+    {
+      "category": "Circulation",
+      "check": "Spawn \u2192 Station 2 - Material Innovation",
+      "status": "PASS",
+      "detail": "Reachable; path 30.3 m; narrowest point on the widest route 2.00 m (secondary target 1.5 m)",
+      "measured": 2.0,
+      "expected": 1.5
+    },
+    {
+      "category": "Circulation",
+      "check": "Spawn \u2192 Station 3 - Construction Quality",
+      "status": "PASS",
+      "detail": "Reachable; path 22.8 m; narrowest point on the widest route 2.00 m (secondary target 1.5 m)",
+      "measured": 2.0,
+      "expected": 1.5
+    },
+    {
+      "category": "Circulation",
+      "check": "Spawn \u2192 Station 4 - Design Decision",
+      "status": "PASS",
+      "detail": "Reachable; path 25.4 m; narrowest point on the widest route 2.00 m (secondary target 1.5 m)",
+      "measured": 2.0,
+      "expected": 1.5
+    },
+    {
+      "category": "Circulation",
+      "check": "Spawn \u2192 Collaboration area",
+      "status": "PASS",
+      "detail": "Reachable; path 26.7 m; narrowest point on the widest route 2.00 m (secondary target 1.5 m)",
+      "measured": 2.0,
+      "expected": 1.5
+    },
+    {
+      "category": "Circulation",
+      "check": "Spawn \u2192 Submission board (B03)",
+      "status": "PASS",
+      "detail": "Reachable; path 23.1 m; narrowest point on the widest route 2.00 m (secondary target 1.5 m)",
+      "measured": 2.0,
+      "expected": 1.5
+    },
+    {
+      "category": "Circulation",
+      "check": "Spawn \u2192 Emergency exit (D03 threshold)",
+      "status": "PASS",
+      "detail": "Reachable; path 17.8 m; narrowest point on the widest route 2.30 m (primary target 2.0 m)",
+      "measured": 2.3,
+      "expected": 2.0
+    },
+    {
+      "category": "Circulation",
+      "check": "Spawn \u2192 Exterior exit ramp foot",
+      "status": "PASS",
+      "detail": "Reachable; path 13.3 m; narrowest point on the widest route \u22652.4 m (primary target 2.0 m)",
+      "measured": 2.4,
+      "expected": 2.0
+    },
+    {
+      "category": "Circulation",
+      "check": "Primary route main_entrance \u2192 lab_entrance",
+      "status": "PASS",
+      "detail": "Path 10.5 m; narrowest point 2.00 m (primary target 2.0 m)",
+      "measured": 2.0,
+      "expected": 2.0
+    },
+    {
+      "category": "Circulation",
+      "check": "Primary route lab_entrance \u2192 emergency_exit",
+      "status": "PASS",
+      "detail": "Path 13.9 m; narrowest point 2.00 m (primary target 2.0 m)",
+      "measured": 2.0,
+      "expected": 2.0
+    },
+    {
+      "category": "Circulation",
+      "check": "Primary route emergency_exit \u2192 exit_ramp",
+      "status": "PASS",
+      "detail": "Path 4.8 m; narrowest point 2.00 m (primary target 2.0 m)",
+      "measured": 2.0,
+      "expected": 2.0
+    },
+    {
+      "category": "Circulation",
+      "check": "RAMP-01 included in circulation",
+      "status": "PASS",
+      "detail": "Ramp midpoint reachable from spawn; outside the building the WALK-01 entrance walkway is reachable from the exterior spawn only via RAMP-01 (walkway/landing edges are 0.20 m steps)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Circulation",
+      "check": "RAMP-02 included in circulation",
+      "status": "PASS",
+      "detail": "Ramp midpoint reachable from spawn; outside the building site grade at the exit ramp foot is reachable from the LAND-01 exit landing only via RAMP-02 (walkway/landing edges are 0.20 m steps)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Circulation",
+      "check": "Seat access",
+      "status": "PASS",
+      "detail": "19/19 chairs have a reachable avatar position within 0.8 m of the seat center",
+      "measured": 19,
+      "expected": 19
+    },
+    {
+      "category": "Circulation",
+      "check": "L21 maneuvering space",
+      "status": "PASS",
+      "detail": "12/16 standoff points (0.85 m from center) reachable (75%); front (S) accessible",
+      "measured": 0.75,
+      "expected": 0.75
+    },
+    {
+      "category": "Circulation",
+      "check": "L22 maneuvering space",
+      "status": "PASS",
+      "detail": "13/16 standoff points (0.85 m from center) reachable (81%); front (E) accessible",
+      "measured": 0.812,
+      "expected": 0.75
+    },
+    {
+      "category": "Circulation",
+      "check": "S1A maneuvering space",
+      "status": "PASS",
+      "detail": "16/16 standoff points (0.90 m from center) reachable (100%); front (S) accessible",
+      "measured": 1.0,
+      "expected": 0.75
+    },
+    {
+      "category": "Circulation",
+      "check": "S1B maneuvering space",
+      "status": "PASS",
+      "detail": "16/16 standoff points (0.90 m from center) reachable (100%); front (S) accessible",
+      "measured": 1.0,
+      "expected": 0.75
+    },
+    {
+      "category": "Circulation",
+      "check": "S3B maneuvering space",
+      "status": "PASS",
+      "detail": "16/16 standoff points (0.90 m from center) reachable (100%); front (N) accessible",
+      "measured": 1.0,
+      "expected": 0.75
+    },
+    {
+      "category": "Circulation",
+      "check": "S4B maneuvering space",
+      "status": "PASS",
+      "detail": "12/16 standoff points (0.90 m from center) reachable (75%); front (N) accessible",
+      "measured": 0.75,
+      "expected": 0.75
+    },
+    {
+      "category": "Interaction anchors",
+      "check": "Required anchors in model",
+      "status": "PASS",
+      "detail": "15/15 present as empties in VAIC_28_Interaction_Anchors",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Interaction anchors",
+      "check": "Anchor manifest completeness",
+      "status": "PASS",
+      "detail": "15 entries with identifier, object name, room, world position, rotation, station, intended interaction and FrameVR/OpenSim notes",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Interaction anchors",
+      "check": "Anchor positions and targets",
+      "status": "PASS",
+      "detail": "Manifest positions match the model within 1 mm and every target object exists",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Interaction anchors",
+      "check": "Anchors located at their targets",
+      "status": "PASS",
+      "detail": "Every anchor lies within 0.75 m of its target object's bounds (max 0.53 m)",
+      "measured": 0.525,
+      "expected": 0.75
+    },
+    {
+      "category": "Mesh topology (interior)",
+      "check": "Closed manifold solids, outward normals, no degenerate/duplicate/loose geometry",
+      "status": "PASS",
+      "detail": "59/59 unique interior meshes clean (134 objects) (0 intentional open surfaces: ceilings, ground)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Mesh topology (interior)",
+      "check": "Point contacts between shells within one object",
+      "status": "PASS",
+      "detail": "Circular infill corner pieces meet only at the four circle/square tangent points (CSV circle diameter equals infill size); each piece is a closed manifold shell: B02 (12 coincident vertex pairs between 5 separate shells); B03 (12 coincident vertex pairs between 5 separate shells); BC11 (8 coincident vertex pairs between 10 separate shells); L01 (12 coincident vertex pairs between 9 separate shells); L03 (1 coincident vertex pairs between 7 separate shells); L04 (8 coincident vertex pairs between 14 separate shells); L11 (4 coincident vertex pairs between 8 separate shells); L21 (1 coincident vertex pairs between 7 separate shells); L23 (10 coincident vertex pairs between 89 separate shells); L27 (12 coincident vertex pairs between 5 separate shells); L28 (12 coincident vertex pairs between 5 separate shells); L29 (12 coincident vertex pairs between 5 separate shells); LC11 (8 coincident vertex pairs between 10 separate shells); LP1 (12 coincident vertex pairs between 5 separate shells); LP2 (12 coincident vertex pairs between 5 separate shells); LP3 (12 coincident vertex pairs between 5 separate shells); LP4 (12 coincident vertex pairs between 5 separate shells); S2-TRAY-A (12 coincident vertex pairs between 5 separate shells); S2P (12 coincident vertex pairs between 5 separate shells); S3P (12 coincident vertex pairs between 5 separate shells); S4P (12 coincident vertex pairs between 5 separate shells)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Mesh topology (interior)",
+      "check": "Every face has an assigned material",
+      "status": "PASS",
+      "detail": "All faces reference valid material slots",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Mesh topology (interior)",
+      "check": "No unused material slots",
+      "status": "PASS",
+      "detail": "Every material slot on the 59 unique interior meshes is used by at least one face (unused slots are dropped by glTF and miscount OpenSim faces)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Mesh topology (interior)",
+      "check": "UV maps present",
+      "status": "PASS",
+      "detail": "All 59 unique interior meshes carry a UV map",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Mesh topology (interior)",
+      "check": "Navigation mesh (FrameVR __nm requirements)",
+      "status": "PASS",
+      "detail": "NAV-MESH: 549 triangles, 1 connected component(s), faces up, one plain untextured material; ramps included",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Performance",
+      "check": "Static environment triangle count",
+      "status": "PASS",
+      "detail": "21,996 triangles rendered (3,356 shell + 18,640 interior) across 184 objects; 9,092 triangles in 109 unique meshes (linked duplicates)",
+      "measured": 21996,
+      "expected": 100000
+    },
+    {
+      "category": "Performance",
+      "check": "Texture sizes",
+      "status": "PASS",
+      "detail": "33 generated textures, power-of-two, \u22641024 px (\u22642048 only for the media board, whiteboard, exterior identity and material comparison for readability); 10.49 MP total \u2248 40.0 MiB RGBA in memory",
+      "measured": 33,
+      "expected": null
+    },
+    {
+      "category": "Performance",
+      "check": "Materials per object (OpenSim \u2264 8 faces)",
+      "status": "PASS",
+      "detail": "Maximum 4 material slots per object",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Lighting",
+      "check": "Render lights separate from deployable geometry",
+      "status": "PASS",
+      "detail": "38 Blender lights, all in VAIC_Presentation/VAIC_Render_Lights (excluded from exports)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Lighting",
+      "check": "Fixture coverage",
+      "status": "PASS",
+      "detail": "Lecture ceiling 12, lab ceiling 16, garment accent 6, instructor presentation 2, collaboration pendant 1",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "OpenSim modules cover the shell",
+      "status": "PASS",
+      "detail": "All 50 shell objects assigned to one of 9 COLLADA modules (Walls, Floors, Roof, Windows, Door_Frames, Site, Door_D01, Door_D02, Door_D03)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot.glb: file size",
+      "status": "PASS",
+      "detail": "0.18 MB (48 objects, 3,274 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot__nm.glb: file size",
+      "status": "PASS",
+      "detail": "0.01 MB (1 objects, 159 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.glb: file size",
+      "status": "PASS",
+      "detail": "0.00 MB (1 objects, 28 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.glb: file size",
+      "status": "PASS",
+      "detail": "0.00 MB (1 objects, 28 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.glb: file size",
+      "status": "PASS",
+      "detail": "0.00 MB (1 objects, 28 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview.glb: file size",
+      "status": "PASS",
+      "detail": "9.11 MB (203 objects, 21,914 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview__nm.glb: file size",
+      "status": "PASS",
+      "detail": "0.02 MB (1 objects, 549 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls.dae: file size",
+      "status": "PASS",
+      "detail": "0.11 MB (29 objects, 1,364 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls_physics.dae: file size",
+      "status": "PASS",
+      "detail": "0.05 MB (25 objects, 340 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors.dae: file size",
+      "status": "PASS",
+      "detail": "0.01 MB (2 objects, 24 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors_physics.dae: file size",
+      "status": "PASS",
+      "detail": "0.00 MB (2 objects, 24 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof.dae: file size",
+      "status": "PASS",
+      "detail": "0.01 MB (1 objects, 12 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof_physics.dae: file size",
+      "status": "PASS",
+      "detail": "0.00 MB (1 objects, 12 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows.dae: file size",
+      "status": "PASS",
+      "detail": "0.10 MB (8 objects, 1,664 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows_physics.dae: file size",
+      "status": "PASS",
+      "detail": "0.03 MB (4 objects, 552 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames.dae: file size",
+      "status": "PASS",
+      "detail": "0.01 MB (3 objects, 168 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames_physics.dae: file size",
+      "status": "PASS",
+      "detail": "0.01 MB (3 objects, 216 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site.dae: file size",
+      "status": "PASS",
+      "detail": "0.01 MB (4 objects, 40 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site_physics.dae: file size",
+      "status": "PASS",
+      "detail": "0.01 MB (4 objects, 40 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.dae: file size",
+      "status": "PASS",
+      "detail": "0.01 MB (1 objects, 28 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01_physics.dae: file size",
+      "status": "PASS",
+      "detail": "0.00 MB (1 objects, 12 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.dae: file size",
+      "status": "PASS",
+      "detail": "0.01 MB (1 objects, 28 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02_physics.dae: file size",
+      "status": "PASS",
+      "detail": "0.00 MB (1 objects, 12 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.dae: file size",
+      "status": "PASS",
+      "detail": "0.01 MB (1 objects, 28 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03_physics.dae: file size",
+      "status": "PASS",
+      "detail": "0.00 MB (1 objects, 12 triangles); limit 50 MB",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot.glb: FrameVR extent",
+      "status": "PASS",
+      "detail": "Farthest vertex 45.6 m from the spawn origin (limit 500 m radius)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot__nm.glb: FrameVR extent",
+      "status": "PASS",
+      "detail": "Farthest vertex 33.8 m from the spawn origin (limit 500 m radius)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.glb: FrameVR extent",
+      "status": "PASS",
+      "detail": "Farthest vertex 9.1 m from the spawn origin (limit 500 m radius)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.glb: FrameVR extent",
+      "status": "PASS",
+      "detail": "Farthest vertex 17.4 m from the spawn origin (limit 500 m radius)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.glb: FrameVR extent",
+      "status": "PASS",
+      "detail": "Farthest vertex 16.5 m from the spawn origin (limit 500 m radius)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview.glb: FrameVR extent",
+      "status": "PASS",
+      "detail": "Farthest vertex 45.6 m from the spawn origin (limit 500 m radius)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview__nm.glb: FrameVR extent",
+      "status": "PASS",
+      "detail": "Farthest vertex 33.8 m from the spawn origin (limit 500 m radius)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "FrameVR spawn origin",
+      "status": "PASS",
+      "detail": "Exterior spawn (8.0, -8.0) on site grade maps to the GLB origin; apron top at Y(up) 0.000 in the spawn frame; building SW corner at (-8.0, 8.0) Blender XY",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_NavMesh__nm: FrameVR navmesh requirements",
+      "status": "PASS",
+      "detail": "'__nm' in object and file name; one mesh, 159 triangles, 834 m\u00b2 walkable, 1 connected component(s); single plain material (VAIC_NavMesh, no textures)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_NavMesh__nm: FrameVR navmesh requirements",
+      "status": "PASS",
+      "detail": "'__nm' in object and file name; one mesh, 549 triangles, 740 m\u00b2 walkable, 1 connected component(s); single plain material (VAIC_NavMesh, no textures)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls: physics proxies keep doorways open",
+      "status": "PASS",
+      "detail": "25 physics objects (31 convex pieces: one hull per loose part, parts spanning a doorway split into boxes around it); no hull intrudes into a door opening; phantom (no physics): ['ACC-GOLD-S', 'ACC-GOLD-N', 'ACC-GOLD-W', 'ACC-GOLD-E']",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors: physics proxies keep doorways open",
+      "status": "PASS",
+      "detail": "2 physics objects (2 convex pieces: one hull per loose part, parts spanning a doorway split into boxes around it); no hull intrudes into a door opening",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof: physics proxies keep doorways open",
+      "status": "PASS",
+      "detail": "1 physics objects (1 convex pieces: one hull per loose part, parts spanning a doorway split into boxes around it); no hull intrudes into a door opening",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows: physics proxies keep doorways open",
+      "status": "PASS",
+      "detail": "4 physics objects (6 convex pieces: one hull per loose part, parts spanning a doorway split into boxes around it); no hull intrudes into a door opening; phantom (no physics): ['W01', 'W02', 'W03', 'W04']",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames: physics proxies keep doorways open",
+      "status": "PASS",
+      "detail": "3 physics objects (18 convex pieces: one hull per loose part, parts spanning a doorway split into boxes around it); no hull intrudes into a door opening",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site: physics proxies keep doorways open",
+      "status": "PASS",
+      "detail": "4 physics objects (4 convex pieces: one hull per loose part, parts spanning a doorway split into boxes around it); no hull intrudes into a door opening",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01: physics proxies keep doorways open",
+      "status": "PASS",
+      "detail": "1 physics objects (1 convex pieces: one hull per loose part, parts spanning a doorway split into boxes around it); no hull intrudes into a door opening",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02: physics proxies keep doorways open",
+      "status": "PASS",
+      "detail": "1 physics objects (1 convex pieces: one hull per loose part, parts spanning a doorway split into boxes around it); no hull intrudes into a door opening",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03: physics proxies keep doorways open",
+      "status": "PASS",
+      "detail": "1 physics objects (1 convex pieces: one hull per loose part, parts spanning a doorway split into boxes around it); no hull intrudes into a door opening",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls.dae: OpenSim mesh limits",
+      "status": "PASS",
+      "detail": "Max 1 materials per object (limit 8 faces); largest object dimension 24.04 m (limit 256 m)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors.dae: OpenSim mesh limits",
+      "status": "PASS",
+      "detail": "Max 2 materials per object (limit 8 faces); largest object dimension 16.00 m (limit 256 m)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof.dae: OpenSim mesh limits",
+      "status": "PASS",
+      "detail": "Max 3 materials per object (limit 8 faces); largest object dimension 24.00 m (limit 256 m)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows.dae: OpenSim mesh limits",
+      "status": "PASS",
+      "detail": "Max 1 materials per object (limit 8 faces); largest object dimension 2.40 m (limit 256 m)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames.dae: OpenSim mesh limits",
+      "status": "PASS",
+      "detail": "Max 2 materials per object (limit 8 faces); largest object dimension 3.08 m (limit 256 m)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site.dae: OpenSim mesh limits",
+      "status": "PASS",
+      "detail": "Max 2 materials per object (limit 8 faces); largest object dimension 3.50 m (limit 256 m)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.dae: OpenSim mesh limits",
+      "status": "PASS",
+      "detail": "Max 2 materials per object (limit 8 faces); largest object dimension 3.00 m (limit 256 m)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.dae: OpenSim mesh limits",
+      "status": "PASS",
+      "detail": "Max 2 materials per object (limit 8 faces); largest object dimension 3.00 m (limit 256 m)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.dae: OpenSim mesh limits",
+      "status": "PASS",
+      "detail": "Max 2 materials per object (limit 8 faces); largest object dimension 3.00 m (limit 256 m)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot.glb: objects survive reimport",
+      "status": "PASS",
+      "detail": "48/48 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot.glb: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.001 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot.glb: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "3274/3274 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot.glb: materials",
+      "status": "PASS",
+      "detail": "Material slots, names and base colors preserved",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot.glb: orientation (no mirroring/rotation)",
+      "status": "PASS",
+      "detail": "Reimported RAMP-01 still rises 0.200 m toward +Y (north, toward the building): low edge Y 2.00, high edge Y 5.00; all object bounds match, so the layout is not mirrored or rotated",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot.glb: glTF axis convention (Y-up, -Z north)",
+      "status": "PASS",
+      "detail": "glTF 2.0 container; RAMP-01 node bounds in file X -4.250..-1.750, Y(up) 0.000..0.200, Z -5.000..-2.000 = Blender (x, z, -y) after the spawn offset (-8.0, 8.0, 0.2)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot__nm.glb: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot__nm.glb: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.001 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot__nm.glb: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "159/159 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot__nm.glb: materials",
+      "status": "PASS",
+      "detail": "Material slots, names and base colors preserved",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Shell_Pilot__nm.glb: navmesh survives reimport",
+      "status": "PASS",
+      "detail": "One mesh object (VAIC_Shell_NavMesh__nm), 159 triangles, 1 connected component(s), material ['VAIC_NavMesh']",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.glb: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.glb: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.glb: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "28/28 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.glb: materials",
+      "status": "PASS",
+      "detail": "Material slots, names and base colors preserved",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.glb: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.glb: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.glb: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "28/28 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.glb: materials",
+      "status": "PASS",
+      "detail": "Material slots, names and base colors preserved",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.glb: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.glb: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.glb: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "28/28 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.glb: materials",
+      "status": "PASS",
+      "detail": "Material slots, names and base colors preserved",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview.glb: objects survive reimport",
+      "status": "PASS",
+      "detail": "182/182 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview.glb: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.004 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview.glb: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "21914/21914 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview.glb: materials",
+      "status": "PASS",
+      "detail": "Material slots, names and base colors preserved; image textures reimported: 33",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview.glb: orientation (no mirroring/rotation)",
+      "status": "PASS",
+      "detail": "Reimported RAMP-01 still rises 0.200 m toward +Y (north, toward the building): low edge Y 2.00, high edge Y 5.00; all object bounds match, so the layout is not mirrored or rotated",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview.glb: glTF axis convention (Y-up, -Z north)",
+      "status": "PASS",
+      "detail": "glTF 2.0 container; RAMP-01 node bounds in file X -4.250..-1.750, Y(up) 0.000..0.200, Z -5.000..-2.000 = Blender (x, z, -y) after the spawn offset (-8.0, 8.0, 0.2)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview__nm.glb: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview__nm.glb: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.001 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview__nm.glb: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "549/549 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview__nm.glb: materials",
+      "status": "PASS",
+      "detail": "Material slots, names and base colors preserved",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Furnished_Preview__nm.glb: navmesh survives reimport",
+      "status": "PASS",
+      "detail": "One mesh object (VAIC_Furnished_NavMesh__nm), 549 triangles, 1 connected component(s), material ['VAIC_NavMesh']",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "29/29 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.002 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "1364/1364 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls_physics.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "25/25 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls_physics.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.001 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls_physics.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "340/340 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Walls_physics.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "2/2 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "24/24 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors_physics.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "2/2 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors_physics.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors_physics.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "24/24 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Floors_physics.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "12/12 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof_physics.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof_physics.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof_physics.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "12/12 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Roof_physics.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "8/8 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.001 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "1664/1664 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows_physics.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "4/4 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows_physics.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.001 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows_physics.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "552/552 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Windows_physics.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "3/3 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "168/168 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames_physics.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "3/3 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames_physics.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.002 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames_physics.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "216/216 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_Frames_physics.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "4/4 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "40/40 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site.dae: orientation (no mirroring/rotation)",
+      "status": "PASS",
+      "detail": "Reimported RAMP-01 still rises 0.200 m toward +Y (north, toward the building): low edge Y -6.00, high edge Y -3.00; all object bounds match, so the layout is not mirrored or rotated",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site_physics.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "4/4 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site_physics.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site_physics.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "40/40 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Site_physics.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "28/28 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01_physics.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01_physics.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01_physics.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "12/12 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D01_physics.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "28/28 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02_physics.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02_physics.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.001 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02_physics.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "12/12 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D02_physics.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "28/28 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03_physics.dae: objects survive reimport",
+      "status": "PASS",
+      "detail": "1/1 mesh objects matched by name",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03_physics.dae: dimensions and placement",
+      "status": "PASS",
+      "detail": "Every reimported object's world bounds within 1 mm of the export snapshot (max deviation 0.000 mm)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03_physics.dae: geometry (triangle counts)",
+      "status": "PASS",
+      "detail": "12/12 triangles; per-object counts identical",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Export integrity",
+      "check": "VAIC_Door_D03_physics.dae: materials",
+      "status": "PASS",
+      "detail": "Material names and diffuse colors preserved (COLLADA carries Phong diffuse only; roughness/metal lost)",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Not tested",
+      "check": "FrameVR runtime behavior",
+      "status": "NOT TESTED",
+      "detail": "GLB not uploaded; requires authorized FrameVR access (not attempted).",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Not tested",
+      "check": "FrameVR custom navmesh behavior",
+      "status": "NOT TESTED",
+      "detail": "__nm.glb produced per FrameVR documentation; avatar navigation in Frame not verified.",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Not tested",
+      "check": "OpenSim runtime behavior",
+      "status": "NOT TESTED",
+      "detail": "COLLADA not uploaded to an OpenSim region (no authorized grid access).",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Not tested",
+      "check": "OpenSim physics shapes",
+      "status": "NOT TESTED",
+      "detail": "Physics recommendations and box physics files prepared; in-world collision not verified.",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Not tested",
+      "check": "Platform avatar collision",
+      "status": "NOT TESTED",
+      "detail": "Circulation verified only with a geometric avatar probe in Blender.",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Not tested",
+      "check": "Interactive doors and anchors",
+      "status": "NOT TESTED",
+      "detail": "Anchors and door metadata only; no platform scripts exist.",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Not tested",
+      "check": "Platform rendering and lighting",
+      "status": "NOT TESTED",
+      "detail": "Renders are Blender EEVEE presentation images, not platform screenshots.",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Not tested",
+      "check": "Real-device performance",
+      "status": "NOT TESTED",
+      "detail": "Triangle/texture budgets checked in Blender; frame rate on target devices not measured.",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Not tested",
+      "check": "Instructional content, garments and assessment",
+      "status": "NOT TESTED",
+      "detail": "Placeholders only; requires SME and instructional review (out of Phase 2 scope).",
+      "measured": null,
+      "expected": null
+    },
+    {
+      "category": "Not tested",
+      "check": "Building-code compliance",
+      "status": "NOT TESTED",
+      "detail": "Concept model; ramp slope and clearances reported, not a code review.",
+      "measured": null,
+      "expected": null
+    }
+  ]
+}

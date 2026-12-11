@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <asset>
+    <contributor>
+      <author>Blender User</author>
+      <authoring_tool>Blender 4.5.17 LTS commit date:2026-11-23, commit time:15:05, hash:2f5ec98689b8</authoring_tool>
+    </contributor>
+    <created>2026-12-10T19:26:51</created>
+    <modified>2026-12-10T19:26:51</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_effects>
+    <effect id="VAIC_Glass_Door-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.6382832 0.7677687 0.8073459 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.45</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="VAIC_Metal_Black-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.00393594 0.00393594 0.00440085 1</color>
+            </diffuse>
+            <reflectivity>
+              <float sid="specular">0.85</float>
+            </reflectivity>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_images/>
+  <library_materials>
+    <material id="VAIC_Glass_Door-material" name="VAIC_Glass_Door">
+      <instance_effect url="#VAIC_Glass_Door-effect"/>
+    </material>
+    <material id="VAIC_Metal_Black-material" name="VAIC_Metal_Black">
+      <instance_effect url="#VAIC_Metal_Black-effect"/>
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="D02_mesh-mesh" name="D02_mesh">
+      <mesh>
+        <source id="D02_mesh-mesh-positions">
+          <float_array id="D02_mesh-mesh-positions-array" count="48">-0.07499998 -1 -1.5 0.07499998 -1 -1.5 0.07499998 1 -1.5 -0.07499998 1 -1.5 -0.07499998 -1 1.5 0.07499998 -1 1.5 0.07499998 1 1.5 -0.07499998 1 1.5 0.07499998 -0.92 -1.42 0.07499998 0.92 -1.42 0.07499998 0.92 1.42 0.07499998 -0.92 1.42 -0.07499998 0.92 -1.42 -0.07499998 -0.92 -1.42 -0.07499998 -0.92 1.42 -0.07499998 0.92 1.42</float_array>
+          <technique_common>
+            <accessor source="#D02_mesh-mesh-positions-array" count="16" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="D02_mesh-mesh-normals">
+          <float_array id="D02_mesh-mesh-normals-array" count="84">0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 0 -1 0 0 1 0 -1 0 1 0 0 0 1 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#D02_mesh-mesh-normals-array" count="28" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="D02_mesh-mesh-vertices">
+          <input semantic="POSITION" source="#D02_mesh-mesh-positions"/>
+        </vertices>
+        <triangles material="VAIC_Glass_Door-material" count="4">
+          <input semantic="VERTEX" source="#D02_mesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#D02_mesh-mesh-normals" offset="1"/>
+          <p>9 3 11 3 8 3 13 5 15 5 12 5 9 17 10 17 11 17 13 19 14 19 15 19</p>
+        </triangles>
+        <triangles material="VAIC_Metal_Black-material" count="24">
+          <input semantic="VERTEX" source="#D02_mesh-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#D02_mesh-mesh-normals" offset="1"/>
+          <p>3 0 1 0 0 0 5 1 7 1 4 1 1 2 4 2 0 2 3 4 6 4 2 4 2 6 8 6 1 6 6 7 9 7 2 7 5 8 10 8 6 8 1 9 11 9 5 9 0 10 12 10 3 10 4 11 13 11 0 11 7 12 14 12 4 12 3 13 15 13 7 13 3 14 2 14 1 14 5 15 6 15 7 15 1 16 5 16 4 16 3 18 7 18 6 18 2 20 9 20 8 20 6 21 10 21 9 21 5 22 11 22 10 22 1 23 8 23 11 23 0 24 13 24 12 24 4 25 14 25 13 25 7 26 15 26 14 26 3 27 12 27 15 27</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="VAIC_Furnished" name="VAIC_Furnished">
+      <node id="D02" name="D02" type="NODE">
+        <matrix sid="transform">1 0 0 10 0 1 0 8 0 0 1 1.5 0 0 0 1</matrix>
+        <instance_geometry url="#D02_mesh-mesh" name="D02">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="VAIC_Glass_Door-material" target="#VAIC_Glass_Door-material"/>
+              <instance_material symbol="VAIC_Metal_Black-material" target="#VAIC_Metal_Black-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#VAIC_Furnished"/>
+  </scene>
+</COLLADA>

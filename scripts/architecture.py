@@ -15,9 +15,13 @@ import vaic_utils as vu
 EXTERIOR_TOL = 1e-6
 
 
+DEFAULT_OPTIONS = {"ceiling_mode": "planes", "ramps": []}
+
+
 class ShellBuilder:
-    def __init__(self, env: dict, rows: list, change_log: list):
+    def __init__(self, env: dict, rows: list, change_log: list, options: dict | None = None):
         self.env = env
+        self.options = {**DEFAULT_OPTIONS, **(options or {})}
         self.b = env["building"]
         self.o = env["openings"]
         self.rows = rows
@@ -57,11 +61,11 @@ class ShellBuilder:
         self.objects[object_id] = obj
         return obj
 
-    def add_change(self, object_id, change_type, field, original, revised, source, reason):
+    def add_change(self, object_id, change_type, field, original, revised, source, reason, phase="1"):
         self.changes.append({
             "object_id": object_id, "change_type": change_type, "field": field,
             "original_value": original, "revised_value": revised,
-            "source": source, "reason": reason,
+            "source": source, "reason": reason, "phase": phase,
         })
 
     def touches_exterior(self, mn, mx) -> bool:
@@ -91,6 +95,7 @@ class ShellBuilder:
         self.build_door_frames()
         self.build_ceilings()
         self.build_site()
+        self.build_ramps()
         self.build_accents()
         self.build_context()
         return self.objects
@@ -333,18 +338,47 @@ class ShellBuilder:
         T, H, px = b["wall_thickness"], b["ceiling_height"], b["partition_center_x"]
         L, D = b["length_x"], b["depth_y"]
         extents = {"Lecture": (T, px - T / 2), "Lab": (px + T / 2, L - T)}
+        planes = self.options["ceiling_mode"] == "planes"
         for room, info in b["rooms"].items():
             x0, x1 = extents[room]
             y0, y1 = T, D - T
             verts = [(x0, y0, H), (x0, y1, H), (x1, y1, H), (x1, y0, H)]
             oid = info["ceiling_id"]
-            obj = vu.mesh_object(oid, verts, [(0, 1, 2, 3)], self.collection("ceiling"), recalc_normals=False)
-            self.register(obj, oid, "ceiling", room, "Supplemental (blueprint datum)",
-                          f"{info['label']} ceiling finish plane", open_surface=True)
+            if planes:
+                obj = vu.mesh_object(oid, verts, [(0, 1, 2, 3)], self.collection("ceiling"), recalc_normals=False)
+                self.register(obj, oid, "ceiling", room, "Supplemental (blueprint datum)",
+                              f"{info['label']} ceiling finish plane", open_surface=True)
             self.add_change(oid, "ADDED_ELEMENT", "geometry", "not scheduled",
                             f"plane X {vu.fmt_range(x0, x1)}, Y {vu.fmt_range(y0, y1)}, Z {vu.fmt(H)} (faces down)",
                             "Blueprint A02 vertical datums",
                             "Ceiling underside Z=4.50 per blueprint; coincides with the R01 roof slab underside.")
+            if not planes:
+                self.add_change(oid, "CEILING_COPLANAR_FIX", "geometry",
+                                f"plane at Z {vu.fmt(H)} coplanar with R01 underside", "removed",
+                                "Phase 1 validation WARNING (ceiling coplanar with roof)",
+                                "Redundant plane removed to eliminate z-fighting on export; the R01 underside "
+                                "(VAIC_Ceiling_White) is the finished ceiling at Z 4.50 and hides with the roof.",
+                                phase="2")
+
+    # ------------------------------------------------------------------ ramps
+    def build_ramps(self):
+        for rp in self.options["ramps"]:
+            x0, x1 = rp["x_range"]
+            yh, yl, zh, zl = rp["y_high"], rp["y_low"], rp["z_high"], rp["z_low"]
+            verts = [(x0, yh, zh), (x0, yh, zl), (x0, yl, zl), (x1, yh, zh), (x1, yh, zl), (x1, yl, zl)]
+            faces = [(0, 1, 2), (3, 5, 4), (0, 3, 4, 1), (1, 4, 5, 2), (0, 2, 5, 3)]
+            oid = rp["object_id"]
+            obj = vu.mesh_object(oid, verts, faces, self.collection("site"))
+            run, rise = abs(yh - yl), abs(zh - zl)
+            self.register(obj, oid, "site", "Exterior", "Phase 2 refinement (config/phase2.json)", rp["label"],
+                          serves=rp["serves"], ramp=True, ramp_rise=rise, ramp_run=run, ramp_width=x1 - x0)
+            self.boxes[oid] = (vu.bounds(verts)[0], vu.bounds(verts)[1], "site")
+            self.add_change(oid, "ADDED_ELEMENT", "geometry", "not scheduled",
+                            f"wedge X {vu.fmt_range(x0, x1)}, Y {vu.fmt_range(yl, yh)}, Z {vu.fmt(zl)} to {vu.fmt(zh)} "
+                            f"(rise {vu.fmt(rise)} m over run {vu.fmt(run)} m, 1:{run / rise:.0f})",
+                            "Phase 2 brief (ramps at main entrance and emergency exit)",
+                            f"Step-free connection from site grade (Z {vu.fmt(zl)}) to {rp['serves']} (Z {vu.fmt(zh)}).",
+                            phase="2")
 
     # ------------------------------------------------------------------- site
     def build_site(self):
@@ -395,7 +429,7 @@ class ShellBuilder:
                       "Neutral ground plane (not part of the shell export)", open_surface=True)
 
 
-def build_shell(env: dict, rows: list, change_log: list) -> ShellBuilder:
-    builder = ShellBuilder(env, rows, change_log)
+def build_shell(env: dict, rows: list, change_log: list, options: dict | None = None) -> ShellBuilder:
+    builder = ShellBuilder(env, rows, change_log, options)
     builder.build()
     return builder

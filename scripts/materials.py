@@ -47,6 +47,9 @@ def build_materials(cfg: dict) -> dict:
         mat.diffuse_color = (*linear, 0.35 if spec.get("glass") else 1.0)
         mat.roughness = float(spec.get("roughness", 0.5))
         mat.metallic = float(spec.get("metallic", 0.0))
+        if spec.get("emission_strength"):
+            _set_input(bsdf, "Emission Color", (*linear, 1.0))
+            _set_input(bsdf, "Emission Strength", float(spec["emission_strength"]))
         if spec.get("glass"):
             _set_attr(mat, "use_raytrace_refraction", True)
             _set_attr(mat, "thickness_mode", "SLAB")

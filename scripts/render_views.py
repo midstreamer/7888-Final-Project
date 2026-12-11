@@ -114,7 +114,7 @@ def plan_annotations(view, mat_cfg):
         return
     ink_name = mat_cfg["plan_poche_material"]
     ink = bpy.data.materials[ink_name]
-    z = 0.02
+    z = view.get("annotation_z", 0.02)
     for i, note in enumerate(view["annotations"]):
         curve = bpy.data.curves.new(f"_annot_{i}", "FONT")
         curve.body = note["text"]
@@ -146,18 +146,22 @@ def plan_annotations(view, mat_cfg):
                 bpy.data.meshes.remove(data)
 
 
-def _hide_collections(env, keys, hidden):
+def _hide_collections(collections, keys, hidden):
     for key in keys:
-        coll = bpy.data.collections.get(env["collections"][key])
+        coll = bpy.data.collections.get(collections[key])
         if coll is not None:
             coll.hide_render = hidden
 
 
-def render_all(env: dict, only=None) -> dict:
+def render_all(env: dict, only=None, views=None, renders_rel=None, collections=None) -> dict:
+    """Render ``views`` (default: Phase 1 cameras) into ``renders_rel`` (default: Phase 1 renders dir)."""
     scene = bpy.context.scene
     rcfg = env["render"]
     mat_cfg = vu.load_json(env["paths"]["materials"])
-    renders_dir = vu.project_path(env["paths"]["renders_dir"])
+    views = env["cameras"] if views is None else views
+    renders_rel = renders_rel or env["paths"]["renders_dir"]
+    collections = collections or env["collections"]
+    renders_dir = vu.project_path(renders_rel)
     renders_dir.mkdir(parents=True, exist_ok=True)
 
     engine, samples = configure_engine(scene, rcfg, rcfg["engine"])
@@ -171,7 +175,8 @@ def render_all(env: dict, only=None) -> dict:
     sun = bpy.data.objects[lighting.SUN_NAME]
     manifest = {"engine": engine, "samples": samples, "blender": bpy.app.version_string, "views": []}
 
-    for view_json in env["cameras"]:
+    base_exposure = scene.view_settings.exposure
+    for view_json in views:
         if only and view_json["output"] not in only:
             continue
         cam = cameras.ensure_camera(env, view_json)
@@ -179,7 +184,8 @@ def render_all(env: dict, only=None) -> dict:
         res = view_json.get("resolution", rcfg["perspective_resolution"])
         scene.render.resolution_x, scene.render.resolution_y = res
         lighting.set_sun_rotation(sun, view_json.get("sun_rotation_deg", env["lighting"]["sun_rotation_deg"]))
-        _hide_collections(env, view_json["hide_collections"], True)
+        scene.view_settings.exposure = view_json.get("exposure", base_exposure)
+        _hide_collections(collections, view_json["hide_collections"], True)
         set_door_state(view_json["doors"])
 
         cut = view_json.get("section_cut_height")
@@ -200,16 +206,17 @@ def render_all(env: dict, only=None) -> dict:
         print(f"[VAIC] rendered {out_path.name} in {elapsed:.1f}s")
 
         cam.data.clip_start = original_clip
-        _hide_collections(env, view_json["hide_collections"], False)
+        scene.view_settings.exposure = base_exposure
+        _hide_collections(collections, view_json["hide_collections"], False)
         set_door_state("closed")
 
         manifest["views"].append({
-            "file": f"{env['paths']['renders_dir']}/{view_json['output']}",
+            "file": f"{renders_rel}/{view_json['output']}",
             "title": view_json["title"],
             "camera": view_json["name"],
             "projection": view_json["type"],
-            "resolution": list(res),
-            "hidden_collections": [env["collections"][k] for k in view_json["hide_collections"]],
+            "resolution": [int(r * scene.render.resolution_percentage / 100) for r in res],
+            "hidden_collections": [collections[k] for k in view_json["hide_collections"]],
             "doors": view_json["doors"],
             "section_cut_height": cut,
             "seconds": round(elapsed, 1),

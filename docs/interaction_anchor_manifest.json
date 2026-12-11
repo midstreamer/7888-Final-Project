@@ -1,0 +1,384 @@
+{
+  "project": "Virtual Apparel Innovation Center",
+  "phase": "Development Phase 2",
+  "coordinate_system": "Blender world, meters; origin at the SW exterior building corner, +X east, +Y north, +Z up",
+  "rotation_convention": "rotation_euler_deg is XYZ Euler; the anchor arrow (empty local +Z) points along 'facing'",
+  "runtime_status": "NOT TESTED - anchors are placement metadata only",
+  "anchors": [
+    {
+      "identifier": "INT_D01_Main_Entrance",
+      "object_name": "INT_D01_Main_Entrance",
+      "target_object": "D01",
+      "room": "Exterior/Lecture",
+      "station": "ENTRY",
+      "world_position": [
+        5.0,
+        -0.475,
+        1.2
+      ],
+      "rotation_euler_deg": [
+        -90.0,
+        0.0,
+        180.0
+      ],
+      "facing": "S",
+      "facing_yaw_deg": 180.0,
+      "intended_interaction": "Door open/close trigger for sliding panel D01 (slide +2.2 m X)",
+      "platform_notes": {
+        "framevr": "Separate door GLB; animate or toggle visibility via Frame object controls",
+        "opensim": "Scripted prim on D01 panel; touch_start -> llSetPos along +X 2.2 m"
+      },
+      "runtime_status": "NOT TESTED - no runtime behavior implemented"
+    },
+    {
+      "identifier": "INT_D02_Laboratory_Entrance",
+      "object_name": "INT_D02_Laboratory_Entrance",
+      "target_object": "D02",
+      "room": "Lecture/Lab",
+      "station": "CONNECTOR",
+      "world_position": [
+        9.4,
+        8.0,
+        1.2
+      ],
+      "rotation_euler_deg": [
+        -90.0,
+        0.0,
+        90.0
+      ],
+      "facing": "W",
+      "facing_yaw_deg": 90.0,
+      "intended_interaction": "Door open/close trigger for sliding panel D02 (slide +2.2 m Y)",
+      "platform_notes": {
+        "framevr": "Separate door GLB; toggle via Frame object controls",
+        "opensim": "Scripted prim; slide +2.2 m Y"
+      },
+      "runtime_status": "NOT TESTED - no runtime behavior implemented"
+    },
+    {
+      "identifier": "INT_D03_Emergency_Exit",
+      "object_name": "INT_D03_Emergency_Exit",
+      "target_object": "D03",
+      "room": "Lab",
+      "station": "EXIT",
+      "world_position": [
+        21.0,
+        0.725,
+        1.2
+      ],
+      "rotation_euler_deg": [
+        -90.0,
+        0.0,
+        0.0
+      ],
+      "facing": "N",
+      "facing_yaw_deg": 0.0,
+      "intended_interaction": "Door open/close trigger for sliding panel D03 (slide -2.2 m X); exit route",
+      "platform_notes": {
+        "framevr": "Separate door GLB; keep open by default if Frame cannot script doors",
+        "opensim": "Scripted prim; slide -2.2 m X; consider phantom-when-open"
+      },
+      "runtime_status": "NOT TESTED - no runtime behavior implemented"
+    },
+    {
+      "identifier": "INT_L01_Media_Board",
+      "object_name": "INT_L01_Media_Board",
+      "target_object": "L01_Media_Board_Screen",
+      "room": "Lecture",
+      "station": "LECTURE",
+      "world_position": [
+        5.0,
+        14.18,
+        2.35
+      ],
+      "rotation_euler_deg": [
+        -90.0,
+        0.0,
+        180.0
+      ],
+      "facing": "S",
+      "facing_yaw_deg": 180.0,
+      "intended_interaction": "Main instructional media surface (16:9, 4.80 x 2.70 m)",
+      "platform_notes": {
+        "framevr": "Place a Frame screen-share/video/web asset at this anchor, same size and facing",
+        "opensim": "Shared media (llSetPrimMediaParams) on the screen face"
+      },
+      "runtime_status": "NOT TESTED - no runtime behavior implemented"
+    },
+    {
+      "identifier": "INT_S01_Garment_A",
+      "object_name": "INT_S01_Garment_A",
+      "target_object": "S1A",
+      "room": "Lab",
+      "station": "S1",
+      "world_position": [
+        12.4,
+        13.6,
+        1.375
+      ],
+      "rotation_euler_deg": [
+        -90.0,
+        0.0,
+        180.0
+      ],
+      "facing": "S",
+      "facing_yaw_deg": 180.0,
+      "intended_interaction": "Garment A view / reveal (G02 placeholder)",
+      "platform_notes": {
+        "framevr": "3D model or image asset placement",
+        "opensim": "Touch-to-reveal scripted prim"
+      },
+      "runtime_status": "NOT TESTED - no runtime behavior implemented"
+    },
+    {
+      "identifier": "INT_S01_Garment_B",
+      "object_name": "INT_S01_Garment_B",
+      "target_object": "S1B",
+      "room": "Lab",
+      "station": "S1",
+      "world_position": [
+        14.45,
+        13.6,
+        1.375
+      ],
+      "rotation_euler_deg": [
+        -90.0,
+        0.0,
+        180.0
+      ],
+      "facing": "S",
+      "facing_yaw_deg": 180.0,
+      "intended_interaction": "Garment B view / reveal (G03 placeholder)",
+      "platform_notes": {
+        "framevr": "3D model or image asset placement",
+        "opensim": "Touch-to-reveal scripted prim"
+      },
+      "runtime_status": "NOT TESTED - no runtime behavior implemented"
+    },
+    {
+      "identifier": "INT_S01_Feedback",
+      "object_name": "INT_S01_Feedback",
+      "target_object": "S1-CTRL",
+      "room": "Lab",
+      "station": "S1",
+      "world_position": [
+        12.5,
+        14.85,
+        1.02
+      ],
+      "rotation_euler_deg": [
+        -90.0,
+        0.0,
+        180.0
+      ],
+      "facing": "S",
+      "facing_yaw_deg": 180.0,
+      "intended_interaction": "Feedback control placeholder",
+      "platform_notes": {
+        "framevr": "Clickable image/link asset",
+        "opensim": "touch_start -> feedback dialog (llDialog)"
+      },
+      "runtime_status": "NOT TESTED - no runtime behavior implemented"
+    },
+    {
+      "identifier": "INT_S02_Material_A",
+      "object_name": "INT_S02_Material_A",
+      "target_object": "S2-CTRL-A",
+      "room": "Lab",
+      "station": "S2",
+      "world_position": [
+        18.95,
+        13.22,
+        1.02
+      ],
+      "rotation_euler_deg": [
+        -90.0,
+        0.0,
+        180.0
+      ],
+      "facing": "S",
+      "facing_yaw_deg": 180.0,
+      "intended_interaction": "Material A selection control (data pending SME)",
+      "platform_notes": {
+        "framevr": "Clickable asset revealing specification card",
+        "opensim": "touch_start -> show card texture"
+      },
+      "runtime_status": "NOT TESTED - no runtime behavior implemented"
+    },
+    {
+      "identifier": "INT_S02_Material_B",
+      "object_name": "INT_S02_Material_B",
+      "target_object": "S2-CTRL-B",
+      "room": "Lab",
+      "station": "S2",
+      "world_position": [
+        20.0,
+        13.22,
+        1.02
+      ],
+      "rotation_euler_deg": [
+        -90.0,
+        0.0,
+        180.0
+      ],
+      "facing": "S",
+      "facing_yaw_deg": 180.0,
+      "intended_interaction": "Material B selection control (data pending SME)",
+      "platform_notes": {
+        "framevr": "Clickable asset revealing specification card",
+        "opensim": "touch_start -> show card texture"
+      },
+      "runtime_status": "NOT TESTED - no runtime behavior implemented"
+    },
+    {
+      "identifier": "INT_S02_Material_C",
+      "object_name": "INT_S02_Material_C",
+      "target_object": "S2-CTRL-C",
+      "room": "Lab",
+      "station": "S2",
+      "world_position": [
+        21.05,
+        13.22,
+        1.02
+      ],
+      "rotation_euler_deg": [
+        -90.0,
+        0.0,
+        180.0
+      ],
+      "facing": "S",
+      "facing_yaw_deg": 180.0,
+      "intended_interaction": "Material C selection control (data pending SME)",
+      "platform_notes": {
+        "framevr": "Clickable asset revealing specification card",
+        "opensim": "touch_start -> show card texture"
+      },
+      "runtime_status": "NOT TESTED - no runtime behavior implemented"
+    },
+    {
+      "identifier": "INT_S03_Construction_Detail",
+      "object_name": "INT_S03_Construction_Detail",
+      "target_object": "S3P",
+      "room": "Lab",
+      "station": "S3",
+      "world_position": [
+        12.6,
+        0.325,
+        1.65
+      ],
+      "rotation_euler_deg": [
+        -90.0,
+        0.0,
+        0.0
+      ],
+      "facing": "N",
+      "facing_yaw_deg": 0.0,
+      "intended_interaction": "Enlarged construction detail images (seams, closures, pockets, hems)",
+      "platform_notes": {
+        "framevr": "Image assets placed over the four tiles",
+        "opensim": "Texture-swap or media on S3P face"
+      },
+      "runtime_status": "NOT TESTED - no runtime behavior implemented"
+    },
+    {
+      "identifier": "INT_S03_Feedback",
+      "object_name": "INT_S03_Feedback",
+      "target_object": "S3-CTRL",
+      "room": "Lab",
+      "station": "S3",
+      "world_position": [
+        14.6,
+        3.85,
+        1.02
+      ],
+      "rotation_euler_deg": [
+        -90.0,
+        0.0,
+        0.0
+      ],
+      "facing": "N",
+      "facing_yaw_deg": 0.0,
+      "intended_interaction": "Feedback control placeholder",
+      "platform_notes": {
+        "framevr": "Clickable image/link asset",
+        "opensim": "touch_start -> feedback dialog"
+      },
+      "runtime_status": "NOT TESTED - no runtime behavior implemented"
+    },
+    {
+      "identifier": "INT_S04_Assessment",
+      "object_name": "INT_S04_Assessment",
+      "target_object": "S4-CTRL",
+      "room": "Lab",
+      "station": "S4",
+      "world_position": [
+        19.45,
+        4.05,
+        1.02
+      ],
+      "rotation_euler_deg": [
+        -90.0,
+        0.0,
+        0.0
+      ],
+      "facing": "N",
+      "facing_yaw_deg": 0.0,
+      "intended_interaction": "Independent assessment entry; withholds expert answers until submission",
+      "platform_notes": {
+        "framevr": "Link asset to external assessment form",
+        "opensim": "touch_start -> llLoadURL to assessment"
+      },
+      "runtime_status": "NOT TESTED - no runtime behavior implemented"
+    },
+    {
+      "identifier": "INT_B02_Collaboration_Whiteboard",
+      "object_name": "INT_B02_Collaboration_Whiteboard",
+      "target_object": "B02",
+      "room": "Lab",
+      "station": "COLLAB",
+      "world_position": [
+        23.675,
+        8.0,
+        1.65
+      ],
+      "rotation_euler_deg": [
+        -90.0,
+        0.0,
+        90.0
+      ],
+      "facing": "W",
+      "facing_yaw_deg": 90.0,
+      "intended_interaction": "Collaborative whiteboard (five headings)",
+      "platform_notes": {
+        "framevr": "Frame whiteboard/sticky-note asset at this anchor",
+        "opensim": "Shared media whiteboard or notecard giver"
+      },
+      "runtime_status": "NOT TESTED - no runtime behavior implemented"
+    },
+    {
+      "identifier": "INT_B03_Submission",
+      "object_name": "INT_B03_Submission",
+      "target_object": "B03",
+      "room": "Lab",
+      "station": "COLLAB",
+      "world_position": [
+        23.675,
+        4.8,
+        1.65
+      ],
+      "rotation_euler_deg": [
+        -90.0,
+        0.0,
+        90.0
+      ],
+      "facing": "W",
+      "facing_yaw_deg": 90.0,
+      "intended_interaction": "Assessment submission board",
+      "platform_notes": {
+        "framevr": "Link asset to submission form",
+        "opensim": "touch_start -> llLoadURL to submission form"
+      },
+      "runtime_status": "NOT TESTED - no runtime behavior implemented"
+    }
+  ]
+}

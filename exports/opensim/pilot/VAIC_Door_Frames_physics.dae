@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <asset>
+    <contributor>
+      <author>Blender User</author>
+      <authoring_tool>Blender 4.5.17 LTS commit date:2026-11-23, commit time:15:05, hash:2f5ec98689b8</authoring_tool>
+    </contributor>
+    <created>2026-12-10T19:26:51</created>
+    <modified>2026-12-10T19:26:51</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_effects/>
+  <library_images/>
+  <library_geometries>
+    <geometry id="D01-FRAME_PHYS-mesh" name="D01-FRAME_PHYS">
+      <mesh>
+        <source id="D01-FRAME_PHYS-mesh-positions">
+          <float_array id="D01-FRAME_PHYS-mesh-positions-array" count="144">3.92 -0.02999997 0 3.92 -0.02999997 3.08 3.92 0 0 3.92 0 3.08 4 -0.02999997 0 4 -0.02999997 3.08 4 0 0 4 0 3.08 6 -0.02999997 0 6 -0.02999997 3.08 6 0 0 6 0 3.08 6.08 -0.02999997 0 6.08 -0.02999997 3.08 6.08 0 0 6.08 0 3.08 4 -0.02999997 3 4 -0.02999997 3.08 4 0 3 4 0 3.08 6 -0.02999997 3 6 -0.02999997 3.08 6 0 3 6 0 3.08 3.92 0.25 0 3.92 0.25 3.08 3.92 0.28 0 3.92 0.28 3.08 4 0.25 0 4 0.25 3.08 4 0.28 0 4 0.28 3.08 6 0.25 0 6 0.25 3.08 6 0.28 0 6 0.28 3.08 6.08 0.25 0 6.08 0.25 3.08 6.08 0.28 0 6.08 0.28 3.08 4 0.25 3 4 0.25 3.08 4 0.28 3 4 0.28 3.08 6 0.25 3 6 0.25 3.08 6 0.28 3 6 0.28 3.08</float_array>
+          <technique_common>
+            <accessor source="#D01-FRAME_PHYS-mesh-positions-array" count="48" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="D01-FRAME_PHYS-mesh-normals">
+          <float_array id="D01-FRAME_PHYS-mesh-normals-array" count="216">-1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#D01-FRAME_PHYS-mesh-normals-array" count="72" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="D01-FRAME_PHYS-mesh-vertices">
+          <input semantic="POSITION" source="#D01-FRAME_PHYS-mesh-positions"/>
+        </vertices>
+        <triangles count="72">
+          <input semantic="VERTEX" source="#D01-FRAME_PHYS-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#D01-FRAME_PHYS-mesh-normals" offset="1"/>
+          <p>1 0 2 0 0 0 3 1 6 1 2 1 7 2 4 2 6 2 5 3 0 3 4 3 6 4 0 4 2 4 3 5 5 5 7 5 9 6 10 6 8 6 11 7 14 7 10 7 15 8 12 8 14 8 13 9 8 9 12 9 14 10 8 10 10 10 11 11 13 11 15 11 17 12 18 12 16 12 19 13 22 13 18 13 23 14 20 14 22 14 21 15 16 15 20 15 22 16 16 16 18 16 19 17 21 17 23 17 25 18 26 18 24 18 27 19 30 19 26 19 31 20 28 20 30 20 29 21 24 21 28 21 30 22 24 22 26 22 27 23 29 23 31 23 33 24 34 24 32 24 35 25 38 25 34 25 39 26 36 26 38 26 37 27 32 27 36 27 38 28 32 28 34 28 35 29 37 29 39 29 41 30 42 30 40 30 43 31 46 31 42 31 47 32 44 32 46 32 45 33 40 33 44 33 46 34 40 34 42 34 43 35 45 35 47 35 1 36 3 36 2 36 3 37 7 37 6 37 7 38 5 38 4 38 5 39 1 39 0 39 6 40 4 40 0 40 3 41 1 41 5 41 9 42 11 42 10 42 11 43 15 43 14 43 15 44 13 44 12 44 13 45 9 45 8 45 14 46 12 46 8 46 11 47 9 47 13 47 17 48 19 48 18 48 19 49 23 49 22 49 23 50 21 50 20 50 21 51 17 51 16 51 22 52 20 52 16 52 19 53 17 53 21 53 25 54 27 54 26 54 27 55 31 55 30 55 31 56 29 56 28 56 29 57 25 57 24 57 30 58 28 58 24 58 27 59 25 59 29 59 33 60 35 60 34 60 35 61 39 61 38 61 39 62 37 62 36 62 37 63 33 63 32 63 38 64 36 64 32 64 35 65 33 65 37 65 41 66 43 66 42 66 43 67 47 67 46 67 47 68 45 68 44 68 45 69 41 69 40 69 46 70 44 70 40 70 43 71 41 71 45 71</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="D02-FRAME_PHYS-mesh" name="D02-FRAME_PHYS">
+      <mesh>
+        <source id="D02-FRAME_PHYS-mesh-positions">
+          <float_array id="D02-FRAME_PHYS-mesh-positions-array" count="144">9.845002 6.92 0 9.845002 6.92 3.08 9.845002 7 0 9.845002 7 3.08 9.875 6.92 0 9.875 6.92 3.08 9.875 7 0 9.875 7 3.08 9.845002 9 0 9.845002 9 3.08 9.845002 9.08 0 9.845002 9.08 3.08 9.875 9 0 9.875 9 3.08 9.875 9.08 0 9.875 9.08 3.08 9.845002 7 3 9.845002 7 3.08 9.845002 9 3 9.845002 9 3.08 9.875 7 3 9.875 7 3.08 9.875 9 3 9.875 9 3.08 10.125 6.92 0 10.125 6.92 3.08 10.125 7 0 10.125 7 3.08 10.155 6.92 0 10.155 6.92 3.08 10.155 7 0 10.155 7 3.08 10.125 9 0 10.125 9 3.08 10.125 9.08 0 10.125 9.08 3.08 10.155 9 0 10.155 9 3.08 10.155 9.08 0 10.155 9.08 3.08 10.125 7 3 10.125 7 3.08 10.125 9 3 10.125 9 3.08 10.155 7 3 10.155 7 3.08 10.155 9 3 10.155 9 3.08</float_array>
+          <technique_common>
+            <accessor source="#D02-FRAME_PHYS-mesh-positions-array" count="48" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="D02-FRAME_PHYS-mesh-normals">
+          <float_array id="D02-FRAME_PHYS-mesh-normals-array" count="216">-1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#D02-FRAME_PHYS-mesh-normals-array" count="72" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="D02-FRAME_PHYS-mesh-vertices">
+          <input semantic="POSITION" source="#D02-FRAME_PHYS-mesh-positions"/>
+        </vertices>
+        <triangles count="72">
+          <input semantic="VERTEX" source="#D02-FRAME_PHYS-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#D02-FRAME_PHYS-mesh-normals" offset="1"/>
+          <p>1 0 2 0 0 0 3 1 6 1 2 1 7 2 4 2 6 2 5 3 0 3 4 3 6 4 0 4 2 4 3 5 5 5 7 5 9 6 10 6 8 6 11 7 14 7 10 7 15 8 12 8 14 8 13 9 8 9 12 9 14 10 8 10 10 10 11 11 13 11 15 11 17 12 18 12 16 12 19 13 22 13 18 13 23 14 20 14 22 14 21 15 16 15 20 15 22 16 16 16 18 16 19 17 21 17 23 17 25 18 26 18 24 18 27 19 30 19 26 19 31 20 28 20 30 20 29 21 24 21 28 21 30 22 24 22 26 22 27 23 29 23 31 23 33 24 34 24 32 24 35 25 38 25 34 25 39 26 36 26 38 26 37 27 32 27 36 27 38 28 32 28 34 28 35 29 37 29 39 29 41 30 42 30 40 30 43 31 46 31 42 31 47 32 44 32 46 32 45 33 40 33 44 33 46 34 40 34 42 34 43 35 45 35 47 35 1 36 3 36 2 36 3 37 7 37 6 37 7 38 5 38 4 38 5 39 1 39 0 39 6 40 4 40 0 40 3 41 1 41 5 41 9 42 11 42 10 42 11 43 15 43 14 43 15 44 13 44 12 44 13 45 9 45 8 45 14 46 12 46 8 46 11 47 9 47 13 47 17 48 19 48 18 48 19 49 23 49 22 49 23 50 21 50 20 50 21 51 17 51 16 51 22 52 20 52 16 52 19 53 17 53 21 53 25 54 27 54 26 54 27 55 31 55 30 55 31 56 29 56 28 56 29 57 25 57 24 57 30 58 28 58 24 58 27 59 25 59 29 59 33 60 35 60 34 60 35 61 39 61 38 61 39 62 37 62 36 62 37 63 33 63 32 63 38 64 36 64 32 64 35 65 33 65 37 65 41 66 43 66 42 66 43 67 47 67 46 67 47 68 45 68 44 68 45 69 41 69 40 69 46 70 44 70 40 70 43 71 41 71 45 71</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="D03-FRAME_PHYS-mesh" name="D03-FRAME_PHYS">
+      <mesh>
+        <source id="D03-FRAME_PHYS-mesh-positions">
+          <float_array id="D03-FRAME_PHYS-mesh-positions-array" count="144">19.92 -0.02999997 0 19.92 -0.02999997 3.08 19.92 0 0 19.92 0 3.08 20 -0.02999997 0 20 -0.02999997 3.08 20 0 0 20 0 3.08 22 -0.02999997 0 22 -0.02999997 3.08 22 0 0 22 0 3.08 22.08 -0.02999997 0 22.08 -0.02999997 3.08 22.08 0 0 22.08 0 3.08 20 -0.02999997 3 20 -0.02999997 3.08 20 0 3 20 0 3.08 22 -0.02999997 3 22 -0.02999997 3.08 22 0 3 22 0 3.08 19.92 0.25 0 19.92 0.25 3.08 19.92 0.28 0 19.92 0.28 3.08 20 0.25 0 20 0.25 3.08 20 0.28 0 20 0.28 3.08 22 0.25 0 22 0.25 3.08 22 0.28 0 22 0.28 3.08 22.08 0.25 0 22.08 0.25 3.08 22.08 0.28 0 22.08 0.28 3.08 20 0.25 3 20 0.25 3.08 20 0.28 3 20 0.28 3.08 22 0.25 3 22 0.25 3.08 22 0.28 3 22 0.28 3.08</float_array>
+          <technique_common>
+            <accessor source="#D03-FRAME_PHYS-mesh-positions-array" count="48" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="D03-FRAME_PHYS-mesh-normals">
+          <float_array id="D03-FRAME_PHYS-mesh-normals-array" count="216">-1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1 -1 0 0 0 1 0 1 0 0 0 -1 0 0 0 -1 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#D03-FRAME_PHYS-mesh-normals-array" count="72" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="D03-FRAME_PHYS-mesh-vertices">
+          <input semantic="POSITION" source="#D03-FRAME_PHYS-mesh-positions"/>
+        </vertices>
+        <triangles count="72">
+          <input semantic="VERTEX" source="#D03-FRAME_PHYS-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#D03-FRAME_PHYS-mesh-normals" offset="1"/>
+          <p>1 0 2 0 0 0 3 1 6 1 2 1 7 2 4 2 6 2 5 3 0 3 4 3 6 4 0 4 2 4 3 5 5 5 7 5 9 6 10 6 8 6 11 7 14 7 10 7 15 8 12 8 14 8 13 9 8 9 12 9 14 10 8 10 10 10 11 11 13 11 15 11 17 12 18 12 16 12 19 13 22 13 18 13 23 14 20 14 22 14 21 15 16 15 20 15 22 16 16 16 18 16 19 17 21 17 23 17 25 18 26 18 24 18 27 19 30 19 26 19 31 20 28 20 30 20 29 21 24 21 28 21 30 22 24 22 26 22 27 23 29 23 31 23 33 24 34 24 32 24 35 25 38 25 34 25 39 26 36 26 38 26 37 27 32 27 36 27 38 28 32 28 34 28 35 29 37 29 39 29 41 30 42 30 40 30 43 31 46 31 42 31 47 32 44 32 46 32 45 33 40 33 44 33 46 34 40 34 42 34 43 35 45 35 47 35 1 36 3 36 2 36 3 37 7 37 6 37 7 38 5 38 4 38 5 39 1 39 0 39 6 40 4 40 0 40 3 41 1 41 5 41 9 42 11 42 10 42 11 43 15 43 14 43 15 44 13 44 12 44 13 45 9 45 8 45 14 46 12 46 8 46 11 47 9 47 13 47 17 48 19 48 18 48 19 49 23 49 22 49 23 50 21 50 20 50 21 51 17 51 16 51 22 52 20 52 16 52 19 53 17 53 21 53 25 54 27 54 26 54 27 55 31 55 30 55 31 56 29 56 28 56 29 57 25 57 24 57 30 58 28 58 24 58 27 59 25 59 29 59 33 60 35 60 34 60 35 61 39 61 38 61 39 62 37 62 36 62 37 63 33 63 32 63 38 64 36 64 32 64 35 65 33 65 37 65 41 66 43 66 42 66 43 67 47 67 46 67 47 68 45 68 44 68 45 69 41 69 40 69 46 70 44 70 40 70 43 71 41 71 45 71</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="VAIC_Furnished" name="VAIC_Furnished">
+      <node id="D01-FRAME_PHYS" name="D01-FRAME_PHYS" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#D01-FRAME_PHYS-mesh" name="D01-FRAME_PHYS"/>
+      </node>
+      <node id="D02-FRAME_PHYS" name="D02-FRAME_PHYS" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#D02-FRAME_PHYS-mesh" name="D02-FRAME_PHYS"/>
+      </node>
+      <node id="D03-FRAME_PHYS" name="D03-FRAME_PHYS" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#D03-FRAME_PHYS-mesh" name="D03-FRAME_PHYS"/>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#VAIC_Furnished"/>
+  </scene>
+</COLLADA>

@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import os
 import sys
 import time
 from pathlib import Path
@@ -25,7 +26,7 @@ import materials  # noqa: E402
 import report  # noqa: E402
 import vaic_utils as vu  # noqa: E402
 
-CHANGE_FIELDS = ["object_id", "change_type", "field", "original_value", "revised_value", "source", "reason"]
+CHANGE_FIELDS = ["phase", "object_id", "change_type", "field", "original_value", "revised_value", "source", "reason"]
 
 
 def parse_args():
@@ -35,6 +36,17 @@ def parse_args():
     parser.add_argument("--render", action="store_true", help="render presentation views from the loaded .blend")
     parser.add_argument("--report", action="store_true", help="regenerate docs/build_report.md")
     parser.add_argument("--only", nargs="*", help="render only these output file names")
+    parser.add_argument("--verify-phase1", action="store_true",
+                        help="rebuild the Phase 1 shell in memory and compare its fingerprint (writes nothing)")
+    parser.add_argument("--build-furnished", action="store_true",
+                        help="Phase 2: build models/VAIC_Furnished.blend (Phase 1 files untouched)")
+    parser.add_argument("--render-furnished", action="store_true",
+                        help="Phase 2: render renders/phase2/ from the loaded VAIC_Furnished.blend")
+    parser.add_argument("--preview", action="store_true",
+                        help="render at 40%% resolution (sets VAIC_RENDER_PERCENT=40 unless already set)")
+    parser.add_argument("--export-pilot", action="store_true",
+                        help="Phase 2: FrameVR GLB + OpenSim COLLADA pilot exports and reimport verification "
+                             "(reads models/VAIC_Furnished.blend, never saves it)")
     return parser.parse_args(argv)
 
 
@@ -55,13 +67,19 @@ def reset_scene():
     scene.frame_start = scene.frame_end = scene.frame_current = 1
 
 
-def write_changes_csv(env, changes):
+def write_changes_csv(env, changes, keep_phases=()):
+    """Write the change log; rows of ``keep_phases`` already in the file are preserved."""
     path = vu.project_path(env["paths"]["coordinate_changes"])
     path.parent.mkdir(parents=True, exist_ok=True)
+    kept = []
+    if keep_phases and path.exists():
+        with open(path, newline="", encoding="utf-8") as fh:
+            kept = [r for r in csv.DictReader(fh) if r.get("phase") in keep_phases]
+    rows = [{"phase": "1", **c} for c in changes] + kept
     with open(path, "w", newline="", encoding="utf-8") as fh:
-        writer = csv.DictWriter(fh, fieldnames=CHANGE_FIELDS)
+        writer = csv.DictWriter(fh, fieldnames=CHANGE_FIELDS, extrasaction="ignore")
         writer.writeheader()
-        writer.writerows(changes)
+        writer.writerows(rows)
     return path
 
 
@@ -88,7 +106,7 @@ def object_record(obj, mat_summary):
     }
 
 
-def build(env):
+def build(env, save=True):
     t0 = time.time()
     check_blender_version(env)
     reset_scene()
@@ -116,11 +134,20 @@ def build(env):
     shell = [o for o in builder.objects.values() if o["vaic_role"] != "context"]
     fingerprint = vu.geometry_fingerprint(shell)
 
+    if not save:
+        recorded = vu.load_json(env["paths"]["build_manifest"]).get("geometry_fingerprint_sha256")
+        match = recorded == fingerprint
+        print(f"[VAIC] Phase 1 dry-run fingerprint {fingerprint} "
+              f"{'MATCHES' if match else 'DIFFERS FROM'} recorded {recorded}")
+        if not match:
+            raise SystemExit(1)
+        return {"geometry_fingerprint_sha256": fingerprint, "matches_recorded": match}
+
     blend_path = vu.project_path(env["paths"]["blend_file"])
     blend_path.parent.mkdir(parents=True, exist_ok=True)
     bpy.ops.wm.save_as_mainfile(filepath=str(blend_path), compress=True)
 
-    write_changes_csv(env, changes)
+    write_changes_csv(env, changes, keep_phases=("2",))
 
     collections = {}
     for obj in builder.objects.values():
@@ -183,6 +210,22 @@ def render(env, only=None):
 def main():
     args = parse_args()
     env = vu.load_environment()
+    if args.verify_phase1:
+        build(env, save=False)
+        return
+    if args.preview:
+        os.environ.setdefault("VAIC_RENDER_PERCENT", "40")
+    if args.export_pilot:
+        import export_platforms
+        export_platforms.export_all(env)
+        return
+    if args.build_furnished or args.render_furnished:
+        import furnished
+        if args.build_furnished:
+            furnished.build_furnished(env)
+        if args.render_furnished:
+            furnished.render_furnished(env, args.only)
+        return
     if not (args.build or args.render or args.report):
         args.build = True
     if args.build:
